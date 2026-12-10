@@ -92,6 +92,20 @@ Joint-accuracy denominator conventions and conditional false-positive rates are 
 
 178.6 GPU-minutes total (sum of runs; ≈158 wall-clock minutes with E1/E2 concurrent) against a 180-minute budget. The single most cost-effective intervention was the 3.6-minute SFT. Peak memory 9.0 GB on a 48 GB card.
 
+## Model checkpoints
+
+The three LoRA adapters (P1 SFT / P2 Binary-Exec / P3 CGER) are too large for
+the repo tree and ship as [GitHub Release v1.0.0](https://github.com/zihim-mok/FinGRPO-Lite/releases/tag/v1.0.0)
+assets (~90 MB each, r16/a32, BF16). Unzip so the path is
+`results/phase5_<name>_adapter/` to match the eval artifacts, then:
+
+```bash
+python demo/run_demo.py --case demo/cases/case1_success_multi_cf.json \
+  --model /path/to/Qwen2.5-1.5B-Instruct --adapter results/phase5_p1_sft_adapter
+```
+
+Reproduce from scratch with `configs/sft_grounded.yaml` / `configs/grpo_grounded.yaml`.
+
 ## Repository structure
 
 ```
