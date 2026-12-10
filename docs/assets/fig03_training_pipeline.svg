@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family='-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif'>
+<rect width="700" height="400" fill="#ffffff"/>
+<text x="24" y="34" font-size="19" font-weight="700" fill="#1f2937">Qwen + LoRA + SFT + GRPO training flow</text>
+<defs><marker id="ah" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0 0, 9 3.5, 0 7" fill="#6b7280"/></marker></defs>
+<rect x="30" y="90" width="130" height="70" rx="10" fill="#f3f4f6" stroke="#e5e7eb"/>
+<text x="95.0" y="121.0" text-anchor="middle" font-size="12.5" fill="#1f2937" font-weight="600">Base model</text>
+<text x="95.0" y="137.0" text-anchor="middle" font-size="12.5" fill="#1f2937">Qwen2.5-1.5B-Inst</text>
+<rect x="200" y="90" width="140" height="70" rx="10" fill="#ecfdf5" stroke="#e5e7eb"/>
+<text x="270.0" y="113.0" text-anchor="middle" font-size="12.5" fill="#1f2937" font-weight="600">P1 SFT 489 ex</text>
+<text x="270.0" y="129.0" text-anchor="middle" font-size="12.5" fill="#1f2937">2 ep, 3.6 min</text>
+<text x="270.0" y="145.0" text-anchor="middle" font-size="12.5" fill="#1f2937">LoRA adapter</text>
+<rect x="380" y="90" width="130" height="70" rx="10" fill="#eff6ff" stroke="#e5e7eb"/>
+<text x="445.0" y="121.0" text-anchor="middle" font-size="12.5" fill="#1f2937" font-weight="600">P2 GRPO 30 st</text>
+<text x="445.0" y="137.0" text-anchor="middle" font-size="12.5" fill="#1f2937">binary_exec</text>
+<rect x="380" y="220" width="130" height="70" rx="10" fill="#f5f3ff" stroke="#e5e7eb"/>
+<text x="445.0" y="251.0" text-anchor="middle" font-size="12.5" fill="#1f2937" font-weight="600">P3 GRPO 30 st</text>
+<text x="445.0" y="267.0" text-anchor="middle" font-size="12.5" fill="#1f2937">cger</text>
+<rect x="560" y="155" width="110" height="70" rx="10" fill="#f3f4f6" stroke="#e5e7eb"/>
+<text x="615.0" y="186.0" text-anchor="middle" font-size="12.5" fill="#1f2937" font-weight="600">greedy eval</text>
+<text x="615.0" y="202.0" text-anchor="middle" font-size="12.5" fill="#1f2937">88 grounded dev</text>
+<line x1="160" y1="125" x2="200" y2="125" stroke="#6b7280" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="340" y1="115" x2="380" y2="115" stroke="#6b7280" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="340" y1="150" x2="380" y2="250" stroke="#6b7280" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="510" y1="125" x2="570" y2="175" stroke="#6b7280" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="510" y1="255" x2="570" y2="205" stroke="#6b7280" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="380" y="205" font-size="11" fill="#6b7280">same pool 451 / seed / lr 5e-6</text>
+<text x="380" y="335" font-size="11" fill="#6b7280">only reward_mode differs</text>
+<text x="30" y="380" font-size="11" fill="#6b7280">P0 = base model, no adapter. E1-E4 arms (Phase 3-4) use the same base + LoRA with direct-answer rewards.</text>
+</svg>

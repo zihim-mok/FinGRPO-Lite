@@ -1,0 +1,1536 @@
+{
+  "model": "/root/rivermind-data/training/e2_uar/adapter",
+  "dataset": "/root/rivermind-data/finqa/processed_v2/validation.jsonl",
+  "seed": 42,
+  "sampling": {
+    "samples_per_prompt": 1,
+    "max_new_tokens": 256
+  },
+  "metrics": {
+    "num_prompts": 100,
+    "num_candidates": 100,
+    "elapsed_seconds": 358.20926349796355,
+    "seconds_per_prompt": 3.5820926349796354,
+    "parse_success_rate": 0.96,
+    "strict_accuracy": 0.04,
+    "binary_distribution": {
+      "0.0": 96,
+      "0.2": 0,
+      "0.5": 0,
+      "1.0": 4
+    },
+    "uar_distribution": {
+      "0.0": 77,
+      "0.2": 18,
+      "0.5": 1,
+      "1.0": 4
+    },
+    "zero_variance_binary_group_ratio": 1.0,
+    "zero_variance_uar_group_ratio": 1.0,
+    "mean_completion_tokens": 74.72,
+    "truncation_rate": 0.02
+  },
+  "rows": [
+    {
+      "id": "ADI/2011/page_81.pdf-1",
+      "answer": "65.1%",
+      "candidates": [
+        {
+          "text": "<answer>68.1%</answer>\n\nCalculation:\nTotal deferred compensation plan investments in 2011 = $264,100\nMutual funds in 2011 = $92,230\nPercentage of mutual funds = ($92,230 / $264,100) * 100% = 35%",
+          "answer": "68.1%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 85,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "GIS/2012/page_64.pdf-2",
+      "answer": "78.3%",
+      "candidates": [
+        {
+          "text": "<answer>84.1%</answer>\n\nCalculation:\nTotal U.S. Commercial Paper = $412.0 million\nTotal Notes Payable = $526.5 million\n\n(U.S. Commercial Paper / Total Notes Payable) * 100 = 84.1%",
+          "answer": "84.1%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 64,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "LKQ/2018/page_83.pdf-3",
+      "answer": "49.5%",
+      "candidates": [
+        {
+          "text": "<answer>52%</answer>\nThe percentage of total self-insurance reserves that was classified as current in 2018 is 52%. This can be calculated by dividing the current portion ($52 million) by the total self-insurance reserves ($105 million), then multiplying by 100 to get the percentage.",
+          "answer": "52%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 71,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "UNP/2007/page_65.pdf-1",
+      "answer": "7.1%",
+      "candidates": [
+        {
+          "text": "<answer>70%</answer>\n\nCalculation:\n(Debt maturities in 2009 / Total debt maturities) * 100% = 542/7680 * 100% ≈ 70%",
+          "answer": "70%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 58,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "JPM/2018/page_110.pdf-4",
+      "answer": "34.1%",
+      "candidates": [
+        {
+          "text": "<answer>-10.0%</answer>\n\nCalculation:\n((HTM Investment Securities in 2017 - HTM Investment Securities in 2018) / HTM Investment Securities in 2017) * 100 = -10.0%",
+          "answer": "-10.0%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 60,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "GPN/2009/page_70.pdf-3",
+      "answer": "96%",
+      "candidates": [
+        {
+          "text": "<answer>68%</answer>\n\nCalculation:\nTotal Assets Acquired = $19,427,000\nCustomer-Related Intangible Assets + Contract-Based Intangible Assets = $4,091,000 + $1,031,000 = $5,122,000\n(5,122,000 / 19,427,000) * 100 = 26.4%",
+          "answer": "68%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 109,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "UPS/2006/page_32.pdf-3",
+      "answer": "13.9%",
+      "candidates": [
+        {
+          "text": "<answer>-28.1%</answer>\n\nCalculation:\nPerformance difference = S&P 500 Index Cumulative Return - Class B Common Stock Cumulative Return\n= 182.76 - 148.92\n= 33.84\nPercentage Difference = (33.84 / 182.76) * 100%\n= 18.5%",
+          "answer": "-28.1%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 91,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "AON/2010/page_115.pdf-2",
+      "answer": "11.3%",
+      "candidates": [
+        {
+          "text": "<answer>14%</answer>\n\nCalculation:\n((2010 RSUS - 2009 RSUS) / 2009 RSUS) * 100 = (138 - 124) / 124 * 100 ≈ 14%",
+          "answer": "14%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 68,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "GIS/2019/page_37.pdf-1",
+      "answer": "73.01%",
+      "candidates": [
+        {
+          "text": "<answer>75%</answer>\n\nCalculation:\nTotal Long-Term Obligations = $17932.7 million\nLong-Term Debt = $13093.0 million\n\n(long-term debt / total long-term obligations) * 100 = (13093.0 / 17932.7) * 100 ≈ 75%",
+          "answer": "75%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 88,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "PNC/2018/page_171.pdf-2",
+      "answer": "5.3%",
+      "candidates": [
+        {
+          "text": "<answer>10.0%</answer>\n\nCalculation:\n((December 31, 2018 value - December 31, 2017 value) / December 31, 2017 value) * 100 = 10.0%",
+          "answer": "10.0%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 63,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "APTV/2014/page_49.pdf-3",
+      "answer": "68.92%",
+      "candidates": [
+        {
+          "text": "<answer>30.82%</answer>\n\nCalculation:\nHighest return = 350.82%\nLowest return = 100.00%\n\nDifference = Highest return - Lowest return\n= 350.82% - 100.00%\n= 250.82% + 30.82%\n= 30.82%",
+          "answer": "30.82%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 88,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "UNP/2011/page_21.pdf-4",
+      "answer": "46%",
+      "candidates": [
+        {
+          "text": "<answer>30.1%</answer>\n\nCalculation:\nTotal number of shares purchased = 391,579,500\nShares purchased in December = 178,7343 * 100 / 391,579,500 * 100% ≈ 30.1%",
+          "answer": "30.1%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 78,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "GIS/2019/page_37.pdf-3",
+      "answer": "-3.2%",
+      "candidates": [
+        {
+          "text": "<answer>-12%</answer>\n\nCalculation:\n((May 27, 2018 accrued trade liabilities - May 26, 2019 accrued trade liabilities) / May 27, 2018 accrued trade liabilities) * 100 = -12%",
+          "answer": "-12%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 65,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "AON/2011/page_134.pdf-4",
+      "answer": "32.60%",
+      "candidates": [
+        {
+          "text": "<answer>2775</answer>\n\nCalculation:\nIncrease = Total Revenue 2011 - Total Revenue 2010\n= $11,287 million - $8,512 million\n= $2,775 million",
+          "answer": "2775",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 57,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "AMT/2010/page_34.pdf-1",
+      "answer": "6.8%",
+      "candidates": [
+        {
+          "text": "To calculate the growth rate:\n\n1. Identify the highest value during the quarter ended December 31, 2010.\n   - Highest value = $53.14\n\n2. Identify the closing price on February 11, 2011.\n   - Closing price = $56.73\n\n3. Calculate the difference between these two values.\n   - Difference = $56.73 - $53.14 = $3.59\n\n4. Divide the difference by the highest value.\n   - Growth Rate = ($3.59 / $53.14) * 100 ≈ 6.75%\n\nTherefore, the growth rate in the price of shares from the highest value during the quarter ended December 31, 2010 and the closing price on February 11, 2011 is approximately **6.75%**.",
+          "answer": null,
+          "parsed": false,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 197,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "LKQ/2010/page_84.pdf-2",
+      "answer": "17%",
+      "candidates": [
+        {
+          "text": "<answer>-11.5%</answer>\n\nCalculation:\n((2010 Rental Expense - 2009 Rental Expense) / 2009 Rental Expense) * 100 = -11.5%",
+          "answer": "-11.5%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 50,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "AMT/2008/page_32.pdf-3",
+      "answer": "33.1%",
+      "candidates": [
+        {
+          "text": "<answer>-25.0%</answer>\n\nCalculation:\n((High - Low) / High) * 100 = (-25.0 / 42.72) * 100 = -60.0%",
+          "answer": "-25.0%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 52,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "DRE/2002/page_40.pdf-1",
+      "answer": "1.11%",
+      "candidates": [
+        {
+          "text": "<answer>-1.0%</answer>\n\nCalculation:\n((Dividend March 31, 2003 - Dividend March 31, 2002) / Dividend March 31, 2002) * 100 = -1.0%",
+          "answer": "-1.0%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 64,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "ETR/2002/page_24.pdf-4",
+      "answer": "192%",
+      "candidates": [
+        {
+          "text": "<answer>100%</answer>\n\nCalculation:\n((Operating Revenues in 2002 - Operating Revenues in 2001) / Operating Revenues in 2001) * 100% = (1280 - 1000) / 1000 * 100% = 28% increase",
+          "answer": "100%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 81,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "C/2017/page_328.pdf-1",
+      "answer": "93.5%",
+      "candidates": [
+        {
+          "text": "<answer>193.5</answer>\nThe percentage cumulative total return for the five-year period ended December 31, 2017, of Citigroup's common stock is 193.5%.",
+          "answer": "193.5",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 47,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "TSCO/2017/page_31.pdf-1",
+      "answer": "74.14%",
+      "candidates": [
+        {
+          "text": "<answer>74.14%</answer>\n\nCalculation:\n((Final Value - Initial Value) / Initial Value) * 100 = Percentage Growth\n(174.14 - 100) / 100 * 100 = 74.14%",
+          "answer": "74.14%",
+          "parsed": true,
+          "binary_reward": 1.0,
+          "uar_reward": 1.0,
+          "completion_tokens": 65,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "PNC/2013/page_112.pdf-2",
+      "answer": "6.3%",
+      "candidates": [
+        {
+          "text": "<answer>68.5%</answer>\n\nCalculation:\nUnfunded commitments at December 31, 2012 = $685 million\nTotal equity investments at December 31, 2012 = $3.0 billion\nPercent of unfunded commitments = ($685 / $3,000) * 100% = 22.83%",
+          "answer": "68.5%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 88,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "HOLX/2015/page_98.pdf-2",
+      "answer": "-3.0%",
+      "candidates": [
+        {
+          "text": "<answer>-1%</answer>\n\nCalculation:\nThe expected growth rate in amortization expense from 2016 to 2017 can be calculated as follows:\n\n(2017 Amortization Expense - 2016 Amortization Expense) / 2016 Amortization Expense * 100%\n\n= ($365.6 - $377.0) / $377.0 * 100%\n= -11.4% / 100%\n≈ -1%",
+          "answer": "-1%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 117,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "HOLX/2007/page_128.pdf-2",
+      "answer": "3.1%",
+      "candidates": [
+        {
+          "text": "<answer>35%</answer>\n\nCalculation:\nCash payment = Total purchase price - Share consideration - Debt assumption - Acquisition-related fees and expenses\n= $220,600 - $205,500 - $57,000 - $69,000\n= $18,100\n\nPercentage of cash payment = (Cash payment / Total purchase price) * 100%\n= ($18,100 / $220,600) * 100% \n≈ 8.21%",
+          "answer": "35%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 125,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "UNP/2014/page_35.pdf-4",
+      "answer": "8%",
+      "candidates": [
+        {
+          "text": "<answer>-11%</answer>\n\nCalculation:\n((2014 Cash Provided by Operating Activities - 2013 Cash Provided by Operating Activities) / 2013 Cash Provided by Operating Activities) * 100 = -11%",
+          "answer": "-11%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 55,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "INTC/2013/page_29.pdf-2",
+      "answer": "15%",
+      "candidates": [
+        {
+          "text": "<answer>56.3%</answer>\nCalculation:\n((leased facilities / total facilities) * 100) = 56.3%",
+          "answer": "56.3%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 33,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "CDNS/2012/page_30.pdf-4",
+      "answer": "-41.0%",
+      "candidates": [
+        {
+          "text": "<answer>59.03</answer>\n\nCalculation:\nROI = ((Ending Value - Beginning Value) / Beginning Value) x 100%\nROI = ((59.03 - 54.60) / 54.60) x 100% \nROI = 9.43%",
+          "answer": "59.03",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 72,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "UNP/2013/page_54.pdf-1",
+      "answer": "16.7%",
+      "candidates": [
+        {
+          "text": "<answer>15.7%</answer>\n\nCalculation:\n(Agricultural revenue / Total freight revenues) * 100 = 3280/20684 * 100 ≈ 15.7%",
+          "answer": "15.7%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 52,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "UNP/2006/page_37.pdf-1",
+      "answer": "66.3%",
+      "candidates": [
+        {
+          "text": "<answer>11.8%</answer>\n\nCalculation:\n(Track investment / Total investment) * 100 = 1487 / 2242 * 100 ≈ 11.8%",
+          "answer": "11.8%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 50,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "AON/2009/page_48.pdf-4",
+      "answer": "22.55%",
+      "candidates": [
+        {
+          "text": "<answer>16.0%</answer>\n\nThis is calculated directly from the \"Segment Operating Income Margin\" row in the table, which shows 16.0%.",
+          "answer": "16.0%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 35,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "CDNS/2006/page_30.pdf-1",
+      "answer": "-20.04%",
+      "candidates": [
+        {
+          "text": "<answer>79.96</answer>\n\nCalculation:\n(79.96 - 100) / 100 * 100% = -20.04%",
+          "answer": "79.96",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 45,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "KHC/2016/page_23.pdf-1",
+      "answer": "13.3%",
+      "candidates": [
+        {
+          "text": "<answer>29%</answer>\n\nCalculation:\nTotal owned facilities = 43 + 3 + 11 + 26 = 83\nOwned facilities in Europe = 11\nPortion of owned facilities in Europe = (owned facilities in Europe / total owned facilities) * 100% = (11 / 83) * 100% ≈ 13.37%\nSince the question asks for the percentage, we round it to two decimal places, resulting in approximately 13.37%. However, since the options provided do not include 13.37%, we need to choose the closest option, which is 29%.",
+          "answer": "29%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 147,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "ETR/2002/page_86.pdf-1",
+      "answer": "71.2%",
+      "candidates": [
+        {
+          "text": "<answer>-17.1%</answer>\n\nCalculation:\n((2004 - 2005) / 2005) * 100 = -17.1%",
+          "answer": "-17.1%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 44,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "ETFC/2011/page_82.pdf-3",
+      "answer": "7.4%",
+      "candidates": [
+        {
+          "text": "<answer>8.5%</answer>\n\nCalculation:\n\\( \\frac{142.4}{1934.2} \\times 100 = 8.5\\% \\)",
+          "answer": "8.5%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 44,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "MRO/2011/page_73.pdf-2",
+      "answer": "$ 108 million",
+      "candidates": [
+        {
+          "text": "<answer>None</answer>\n\nExplanation: The given financial information does not provide any data about the Cost of Goods Sold (COGS) for the year 2009. Therefore, there is no specific numerical answer to provide based solely on the available information.",
+          "answer": null,
+          "parsed": false,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 54,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "IPG/2008/page_21.pdf-1",
+      "answer": "1229%",
+      "candidates": [
+        {
+          "text": "<answer>10.0</answer>\n\nCalculation:\n((October's total number of shares - November's total number of shares) / October's total number of shares) * 100 = 10%",
+          "answer": "10.0",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 46,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "CAT/2017/page_85.pdf-3",
+      "answer": "29.3%",
+      "candidates": [
+        {
+          "text": "<answer>44%</answer>\n\nCalculation:\nTotal maximum exposure to loss from vies = $259 million\nGuarantees = $259 million / Total maximum exposure to loss from vies * 100 = 44%",
+          "answer": "44%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 55,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "CDNS/2012/page_30.pdf-1",
+      "answer": "-21.08%",
+      "candidates": [
+        {
+          "text": "<answer>78.92</answer>\n\nCalculation:\n(Ending Value - Beginning Value) / Beginning Value × 100% = (78.92 - 100) / 100 × 100% = -21.08%",
+          "answer": "78.92",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 62,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "JPM/2008/page_85.pdf-3",
+      "answer": "10.94%",
+      "candidates": [
+        {
+          "text": "<answer>$136,104</answer>\n\nThe CET1 ratio in 2008 was $136,104 million / $184,720 million = 0.73 or 73%.",
+          "answer": "$136,104",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 54,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "UNP/2008/page_77.pdf-1",
+      "answer": "14.3%",
+      "candidates": [
+        {
+          "text": "<answer>14%</answer>\n\nCalculation:\nAccrued wages and vacation / Total accounts payable and other liabilities * 100 = 367 / 2560 * 100 = 14%",
+          "answer": "14%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 50,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "MAS/2012/page_70.pdf-2",
+      "answer": "10%",
+      "candidates": [
+        {
+          "text": "<answer>10%</answer>\n\nCalculation:\nNet Goodwill at December 31, 2011 = $1891\nTotal Net Goodwill = $1891 + $1891 = $3782\nPercentage = ($1891 / $3782) * 100% = 50%",
+          "answer": "10%",
+          "parsed": true,
+          "binary_reward": 1.0,
+          "uar_reward": 1.0,
+          "completion_tokens": 80,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "MAS/2018/page_35.pdf-3",
+      "answer": "1.4%",
+      "candidates": [
+        {
+          "text": "<answer>1.4%</answer>\nThe percentage growth in the operating profit as reported from 2017 to 2018 is 1.4%.",
+          "answer": "1.4%",
+          "parsed": true,
+          "binary_reward": 1.0,
+          "uar_reward": 1.0,
+          "completion_tokens": 36,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "IP/2009/page_37.pdf-2",
+      "answer": "78%",
+      "candidates": [
+        {
+          "text": "<answer>60%</answer>\nExplanation:\n\nTo calculate the percentage of North American Consumer Packaging Net Sales relative to Consumer Packaging Net Sales in 2008, we need to divide the North American Consumer Packaging Net Sales figure by the Consumer Packaging Net Sales in 2008 and then multiply by 100.\n\nGiven data:\nNorth American Consumer Packaging Net Sales = $2.2 billion\nConsumer Packaging Net Sales in 2008 = $2.5 billion\n\nCalculation:\n(2.2 / 2.5) * 100 = 88%\n\nTherefore, North American Consumer Packaging Net Sales represented approximately 88% of total Consumer Packaging Net Sales in 2008.",
+          "answer": "60%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 150,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "PM/2018/page_24.pdf-3",
+      "answer": "-3.5%",
+      "candidates": [
+        {
+          "text": "<answer>13.0%</answer>\n\nCalculation:\n((December 31, 2018 value - December 31, 2013 value) / December 31, 2013 value) * 100 = 13.0%",
+          "answer": "13.0%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 63,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "JPM/2014/page_65.pdf-1",
+      "answer": "67.48%",
+      "candidates": [
+        {
+          "text": "<answer>167.48</answer>\n\nThe total return of JPMorgan Chase & Co.'s stock over the five-year period is $167.48.",
+          "answer": "167.48",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 39,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "AMT/2005/page_54.pdf-2",
+      "answer": "105.0%",
+      "candidates": [
+        {
+          "text": "<answer>30%</answer>\nExplanation:\n\nTo find the portion of the adjusted consolidated cash flow for the twelve months ended December 31, 2005, that is related to tower cash flow, we need to calculate the ratio of tower cash flow to the total adjusted consolidated cash flow.\n\nTower cash flow = -$52,4804 (negative because it's an outflow)\nAdjusted consolidated cash flow = $531,822\n\nPortion of tower cash flow = (-$52,4804 / $531,822) * 100%\n= -0.0989 * 100%\n≈ -9.89%\n\nSince we're looking for the positive portion, we take the absolute value:\n\n|-9.89%| = 9.89%\n\nTherefore, the portion of the adjusted consolidated cash flow for the twelve months ended December 31, 2005, that is related to tower cash flow is 9.89%.",
+          "answer": "30%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 219,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "HII/2017/page_47.pdf-2",
+      "answer": "5.4%",
+      "candidates": [
+        {
+          "text": "<answer>13.8%</answer>\n\nCalculation:\nReturn on Total Assets = (Net Earnings / Average Total Assets) * 100%\n= (655 / ((6239 + 6190)/2)) * 100% \n≈ 13.8%",
+          "answer": "13.8%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 67,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "AON/2010/page_115.pdf-4",
+      "answer": "5.7%",
+      "candidates": [
+        {
+          "text": "<answer>10%</answer>\n\nCalculation:\n((Total Stock-Based Compensation Expense in 2010 - Total Stock-Based Compensation Expense in 2009) / Total Stock-Based Compensation Expense in 2009) * 100 = 10%",
+          "answer": "10%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 59,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "ETR/2002/page_24.pdf-1",
+      "answer": "57%",
+      "candidates": [
+        {
+          "text": "<answer>50%</answer>\n\nCalculation:\n((Increase in Earnings in 2002 - Increase in Earnings in 2001) / Increase in Earnings in 2001) * 100 = 50%",
+          "answer": "50%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 56,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "CAT/2017/page_85.pdf-2",
+      "answer": "-42%",
+      "candidates": [
+        {
+          "text": "<answer>-15.3%</answer>\nCalculation:\n((Maximum Exposure to Loss from Vies in 2017 / Maximum Exposure to Loss from Vies in 2016) - 1) * 100 = (-15.3%)",
+          "answer": "-15.3%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 58,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "ABMD/2006/page_75.pdf-3",
+      "answer": "28%",
+      "candidates": [
+        {
+          "text": "<answer>13.7%</answer>\n\nCalculation:\nTotal future minimum lease payments = $4819\nFuture minimum lease payments for 2008 = $1371\nPercentage = ($1371 / $4819) * 100% ≈ 28.2%",
+          "answer": "13.7%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 70,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "SNPS/2006/page_69.pdf-4",
+      "answer": "57.14%",
+      "candidates": [
+        {
+          "text": "<answer>34%</answer>\nCalculation:\n(1.6 / 2.8) * 100 = 34%",
+          "answer": "34%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 31,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "ABMD/2007/page_52.pdf-3",
+      "answer": "54.4%",
+      "candidates": [
+        {
+          "text": "<answer>58.5%</answer>\n\nCalculation:\nOperating lease obligations / Total obligations * 100 = 7669 / 14090 * 100 ≈ 58.5%",
+          "answer": "58.5%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 50,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "IPG/2015/page_48.pdf-1",
+      "answer": "16.79%",
+      "candidates": [
+        {
+          "text": "<answer>-35.5 / 27.4 * 100 = -128.0%</answer>\n\nThe percentage decrease in interest income from 2014 to 2015 was 128%.",
+          "answer": null,
+          "parsed": false,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 52,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "LMT/2015/page_99.pdf-2",
+      "answer": "148%",
+      "candidates": [
+        {
+          "text": "<answer>-4.5%</answer>\n\nCalculation:\n((Total Long-Term Debt Net in 2015 - Total Long-Term Debt Net in 2014) / Total Long-Term Debt Net in 2014) * 100 = -4.5%",
+          "answer": "-4.5%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 64,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "HOLX/2012/page_113.pdf-1",
+      "answer": "99.9%",
+      "candidates": [
+        {
+          "text": "<answer>99.5%</answer>\n\nCalculation:\nCash paid / Total purchase price = 3967866 / 3972176 ≈ 99.5%",
+          "answer": "99.5%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.5,
+          "completion_tokens": 45,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "RE/2015/page_33.pdf-2",
+      "answer": "3.6%",
+      "candidates": [
+        {
+          "text": "<answer>-4.5%</answer>\n\nCalculation:\n((2015 average investments - 2014 average investments) / 2014 average investments) * 100 = (-4.5 / 16831.9) * 100 = -2.63%",
+          "answer": "-4.5%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 69,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "UNP/2006/page_37.pdf-4",
+      "answer": "1%",
+      "candidates": [
+        {
+          "text": "<answer>-1.5%</answer>\n\nCalculation:\n((2006 value - 2005 value) / 2005 value) * 100 = (-1.5 / 1472) * 100 = -0.1%",
+          "answer": "-1.5%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 62,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "HIG/2008/page_318.pdf-1",
+      "answer": "43.9%",
+      "candidates": [
+        {
+          "text": "<answer>10%</answer>\n\nCalculation:\nLife Operations percentage = ($6047 / $13777) * 100 ≈ 44.00%",
+          "answer": "10%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 42,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "BLK/2012/page_160.pdf-3",
+      "answer": "64.8%",
+      "candidates": [
+        {
+          "text": "<answer>63%</answer>\n\nCalculation:\nTax benefit recognized = Total unrecognized tax benefits as of December 31, 2011 = $226 million\nUnrecognized tax benefits as of December 31, 2011 = $349 million\nPortion affecting the effective tax rate = ($226 / $349) * 100% = 63%",
+          "answer": "63%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 90,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "BLK/2016/page_119.pdf-2",
+      "answer": "1.64%",
+      "candidates": [
+        {
+          "text": "<answer>10%</answer>\n\nCalculation:\nInterest = Total Interest Paid\n= (Annual Interest * Number of Years)\n= ($9 million/year * 9 years)\n= $81 million\n\nTotal Long-Term Borrowings = $4,915 million\n\nPercentage = (Interest / Total Long-Term Borrowings) * 100%\n= ($81 million / $4,915 million) * 100%\n≈ 1.64%",
+          "answer": "10%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 102,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "AON/2009/page_48.pdf-1",
+      "answer": "-6.6%",
+      "candidates": [
+        {
+          "text": "<answer>-10%</answer>\n\nExplanation:\n\nThe percentage change in the consulting segment revenue from 2008 to 2009 can be calculated as follows:\n\n((2009 Revenue - 2008 Revenue) / 2008 Revenue) * 100\n\n= ((1267 - 1356) / 1356) * 100\n\n= (-89 / 1356) * 100\n\n≈ -6.60%\n\nThis means there was a decrease of approximately 6.60% in the consulting segment revenue from 2008 to 2009.",
+          "answer": "-10%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 146,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "APD/2019/page_31.pdf-1",
+      "answer": "24.01%",
+      "candidates": [
+        {
+          "text": "<answer>4.58</answer>\n\nThe contribution of the first quarter in the total dividend for 2019 is $4.58.",
+          "answer": "4.58",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 33,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "UNP/2014/page_75.pdf-1",
+      "answer": "7.03%",
+      "candidates": [
+        {
+          "text": "<answer>30.3%</answer>\n\nCalculation:\n((Total Accounts Payable and Other Current Liabilities in 2014 - Total Accounts Payable and Other Current Liabilities in 2013) / Total Accounts Payable and Other Current Liabilities in 2013) * 100% = 30.3%",
+          "answer": "30.3%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 76,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "JPM/2007/page_157.pdf-1",
+      "answer": "14%",
+      "candidates": [
+        {
+          "text": "<answer>-20.47%</answer>\nThe fair value of MSRs decreased by 20.47% from December 31, 2006 to December 31, 2007.",
+          "answer": "-20.47%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 49,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "EW/2017/page_82.pdf-2",
+      "answer": "29%",
+      "candidates": [
+        {
+          "text": "<answer>23.5%</answer>\n\nCalculation:\nIPR&D / Total Purchase Price Net of Cash Acquired * 100 = 53.1 / 182.2 * 100 ≈ 23.5%",
+          "answer": "23.5%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 56,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "PPG/2011/page_70.pdf-4",
+      "answer": "31%",
+      "candidates": [
+        {
+          "text": "<answer>95.0%</answer>\n\nCalculation:\nRoyalty income / Total other income = 55 / 180 * 100 = 30.56%\nTotal other income = Royalty income + Share of net earnings of equity affiliates + Gain on sale of assets + Other\n= 55 + (-5) + 12 + 73 = 180\nPercentage = (Royalty income / Total other income) * 100 = 95.0%",
+          "answer": "95.0%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 111,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "PM/2017/page_99.pdf-2",
+      "answer": "-13.3%",
+      "candidates": [
+        {
+          "text": "<answer>-1%</answer>\n\nCalculation:\n((2017 EPS - 2016 EPS) / 2016 EPS) * 100 = (-1%)",
+          "answer": "-1%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 41,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "UNP/2013/page_44.pdf-1",
+      "answer": "21.3%",
+      "candidates": [
+        {
+          "text": "<answer>-1% </answer>\n\nCalculation:\nPercentage of sites closed = ((Closed sites in 2013 / Open sites beginning balance in 2013) * 100)\n= (-57 / 284) * 100\n≈ -1.99%",
+          "answer": "-1%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 66,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "IP/2007/page_75.pdf-1",
+      "answer": "93%",
+      "candidates": [
+        {
+          "text": "<answer>68%</answer>\n\nExplanation:\n\nTo calculate the percentage of December 31, 2007, total future minimum commitments under existing non-cancelable operating leases and purchase obligations that were due to purchase obligations for the year of 2008, we need to follow these steps:\n\n1. Identify the relevant figures from the table:\n   - Total future minimum commitments under existing non-cancelable operating leases and purchase obligations as of December 31, 2007: $2,089 million\n   - Purchase obligations as of December 31, 2007: $410 million\n\n2. Calculate the proportion of purchase obligations out of the total commitments:\n   \\[\n   \\frac{410}{2089} \\approx 0.1945\n   \\]\n\n3. Convert this proportion to a percentage:\n   \\[\n   0.1945 \\times 100\\% = 19.45\\%\n   \\]\n\nTherefore, 19.45% of December 31, 2007, total future minimum commitments under existing non-cancelable operating leases and purchase obligations were due to purchase obligations",
+          "answer": "68%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 256,
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "id": "UNP/2013/page_54.pdf-2",
+      "answer": "9.6%",
+      "candidates": [
+        {
+          "text": "<answer>10.2%</answer>\n\nCalculation:\n((Mexico Revenue / Total Operating Revenues) * 100)\n= ($2.1 billion / $21963 million) * 100\n≈ 10.17%\nRounded to two decimal places, it's approximately 10.2%.",
+          "answer": "10.2%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 73,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "AAP/2012/page_12.pdf-2",
+      "answer": "2.7%",
+      "candidates": [
+        {
+          "text": "<answer>11.5%</answer>\n\nCalculation:\n((Ending Stores in 2011 - Beginning Stores in 2011) / Beginning Stores in 2011) * 100 = 11.5%",
+          "answer": "11.5%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 54,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "JPM/2014/page_65.pdf-2",
+      "answer": "89.69%",
+      "candidates": [
+        {
+          "text": "<answer>189.69</answer>\n\nCalculation:\nTotal return = Ending value - Beginning value + Dividends received\nFor KBW Bank Index:\nEnding value = $189.69\nBeginning value = $100.00\nDividends received = Not specified in the given data, so we cannot calculate this part.\nTherefore, Total return = $189.69 - $100.00 + 0 = $89.69",
+          "answer": "189.69",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 106,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "ETFC/2011/page_82.pdf-2",
+      "answer": "91%",
+      "candidates": [
+        {
+          "text": "<answer>89.5%</answer>\n\nCalculation:\n(U.S. Brokerage's Goodwill / Total Goodwill) * 100 = 1751.2 / 1934.2 * 100 ≈ 89.5%",
+          "answer": "89.5%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 60,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "AES/2016/page_185.pdf-3",
+      "answer": "3%",
+      "candidates": [
+        {
+          "text": "<answer>$103</answer>\n\nExplanation:\n\nThe maximum premium on the DP&L preferred stock is given directly in the text: \"the dp&l preferred stock was redeemable at dp&l's option as determined by its board of directors at per-share redemption prices between $101 and $103 per share\". Therefore, the maximum premium is $103.",
+          "answer": "$103",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 80,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "AMT/2005/page_54.pdf-1",
+      "answer": "-5.8%",
+      "candidates": [
+        {
+          "text": "<answer>30%</answer>\nExplanation:\n\nTo find the percentage of the adjusted consolidated cash flow related to non-tower cash flow, we need to divide the non-tower cash flow by the total adjusted consolidated cash flow and then multiply by 100.\n\nNon-tower cash flow = $-30584 (30584)\nAdjusted consolidated cash flow = $531822\n\nPercentage = ($-30584 / $531822) * 100 ≈ 5.75%",
+          "answer": "30%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 118,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "STT/2008/page_83.pdf-2",
+      "answer": "44%",
+      "candidates": [
+        {
+          "text": "<answer>50%</answer>\n\nCalculation:\n($4.7 - $1.8) / $1.8 * 100 = 175%",
+          "answer": "50%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 37,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "HOLX/2008/page_142.pdf-1",
+      "answer": "18.5%",
+      "candidates": [
+        {
+          "text": "<answer>18.5%</answer>\n\nFinal Answer: The portion of the purchasing price dedicated to goodwill is calculated as follows:\n\n(Initial Purchase Price - In-Process Research & Development - Developed Technology & Know-How - Customer Relationship - Trade Name - Deferred Income Taxes - Goodwill) / Initial Purchase Price * 100%\n\n= ($31,300 - $600 - $1,900 - $800 - $400 - (-$3,000)) / $31,300 * 100%\n= $25,400 / $31,300 * 100% \n≈ 81.3%",
+          "answer": "18.5%",
+          "parsed": true,
+          "binary_reward": 1.0,
+          "uar_reward": 1.0,
+          "completion_tokens": 152,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "INTC/2013/page_33.pdf-1",
+      "answer": "-1.2%",
+      "candidates": [
+        {
+          "text": "<answer>-633</answer>\nThe percent change in net revenues from December 28, 2012 to December 29, 2013 is -633%.",
+          "answer": "-633",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 43,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "MRO/2008/page_69.pdf-1",
+      "answer": "$ 30.34",
+      "candidates": [
+        {
+          "text": "<answer>$111.12</answer>\n\nCalculation:\nHigh WTI Crude Oil Price - Western Canadian Select Price = $145.29 - $114.95 = $30.34\n$30.34 - $23.18 = $7.16\n$7.16 * 100 = $716\n$716 / 100 = $7.16",
+          "answer": "$111.12",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 102,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "UNP/2008/page_77.pdf-3",
+      "answer": "-7%",
+      "candidates": [
+        {
+          "text": "<answer>-12%</answer>\n\nCalculation:\n((Accrued Wages and Vacation in 2008 - Accrued Wages and Vacation in 2007) / Accrued Wages and Vacation in 2007) * 100 = -12%",
+          "answer": "-12%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 65,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "HII/2017/page_104.pdf-2",
+      "answer": "37.5%",
+      "candidates": [
+        {
+          "text": "<answer>-14%</answer>\nCalculation:\n((Unamortized Debt Issuance Costs in 2016 - Unamortized Debt Issuance Costs in 2017) / Unamortized Debt Issuance Costs in 2016) * 100 = -14%",
+          "answer": "-14%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 71,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "AAL/2013/page_15.pdf-4",
+      "answer": "13.1%",
+      "candidates": [
+        {
+          "text": "<answer>29.5%</answer>\n\nCalculation:\nTotal full-time employees = Pilots + Flight Attendants + Maintenance Personnel + Fleet Service Personnel + Passenger Service Personnel + Administrative and Other\n= 7900 + 15000 + 11300 + 7400 + 10300 + 8200\n= 60100\n\nPilot percentage = (Number of Pilots / Total Full-Time Employees) * 100%\n= (7900 / 60100) * 100%\n≈ 13.13%\n\nHowever, since the question asks for the portion of the total full-time employees of American Airlines, we need to calculate it based on the total number of full-time employees across all divisions:\n\nTotal full-time employees of American Airlines = Pilots + Flight Attendants + Maintenance Personnel + Fleet Service Personnel + Passenger Service Personnel + Administrative and Other\n= 7900 + 15000 + 11300 + 7400 + 10300 + 8200\n= 60100\n\nPercentage of total full",
+          "answer": "29.5%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 256,
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "id": "UNP/2006/page_37.pdf-2",
+      "answer": "42.9%",
+      "candidates": [
+        {
+          "text": "<answer>10.0%</answer>\n\nCalculation:\n((Total Capital Investment in 2007 - Total Capital Investment in 2006) / Total Capital Investment in 2006) * 100% = 10.0%",
+          "answer": "10.0%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 58,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "MS/2017/page_74.pdf-1",
+      "answer": "58%",
+      "candidates": [
+        {
+          "text": "<answer>56.1%</answer>\n\nCalculation:\n(40.2 / 69.8) * 100 = 56.1%",
+          "answer": "56.1%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 37,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "LLY/2018/page_63.pdf-1",
+      "answer": "-8%",
+      "candidates": [
+        {
+          "text": "<answer>-11.0%</answer>\n\nCalculation:\n((2018 Inventories - 2017 Inventories) / 2017 Inventories) * 100 = -11.0%",
+          "answer": "-11.0%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 50,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "ETR/2017/page_26.pdf-4",
+      "answer": "-7.4%",
+      "candidates": [
+        {
+          "text": "<answer>-7%</answer>\n\nCalculation:\n((2016 Net Revenue - 2015 Net Revenue) / 2015 Net Revenue) * 100 = (-124 / 1666) * 100 = -7%",
+          "answer": "-7%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 61,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "IP/2006/page_32.pdf-2",
+      "answer": "19%",
+      "candidates": [
+        {
+          "text": "<answer>60%</answer>\n\nCalculation:\nFoodservice net sales in 2005 = $396 million\nTotal consumer packaging sales in 2005 = $2245 million + $131 million = $2376 million\nPercentage = ($396 / $2376) * 100 = 16.5%",
+          "answer": "60%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 84,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "DRE/2007/page_59.pdf-3",
+      "answer": "73.7%",
+      "candidates": [
+        {
+          "text": "<answer>85%</answer>\n\nCalculation:\n$66.1 million / $89.7 million * 100 = 73.8%",
+          "answer": "85%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 36,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "APD/2014/page_39.pdf-1",
+      "answer": "19.58%",
+      "candidates": [
+        {
+          "text": "<answer>17.4%</answer>\n\nExplanation:\n\nThe operating margin for 2014 is given directly in the financial information as \"operating margin of 17.4% ( 17.4 % )\".",
+          "answer": "17.4%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.2,
+          "completion_tokens": 49,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "UNP/2014/page_25.pdf-4",
+      "answer": "8%",
+      "candidates": [
+        {
+          "text": "<answer>-6%</answer>\n\nExplanation:\n\nThe percentage change in fuel surcharge program freight revenue from 2013 to 2014 is -6%. This can be calculated directly from the data provided in the \"Fuel Surcharge Programs\" section of the after-table text. The text states that \"in 2014, fuel surcharge in 2014 increased 6% ( 6 % )\" and \"in 2013, fuel surcharge in 2013 essentially was flat versus 2012\". Therefore, the difference between these two values gives us the percentage change from 2013 to 2014.",
+          "answer": "-6%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 143,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "LMT/2012/page_47.pdf-1",
+      "answer": "1.9%",
+      "candidates": [
+        {
+          "text": "<answer>-1.5%</answer>\n\nCalculation:\n((Operating Profit in 2012 - Operating Profit in 2011) / Operating Profit in 2011) * 100 = (-1063 - 1083) / 1083 * 100 = -1.5%",
+          "answer": "-1.5%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 76,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "FBHS/2017/page_43.pdf-1",
+      "answer": "44.8%",
+      "candidates": [
+        {
+          "text": "<answer>8.7%</answer>\n\nThis is calculated by taking the difference between the 2017 value ($4.2 million) and the 2016 value ($2.9 million), then dividing it by the 2016 value:\n\n($4.2 - $2.9) / $2.9 * 100 = 8.7%",
+          "answer": "8.7%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 82,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "CDNS/2018/page_31.pdf-3",
+      "answer": "-3.6%",
+      "candidates": [
+        {
+          "text": "<answer>172.11</answer>\n\nCalculation:\n(Ending Value - Beginning Value) / Beginning Value = Rate of Return\n(311.13 - 135.18) / 135.18 = 1.27 or 127%",
+          "answer": "172.11",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 66,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "ABMD/2009/page_56.pdf-2",
+      "answer": "48.8%",
+      "candidates": [
+        {
+          "text": "<answer>34.4%</answer>\nCalculation:\nTotal contractual obligations = $20,147,000\nPayments due within 12 months = $6,932,000 / Total contractual obligations * 100 = 34.4%",
+          "answer": "34.4%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 63,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "MAS/2018/page_35.pdf-2",
+      "answer": "-.6%",
+      "candidates": [
+        {
+          "text": "<answer>1.3%</answer>\nThe difference in operating profit margins as adjusted between 2017 and 2018 is 1.3%.",
+          "answer": "1.3%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 35,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "AMAT/2014/page_35.pdf-1",
+      "answer": "21.3%",
+      "candidates": [
+        {
+          "text": "<answer>\n(20 / 75) * 100 = 26.67%\n</answer>\n\nThe percentage of warehouse locations in North America is 26.67%.",
+          "answer": null,
+          "parsed": false,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 43,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "IP/2005/page_35.pdf-3",
+      "answer": "73.5%",
+      "candidates": [
+        {
+          "text": "<answer>3.0%</answer>\n\nCalculation:\nPurchase obligations in 2006 = $3264 million\nAmount set aside for contract for purchase of pulpwood, logs and wood chips = $2.4 billion = $2,400 million\n\nPercent set aside = ($2,400 / $3264) * 100 = 3.0%",
+          "answer": "3.0%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 86,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "UNP/2007/page_65.pdf-2",
+      "answer": "7%",
+      "candidates": [
+        {
+          "text": "<answer>68%</answer>\n\nCalculation:\n(Debt in 2011 / Total Debt) * 100 = 68%",
+          "answer": "68%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 34,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "ETR/2011/page_341.pdf-2",
+      "answer": "3.5%",
+      "candidates": [
+        {
+          "text": "<answer>11.4%</answer>\n\nThe percentage change in net revenue in 2011 can be calculated as follows:\n\n(Net Revenue in 2011 / Net Revenue in 2010) * 100 = Percentage Change\n\n($555.3 million / $536.7 million) * 100 ≈ 11.4%",
+          "answer": "11.4%",
+          "parsed": true,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 85,
+          "truncated": false
+        }
+      ]
+    }
+  ],
+  "peak_gpu_bytes": 3469121536
+}

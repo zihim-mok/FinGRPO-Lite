@@ -1,0 +1,10 @@
+# Install in a private virtual environment. Versions are provisional until the remote smoke test.
+transformers>=4.51,<6
+trl>=0.26,<2
+peft>=0.15,<1
+datasets>=3,<6
+accelerate>=1,<2
+pyyaml>=6,<7
+pytest>=8,<10
+numpy>=1.26,<3
+# Torch comes from the isolated environment's verified CUDA build; do not upgrade global torch.

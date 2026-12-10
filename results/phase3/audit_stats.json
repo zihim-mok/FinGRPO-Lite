@@ -1,0 +1,28 @@
+{
+  "total_candidates": 128,
+  "strict_parser_success": 31,
+  "old_parse_rate": 0.2422,
+  "fallback_recovered": 46,
+  "recovery_rate_over_failures": 0.3622,
+  "recovered_strict_correct": 0,
+  "recovered_numeric_wrong": 46,
+  "primary_failure_counts": {
+    "Missing Answer Tag": 73,
+    "Unit Mismatch": 8,
+    "Truncated Completion": 22,
+    "Sign Error": 5,
+    "Numeric Error": 17,
+    "Strict Correct": 1,
+    "Malformed Answer Tag": 2
+  },
+  "label_counts": {
+    "missing_answer_tag": 95,
+    "missing_unit": 9,
+    "numeric_error": 30,
+    "unit_mismatch": 9,
+    "sign_error": 5,
+    "strict_correct": 1,
+    "malformed_answer_tag": 2
+  },
+  "truncated_count": 22
+}

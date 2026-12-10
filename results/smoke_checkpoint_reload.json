@@ -1,0 +1,96 @@
+{
+  "model": "/root/rivermind-data/training/smoke/adapter",
+  "dataset": "/root/rivermind-data/finqa/processed/validation.jsonl",
+  "seed": 42,
+  "sampling": {
+    "samples_per_prompt": 1,
+    "max_new_tokens": 256
+  },
+  "metrics": {
+    "num_prompts": 4,
+    "num_candidates": 4,
+    "elapsed_seconds": 39.68397458270192,
+    "seconds_per_prompt": 9.92099364567548,
+    "parse_success_rate": 0.0,
+    "strict_accuracy": 0.0,
+    "binary_distribution": {
+      "0.0": 4,
+      "0.2": 0,
+      "0.5": 0,
+      "1.0": 0
+    },
+    "uar_distribution": {
+      "0.0": 4,
+      "0.2": 0,
+      "0.5": 0,
+      "1.0": 0
+    },
+    "zero_variance_binary_group_ratio": 1.0,
+    "zero_variance_uar_group_ratio": 1.0,
+    "mean_completion_tokens": 204.75,
+    "truncation_rate": 0.25
+  },
+  "rows": [
+    {
+      "id": "JPM/2014/page_65.pdf-2",
+      "answer": "89.69%",
+      "candidates": [
+        {
+          "text": "To calculate the total return of the KBW Bank Index over the five-year period, we need to:\n\n1. Identify the starting value at the beginning of the period.\n2. Identify the ending value at the end of the period.\n3. Calculate the percentage change between these two values.\n\nStarting value = $100.00\nEnding value = $189.69\n\nPercentage change = ((Ending Value - Starting Value) / Starting Value) * 100\n= (($189.69 - $100.00) / $100.00) * 100\n= ($89.69 / $100.00) * 100\n≈ 89.69%\n\nTherefore, the total return of the KBW Bank Index over the five-year period was approximately **89.69%**.",
+          "answer": null,
+          "parsed": false,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 189,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "BLK/2012/page_37.pdf-1",
+      "answer": "73.9%",
+      "candidates": [
+        {
+          "text": "To calculate the percentage, first find the sum of long-term retail/hnw in Americas:\n\n$298,024 million + $776,990 million = $1,075,014 million\n\nThen divide the amount in Americas by the total long-term retail/hnw and multiply by 100:\n\n($298,024 / $403,500) * 100 = 74%\n\nTherefore, the long-term retail/hnw in Americas is 74% of the total long-term retail/hnw.",
+          "answer": null,
+          "parsed": false,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 124,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "id": "TSCO/2017/page_31.pdf-2",
+      "answer": "73.4%",
+      "candidates": [
+        {
+          "text": "To calculate the difference in percentage growth between the S&P 500 and the S&P Retail Index, we need to find the percentage increase for both indices and then subtract them.\n\nFor the S&P 500:\n- Initial value = $100\n- Final value = $211.67\n- Percentage Growth = ((Final Value - Initial Value) / Initial Value) * 100\n= (($211.67 - $100) / $100) * 100\n= ($111.67 / $100) * 100\n≈ 111.67%\n\nFor the S&P Retail Index:\n- Initial value = $100\n- Final value = $286.13\n- Percentage Growth = (($286.13 - $100) / $100) * 100\n= ($186.13 / $100) * 100\n= 186.13%\n\nNow, let's find the difference in percentage growth:\n\nDifference = Percentage Growth of S&P Retail Index - Percentage Growth of S&P ",
+          "answer": null,
+          "parsed": false,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 256,
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "id": "RE/2015/page_33.pdf-4",
+      "answer": "-3.2%",
+      "candidates": [
+        {
+          "text": "To calculate the percentage change in investment income from 2011 to 2012, we need to follow these steps:\n\n1. Identify the investment income for each year.\n2. Calculate the difference between the two years.\n3. Divide the difference by the income of the previous year.\n4. Multiply by 100 to get the percentage.\n\nGiven data:\n- Investment income for 2011: $620.0 million\n- Investment income for 2012: $600.2 million\n\nStep-by-step calculation:\n\n1. Difference = Income in 2012 - Income in 2011\n   Difference = $600.2 million - $620.0 million = -$20.8 million\n\n2. Percentage change = (Difference / Income in 2011) * 100\n   Percentage change = (-$20.8 million / $620.0 million) * 100 ≈ -3.35%\n\nTherefore, the percentage change in investment income from 2011 to 2012 is approximately **-3.35%**.",
+          "answer": null,
+          "parsed": false,
+          "binary_reward": 0.0,
+          "uar_reward": 0.0,
+          "completion_tokens": 250,
+          "truncated": false
+        }
+      ]
+    }
+  ],
+  "peak_gpu_bytes": 3417842688
+}

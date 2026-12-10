@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 395" font-family='-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif'>
+<rect width="700" height="395" fill="#ffffff"/>
+<text x="24" y="34" font-size="19" font-weight="700" fill="#1f2937">Direct answer vs grounded program</text>
+<defs><marker id="ah" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0 0, 9 3.5, 0 7" fill="#6b7280"/></marker></defs>
+<rect x="40" y="70" width="150" height="90" rx="10" fill="#fffbeb" stroke="#e5e7eb"/>
+<text x="115.0" y="103.0" text-anchor="middle" font-size="12.5" fill="#1f2937" font-weight="600">Qwen2.5-1.5B</text>
+<text x="115.0" y="119.0" text-anchor="middle" font-size="12.5" fill="#1f2937">free-form numeric</text>
+<text x="115.0" y="135.0" text-anchor="middle" font-size="12.5" fill="#1f2937">answer in &lt;answer&gt;</text>
+<rect x="40" y="250" width="150" height="90" rx="10" fill="#eff6ff" stroke="#e5e7eb"/>
+<text x="115.0" y="283.0" text-anchor="middle" font-size="12.5" fill="#1f2937" font-weight="600">Qwen2.5-1.5B</text>
+<text x="115.0" y="299.0" text-anchor="middle" font-size="12.5" fill="#1f2937">PROGRAM: op(C3,#0)</text>
+<text x="115.0" y="315.0" text-anchor="middle" font-size="12.5" fill="#1f2937">evidence-cited only</text>
+<rect x="280" y="70" width="160" height="90" rx="10" fill="#fffbeb" stroke="#e5e7eb"/>
+<text x="360.0" y="103.0" text-anchor="middle" font-size="12.5" fill="#1f2937" font-weight="600">Parse 87.5%</text>
+<text x="360.0" y="119.0" text-anchor="middle" font-size="12.5" fill="#1f2937">execute: nothing to</text>
+<text x="360.0" y="135.0" text-anchor="middle" font-size="12.5" fill="#1f2937">check grounding</text>
+<rect x="280" y="250" width="160" height="90" rx="10" fill="#eff6ff" stroke="#e5e7eb"/>
+<text x="360.0" y="283.0" text-anchor="middle" font-size="12.5" fill="#1f2937" font-weight="600">Parse 100%</text>
+<text x="360.0" y="299.0" text-anchor="middle" font-size="12.5" fill="#1f2937">restricted interpreter</text>
+<text x="360.0" y="315.0" text-anchor="middle" font-size="12.5" fill="#1f2937">anti-cheat guards</text>
+<rect x="510" y="70" width="150" height="90" rx="10" fill="#fffbeb" stroke="#fca5a5"/>
+<text x="585.0" y="103.0" text-anchor="middle" font-size="12.5" fill="#1f2937" font-weight="600">strict acc 4.0%</text>
+<text x="585.0" y="119.0" text-anchor="middle" font-size="12.5" fill="#1f2937">CF-D/CF-U fail</text>
+<text x="585.0" y="135.0" text-anchor="middle" font-size="12.5" fill="#1f2937">(context-insensitive)</text>
+<rect x="510" y="250" width="150" height="90" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/>
+<text x="585.0" y="283.0" text-anchor="middle" font-size="12.5" fill="#1f2937" font-weight="600">exec acc 53.4%</text>
+<text x="585.0" y="299.0" text-anchor="middle" font-size="12.5" fill="#1f2937">Mode A CF 54.7%</text>
+<text x="585.0" y="315.0" text-anchor="middle" font-size="12.5" fill="#1f2937">(grounded transfer)</text>
+<line x1="190" y1="115" x2="280" y2="115" stroke="#6b7280" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="190" y1="295" x2="280" y2="295" stroke="#6b7280" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="440" y1="115" x2="510" y2="115" stroke="#6b7280" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="440" y1="295" x2="510" y2="295" stroke="#6b7280" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="40" y="380" font-size="11" fill="#6b7280">Route A: dev n=100 direct answering. Route B: grounded dev n=88 (filtered subset); descriptive comparison, not one benchmark.</text>
+</svg>

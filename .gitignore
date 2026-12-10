@@ -1,0 +1,28 @@
+__pycache__/
+.pytest_cache/
+.pytest_tmp/
+.venv/
+*.egg-info/
+*.pyc
+*.zip
+*.safetensors
+*.bin
+*.pt
+
+# operational helper scripts (never publish)
+.ssh_*.py
+.sftp_*.py
+.stream_*.py
+.ssh/
+
+# raw third-party data stays local; derived packs ship
+data/finqa_raw/
+
+# bulky run logs stay local; JSON artifacts and reports ship
+logs/
+results/*.log
+
+# private job-hunting materials (kept local, never published)
+docs/INTERVIEW_GUIDE_CN.md
+docs/RESUME_BULLETS.md
+.workbuddy/

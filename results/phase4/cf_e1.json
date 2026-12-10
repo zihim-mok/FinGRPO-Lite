@@ -1,0 +1,668 @@
+{
+  "model": "/root/rivermind-data/training/e1_binary/adapter",
+  "dataset": "/root/rivermind-data/finqa/data/twinfinqa_dev.jsonl",
+  "n": 64,
+  "elapsed_seconds": 253.0,
+  "by_type": {
+    "CF-R": {
+      "n": 30,
+      "strict_accuracy": 0.06666666666666667,
+      "parse_rate": 0.9,
+      "truncation_rate": 0.03333333333333333
+    },
+    "CF-D": {
+      "n": 29,
+      "strict_accuracy": 0.0,
+      "parse_rate": 0.9310344827586207,
+      "truncation_rate": 0.0
+    },
+    "CF-U": {
+      "n": 5,
+      "strict_accuracy": 0.0,
+      "parse_rate": 1.0,
+      "truncation_rate": 0.0
+    }
+  },
+  "rows": [
+    {
+      "variant_id": "ADI/2011/page_81.pdf-1::CF-R",
+      "original_id": "ADI/2011/page_81.pdf-1",
+      "variant_type": "CF-R",
+      "new_answer": "97.61643316925407042786823173%",
+      "prediction": "70%",
+      "strict_correct": false,
+      "completion_tokens": 79,
+      "truncated": false
+    },
+    {
+      "variant_id": "ADI/2011/page_81.pdf-1::CF-D",
+      "original_id": "ADI/2011/page_81.pdf-1",
+      "variant_type": "CF-D",
+      "new_answer": "65.07762211283604695191215449%",
+      "prediction": "60%",
+      "strict_correct": false,
+      "completion_tokens": 83,
+      "truncated": false
+    },
+    {
+      "variant_id": "GIS/2012/page_64.pdf-2::CF-R",
+      "original_id": "GIS/2012/page_64.pdf-2",
+      "variant_type": "CF-R",
+      "new_answer": "117.3789173789173789173789174%",
+      "prediction": "29.2%",
+      "strict_correct": false,
+      "completion_tokens": 64,
+      "truncated": false
+    },
+    {
+      "variant_id": "GIS/2012/page_64.pdf-2::CF-D",
+      "original_id": "GIS/2012/page_64.pdf-2",
+      "variant_type": "CF-D",
+      "new_answer": "78.25261158594491927825261159%",
+      "prediction": "82.4%",
+      "strict_correct": false,
+      "completion_tokens": 64,
+      "truncated": false
+    },
+    {
+      "variant_id": "LKQ/2018/page_83.pdf-3::CF-R",
+      "original_id": "LKQ/2018/page_83.pdf-3",
+      "variant_type": "CF-R",
+      "new_answer": "74.28571428571428571428571429%",
+      "prediction": "78%",
+      "strict_correct": false,
+      "completion_tokens": 69,
+      "truncated": false
+    },
+    {
+      "variant_id": "LKQ/2018/page_83.pdf-3::CF-D",
+      "original_id": "LKQ/2018/page_83.pdf-3",
+      "variant_type": "CF-D",
+      "new_answer": "49.52380952380952380952380952%",
+      "prediction": "52%",
+      "strict_correct": false,
+      "completion_tokens": 69,
+      "truncated": false
+    },
+    {
+      "variant_id": "UNP/2007/page_65.pdf-1::CF-R",
+      "original_id": "UNP/2007/page_65.pdf-1",
+      "variant_type": "CF-R",
+      "new_answer": "10.5859375%",
+      "prediction": "81.3%",
+      "strict_correct": false,
+      "completion_tokens": 36,
+      "truncated": false
+    },
+    {
+      "variant_id": "UNP/2007/page_65.pdf-1::CF-D",
+      "original_id": "UNP/2007/page_65.pdf-1",
+      "variant_type": "CF-D",
+      "new_answer": "7.057291666666666666666666667%",
+      "prediction": "6.4%",
+      "strict_correct": false,
+      "completion_tokens": 34,
+      "truncated": false
+    },
+    {
+      "variant_id": "GPN/2009/page_70.pdf-3::CF-R",
+      "original_id": "GPN/2009/page_70.pdf-3",
+      "variant_type": "CF-R",
+      "new_answer": "130.8797035054305862974211149%",
+      "prediction": "68%",
+      "strict_correct": false,
+      "completion_tokens": 97,
+      "truncated": false
+    },
+    {
+      "variant_id": "GPN/2009/page_70.pdf-3::CF-D",
+      "original_id": "GPN/2009/page_70.pdf-3",
+      "variant_type": "CF-D",
+      "new_answer": "96.04159159932053327842693159%",
+      "prediction": "68%",
+      "strict_correct": false,
+      "completion_tokens": 89,
+      "truncated": false
+    },
+    {
+      "variant_id": "AON/2010/page_115.pdf-2::CF-R",
+      "original_id": "AON/2010/page_115.pdf-2",
+      "variant_type": "CF-R",
+      "new_answer": "66.93548387096774193548387097%",
+      "prediction": "32%",
+      "strict_correct": false,
+      "completion_tokens": 152,
+      "truncated": false
+    },
+    {
+      "variant_id": "AON/2010/page_115.pdf-2::CF-D",
+      "original_id": "AON/2010/page_115.pdf-2",
+      "variant_type": "CF-D",
+      "new_answer": "11.29032258064516129032258065%",
+      "prediction": "20%",
+      "strict_correct": false,
+      "completion_tokens": 46,
+      "truncated": false
+    },
+    {
+      "variant_id": "GIS/2019/page_37.pdf-1::CF-R",
+      "original_id": "GIS/2019/page_37.pdf-1",
+      "variant_type": "CF-R",
+      "new_answer": "146.0237443329783022076987849%",
+      "prediction": "25.0%",
+      "strict_correct": false,
+      "completion_tokens": 96,
+      "truncated": false
+    },
+    {
+      "variant_id": "GIS/2019/page_37.pdf-1::CF-D",
+      "original_id": "GIS/2019/page_37.pdf-1",
+      "variant_type": "CF-D",
+      "new_answer": "73.01187216648915110384939245%",
+      "prediction": "75%",
+      "strict_correct": false,
+      "completion_tokens": 88,
+      "truncated": false
+    },
+    {
+      "variant_id": "PNC/2018/page_171.pdf-2::CF-R",
+      "original_id": "PNC/2018/page_171.pdf-2",
+      "variant_type": "CF-R",
+      "new_answer": "57.90425513415758081624845671%",
+      "prediction": "80.0%",
+      "strict_correct": false,
+      "completion_tokens": 63,
+      "truncated": false
+    },
+    {
+      "variant_id": "PNC/2018/page_171.pdf-2::CF-D",
+      "original_id": "PNC/2018/page_171.pdf-2",
+      "variant_type": "CF-D",
+      "new_answer": "5.269503422771720544165637806%",
+      "prediction": "10.0%",
+      "strict_correct": false,
+      "completion_tokens": 63,
+      "truncated": false
+    },
+    {
+      "variant_id": "APTV/2014/page_49.pdf-3::CF-R",
+      "original_id": "APTV/2014/page_49.pdf-3",
+      "variant_type": "CF-R",
+      "new_answer": "158.585%",
+      "prediction": "30.82%",
+      "strict_correct": false,
+      "completion_tokens": 72,
+      "truncated": false
+    },
+    {
+      "variant_id": "APTV/2014/page_49.pdf-3::CF-D",
+      "original_id": "APTV/2014/page_49.pdf-3",
+      "variant_type": "CF-D",
+      "new_answer": "68.92%",
+      "prediction": "30.82%",
+      "strict_correct": false,
+      "completion_tokens": 34,
+      "truncated": false
+    },
+    {
+      "variant_id": "UNP/2011/page_21.pdf-4::CF-R",
+      "original_id": "UNP/2011/page_21.pdf-4",
+      "variant_type": "CF-R",
+      "new_answer": "68.46667151881035651764201139%",
+      "prediction": "30.1%",
+      "strict_correct": false,
+      "completion_tokens": 34,
+      "truncated": false
+    },
+    {
+      "variant_id": "UNP/2011/page_21.pdf-4::CF-D",
+      "original_id": "UNP/2011/page_21.pdf-4",
+      "variant_type": "CF-D",
+      "new_answer": "45.64444767920690434509467426%",
+      "prediction": "27.1%",
+      "strict_correct": false,
+      "completion_tokens": 70,
+      "truncated": false
+    },
+    {
+      "variant_id": "GIS/2019/page_37.pdf-3::CF-R",
+      "original_id": "GIS/2019/page_37.pdf-3",
+      "variant_type": "CF-R",
+      "new_answer": "226%",
+      "prediction": null,
+      "strict_correct": false,
+      "completion_tokens": 256,
+      "truncated": true
+    },
+    {
+      "variant_id": "GIS/2019/page_37.pdf-3::CF-D",
+      "original_id": "GIS/2019/page_37.pdf-3",
+      "variant_type": "CF-D",
+      "new_answer": "-16%",
+      "prediction": null,
+      "strict_correct": false,
+      "completion_tokens": 197,
+      "truncated": false
+    },
+    {
+      "variant_id": "AMT/2010/page_34.pdf-1::CF-R",
+      "original_id": "AMT/2010/page_34.pdf-1",
+      "variant_type": "CF-R",
+      "new_answer": "60.13360933383515242754986827%",
+      "prediction": null,
+      "strict_correct": false,
+      "completion_tokens": 203,
+      "truncated": false
+    },
+    {
+      "variant_id": "AMT/2010/page_34.pdf-1::CF-D",
+      "original_id": "AMT/2010/page_34.pdf-1",
+      "variant_type": "CF-D",
+      "new_answer": "6.755739555890101618366578848%",
+      "prediction": null,
+      "strict_correct": false,
+      "completion_tokens": 197,
+      "truncated": false
+    },
+    {
+      "variant_id": "LKQ/2010/page_84.pdf-2::CF-R",
+      "original_id": "LKQ/2010/page_84.pdf-2",
+      "variant_type": "CF-R",
+      "new_answer": "75.43706293706293706293706294%",
+      "prediction": "-21.8%",
+      "strict_correct": false,
+      "completion_tokens": 52,
+      "truncated": false
+    },
+    {
+      "variant_id": "LKQ/2010/page_84.pdf-2::CF-D",
+      "original_id": "LKQ/2010/page_84.pdf-2",
+      "variant_type": "CF-D",
+      "new_answer": "16.95804195804195804195804196%",
+      "prediction": "-11.5%",
+      "strict_correct": false,
+      "completion_tokens": 50,
+      "truncated": false
+    },
+    {
+      "variant_id": "AMT/2008/page_32.pdf-3::CF-R",
+      "original_id": "AMT/2008/page_32.pdf-3",
+      "variant_type": "CF-R",
+      "new_answer": "99.62616822429906542056074766%",
+      "prediction": "-35.7%",
+      "strict_correct": false,
+      "completion_tokens": 60,
+      "truncated": false
+    },
+    {
+      "variant_id": "AMT/2008/page_32.pdf-3::CF-D",
+      "original_id": "AMT/2008/page_32.pdf-3",
+      "variant_type": "CF-D",
+      "new_answer": "33.08411214953271028037383178%",
+      "prediction": "-27.0%",
+      "strict_correct": false,
+      "completion_tokens": 51,
+      "truncated": false
+    },
+    {
+      "variant_id": "TSCO/2017/page_31.pdf-1::CF-R",
+      "original_id": "TSCO/2017/page_31.pdf-1",
+      "variant_type": "CF-R",
+      "new_answer": "161.21%",
+      "prediction": "161.21%",
+      "strict_correct": true,
+      "completion_tokens": 67,
+      "truncated": false
+    },
+    {
+      "variant_id": "TSCO/2017/page_31.pdf-1::CF-D",
+      "original_id": "TSCO/2017/page_31.pdf-1",
+      "variant_type": "CF-D",
+      "new_answer": "74.14%",
+      "prediction": "-6.86%",
+      "strict_correct": false,
+      "completion_tokens": 58,
+      "truncated": false
+    },
+    {
+      "variant_id": "PNC/2013/page_112.pdf-2::CF-R",
+      "original_id": "PNC/2013/page_112.pdf-2",
+      "variant_type": "CF-R",
+      "new_answer": "9.446538567619748092304863473%",
+      "prediction": "7.0%",
+      "strict_correct": false,
+      "completion_tokens": 97,
+      "truncated": false
+    },
+    {
+      "variant_id": "PNC/2013/page_112.pdf-2::CF-D",
+      "original_id": "PNC/2013/page_112.pdf-2",
+      "variant_type": "CF-D",
+      "new_answer": "6.297692378413165394869908982%",
+      "prediction": "13.6%",
+      "strict_correct": false,
+      "completion_tokens": 88,
+      "truncated": false
+    },
+    {
+      "variant_id": "HOLX/2015/page_98.pdf-2::CF-R",
+      "original_id": "HOLX/2015/page_98.pdf-2",
+      "variant_type": "CF-R",
+      "new_answer": "45.46419098143236074270557029%",
+      "prediction": "-14.0%",
+      "strict_correct": false,
+      "completion_tokens": 61,
+      "truncated": false
+    },
+    {
+      "variant_id": "HOLX/2015/page_98.pdf-2::CF-D",
+      "original_id": "HOLX/2015/page_98.pdf-2",
+      "variant_type": "CF-D",
+      "new_answer": "-3.023872679045092838196286472%",
+      "prediction": "-1%",
+      "strict_correct": false,
+      "completion_tokens": 174,
+      "truncated": false
+    },
+    {
+      "variant_id": "HOLX/2007/page_128.pdf-2::CF-R",
+      "original_id": "HOLX/2007/page_128.pdf-2",
+      "variant_type": "CF-R",
+      "new_answer": "4.69174977334542157751586582%",
+      "prediction": "36.8%",
+      "strict_correct": false,
+      "completion_tokens": 61,
+      "truncated": false
+    },
+    {
+      "variant_id": "HOLX/2007/page_128.pdf-2::CF-D",
+      "original_id": "HOLX/2007/page_128.pdf-2",
+      "variant_type": "CF-D",
+      "new_answer": "3.12783318223028105167724388%",
+      "prediction": "34.5%",
+      "strict_correct": false,
+      "completion_tokens": 125,
+      "truncated": false
+    },
+    {
+      "variant_id": "UNP/2014/page_35.pdf-4::CF-R",
+      "original_id": "UNP/2014/page_35.pdf-4",
+      "variant_type": "CF-R",
+      "new_answer": "62.35526894328008207533343104%",
+      "prediction": "33.3%",
+      "strict_correct": false,
+      "completion_tokens": 63,
+      "truncated": false
+    },
+    {
+      "variant_id": "UNP/2014/page_35.pdf-4::CF-D",
+      "original_id": "UNP/2014/page_35.pdf-4",
+      "variant_type": "CF-D",
+      "new_answer": "8.236845962186721383555620695%",
+      "prediction": "10.0%",
+      "strict_correct": false,
+      "completion_tokens": 64,
+      "truncated": false
+    },
+    {
+      "variant_id": "INTC/2013/page_29.pdf-2::CF-R",
+      "original_id": "INTC/2013/page_29.pdf-2",
+      "variant_type": "CF-R",
+      "new_answer": "10.07893139040680024286581664%",
+      "prediction": "54.3%",
+      "strict_correct": false,
+      "completion_tokens": 49,
+      "truncated": false
+    },
+    {
+      "variant_id": "INTC/2013/page_29.pdf-2::CF-D",
+      "original_id": "INTC/2013/page_29.pdf-2",
+      "variant_type": "CF-D",
+      "new_answer": "15.11839708561020036429872495%",
+      "prediction": "36.8%",
+      "strict_correct": false,
+      "completion_tokens": 48,
+      "truncated": false
+    },
+    {
+      "variant_id": "INTC/2013/page_29.pdf-2::CF-U",
+      "original_id": "INTC/2013/page_29.pdf-2",
+      "variant_type": "CF-U",
+      "new_answer": "15.11839708561020036429872495%",
+      "prediction": "50%",
+      "strict_correct": false,
+      "completion_tokens": 155,
+      "truncated": false
+    },
+    {
+      "variant_id": "UNP/2013/page_54.pdf-1::CF-R",
+      "original_id": "UNP/2013/page_54.pdf-1",
+      "variant_type": "CF-R",
+      "new_answer": "24.99238037183785431270953977%",
+      "prediction": "15.6%",
+      "strict_correct": false,
+      "completion_tokens": 85,
+      "truncated": false
+    },
+    {
+      "variant_id": "UNP/2013/page_54.pdf-1::CF-D",
+      "original_id": "UNP/2013/page_54.pdf-1",
+      "variant_type": "CF-D",
+      "new_answer": "16.66158691455856954180635985%",
+      "prediction": "31.5%",
+      "strict_correct": false,
+      "completion_tokens": 34,
+      "truncated": false
+    },
+    {
+      "variant_id": "UNP/2013/page_54.pdf-1::CF-U",
+      "original_id": "UNP/2013/page_54.pdf-1",
+      "variant_type": "CF-U",
+      "new_answer": "16.66158691455856954180635985%",
+      "prediction": "15.6%",
+      "strict_correct": false,
+      "completion_tokens": 58,
+      "truncated": false
+    },
+    {
+      "variant_id": "UNP/2006/page_37.pdf-1::CF-R",
+      "original_id": "UNP/2006/page_37.pdf-1",
+      "variant_type": "CF-R",
+      "new_answer": "99.48706512042818911685994648%",
+      "prediction": "10%",
+      "strict_correct": false,
+      "completion_tokens": 48,
+      "truncated": false
+    },
+    {
+      "variant_id": "UNP/2006/page_37.pdf-1::CF-D",
+      "original_id": "UNP/2006/page_37.pdf-1",
+      "variant_type": "CF-D",
+      "new_answer": "66.32471008028545941123996432%",
+      "prediction": "61.5%",
+      "strict_correct": false,
+      "completion_tokens": 58,
+      "truncated": false
+    },
+    {
+      "variant_id": "UNP/2006/page_37.pdf-1::CF-U",
+      "original_id": "UNP/2006/page_37.pdf-1",
+      "variant_type": "CF-U",
+      "new_answer": "66.32471008028545941123996432%",
+      "prediction": "11.9%",
+      "strict_correct": false,
+      "completion_tokens": 138,
+      "truncated": false
+    },
+    {
+      "variant_id": "AON/2009/page_48.pdf-4::CF-R",
+      "original_id": "AON/2009/page_48.pdf-4",
+      "variant_type": "CF-R",
+      "new_answer": "33.83333333333333333333333333%",
+      "prediction": "12%",
+      "strict_correct": false,
+      "completion_tokens": 165,
+      "truncated": false
+    },
+    {
+      "variant_id": "AON/2009/page_48.pdf-4::CF-D",
+      "original_id": "AON/2009/page_48.pdf-4",
+      "variant_type": "CF-D",
+      "new_answer": "22.55555555555555555555555556%",
+      "prediction": "16.0%",
+      "strict_correct": false,
+      "completion_tokens": 36,
+      "truncated": false
+    },
+    {
+      "variant_id": "KHC/2016/page_23.pdf-1::CF-R",
+      "original_id": "KHC/2016/page_23.pdf-1",
+      "variant_type": "CF-R",
+      "new_answer": "8.835341365461847389558232932%",
+      "prediction": "29.0%",
+      "strict_correct": false,
+      "completion_tokens": 40,
+      "truncated": false
+    },
+    {
+      "variant_id": "KHC/2016/page_23.pdf-1::CF-D",
+      "original_id": "KHC/2016/page_23.pdf-1",
+      "variant_type": "CF-D",
+      "new_answer": "13.2530120481927710843373494%",
+      "prediction": "29%",
+      "strict_correct": false,
+      "completion_tokens": 89,
+      "truncated": false
+    },
+    {
+      "variant_id": "ETR/2002/page_86.pdf-1::CF-R",
+      "original_id": "ETR/2002/page_86.pdf-1",
+      "variant_type": "CF-R",
+      "new_answer": "156.7689480580044857986720259%",
+      "prediction": "-20%",
+      "strict_correct": false,
+      "completion_tokens": 40,
+      "truncated": false
+    },
+    {
+      "variant_id": "ETR/2002/page_86.pdf-1::CF-D",
+      "original_id": "ETR/2002/page_86.pdf-1",
+      "variant_type": "CF-D",
+      "new_answer": "71.17929870533632386578135063%",
+      "prediction": "-20%",
+      "strict_correct": false,
+      "completion_tokens": 40,
+      "truncated": false
+    },
+    {
+      "variant_id": "ETFC/2011/page_82.pdf-3::CF-R",
+      "original_id": "ETFC/2011/page_82.pdf-3",
+      "variant_type": "CF-R",
+      "new_answer": "11.0433254058525488574087478%",
+      "prediction": "8.7%",
+      "strict_correct": false,
+      "completion_tokens": 44,
+      "truncated": false
+    },
+    {
+      "variant_id": "ETFC/2011/page_82.pdf-3::CF-D",
+      "original_id": "ETFC/2011/page_82.pdf-3",
+      "variant_type": "CF-D",
+      "new_answer": "7.362216937235032571605831868%",
+      "prediction": "18%",
+      "strict_correct": false,
+      "completion_tokens": 77,
+      "truncated": false
+    },
+    {
+      "variant_id": "MRO/2011/page_73.pdf-2::CF-R",
+      "original_id": "MRO/2011/page_73.pdf-2",
+      "variant_type": "CF-R",
+      "new_answer": "$202",
+      "prediction": null,
+      "strict_correct": false,
+      "completion_tokens": 45,
+      "truncated": false
+    },
+    {
+      "variant_id": "CAT/2017/page_85.pdf-3::CF-R",
+      "original_id": "CAT/2017/page_85.pdf-3",
+      "variant_type": "CF-R",
+      "new_answer": "43.99441340782122905027932961%",
+      "prediction": "44%",
+      "strict_correct": true,
+      "completion_tokens": 242,
+      "truncated": false
+    },
+    {
+      "variant_id": "CAT/2017/page_85.pdf-3::CF-D",
+      "original_id": "CAT/2017/page_85.pdf-3",
+      "variant_type": "CF-D",
+      "new_answer": "29.32960893854748603351955307%",
+      "prediction": "36%",
+      "strict_correct": false,
+      "completion_tokens": 122,
+      "truncated": false
+    },
+    {
+      "variant_id": "CAT/2017/page_85.pdf-3::CF-U",
+      "original_id": "CAT/2017/page_85.pdf-3",
+      "variant_type": "CF-U",
+      "new_answer": "29.32960893854748603351955307%",
+      "prediction": "44.1%",
+      "strict_correct": false,
+      "completion_tokens": 120,
+      "truncated": false
+    },
+    {
+      "variant_id": "JPM/2008/page_85.pdf-3::CF-R",
+      "original_id": "JPM/2008/page_85.pdf-3",
+      "variant_type": "CF-R",
+      "new_answer": "16.40256487921591375629790971%",
+      "prediction": "$204,156",
+      "strict_correct": false,
+      "completion_tokens": 77,
+      "truncated": false
+    },
+    {
+      "variant_id": "JPM/2008/page_85.pdf-3::CF-D",
+      "original_id": "JPM/2008/page_85.pdf-3",
+      "variant_type": "CF-D",
+      "new_answer": "10.93504325281060917086527314%",
+      "prediction": "$136,104",
+      "strict_correct": false,
+      "completion_tokens": 81,
+      "truncated": false
+    },
+    {
+      "variant_id": "JPM/2008/page_85.pdf-3::CF-U",
+      "original_id": "JPM/2008/page_85.pdf-3",
+      "variant_type": "CF-U",
+      "new_answer": "10.93504325281060917086527314%",
+      "prediction": "$136104000",
+      "strict_correct": false,
+      "completion_tokens": 60,
+      "truncated": false
+    },
+    {
+      "variant_id": "UNP/2008/page_77.pdf-1::CF-R",
+      "original_id": "UNP/2008/page_77.pdf-1",
+      "variant_type": "CF-R",
+      "new_answer": "21.50390625%",
+      "prediction": "19.9%",
+      "strict_correct": false,
+      "completion_tokens": 57,
+      "truncated": false
+    },
+    {
+      "variant_id": "UNP/2008/page_77.pdf-1::CF-D",
+      "original_id": "UNP/2008/page_77.pdf-1",
+      "variant_type": "CF-D",
+      "new_answer": "14.3359375%",
+      "prediction": "14.2%",
+      "strict_correct": false,
+      "completion_tokens": 54,
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# P2/P3 shared GRPO config: identical pool, steps, lr, seed; only reward_mode differs.
+# P2: --mode binary_exec ; P3: --mode cger. Both start from the SAME P1 adapter.
+model_name: /root/rivermind-data/models/models/Qwen--Qwen2.5-1.5B-Instruct/snapshots/master
+adapter_path: /root/rivermind-data/phase5/p1_sft/adapter
+seed: 42
+precision: bf16
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.0
+learning_rate: 0.000005
+num_generations: 4
+max_completion_length: 160
+gradient_accumulation_steps: 4
+per_device_train_batch_size: 4
+max_steps: 30
+reward_mode: binary_exec
+logging_steps: 1
+wall_clock_minutes: 25
+strict_cger_pool: true

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family='-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif'>
+<rect width="700" height="400" fill="#ffffff"/>
+<text x="24" y="34" font-size="19" font-weight="700" fill="#1f2937">CGER differentiated-reward trigger rate and the real case</text>
+<defs><marker id="ah" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0 0, 9 3.5, 0 7" fill="#6b7280"/></marker></defs>
+<rect x="30" y="70" width="300" height="96" rx="10" fill="#f5f3ff" stroke="#e5e7eb"/>
+<text x="180.0" y="106.0" text-anchor="middle" font-size="12.5" fill="#1f2937" font-weight="600">480 training completions (P3)</text>
+<text x="180.0" y="122.0" text-anchor="middle" font-size="12.5" fill="#1f2937">reward 0.0 x 277 / 1.0 x 200</text>
+<text x="180.0" y="138.0" text-anchor="middle" font-size="12.5" fill="#1f2937">graded: 0.5 x2, 0.75 x1  =  0.6%</text>
+<rect x="370" y="70" width="300" height="96" rx="10" fill="#eff6ff" stroke="#e5e7eb"/>
+<text x="520.0" y="98.0" text-anchor="middle" font-size="12.5" fill="#1f2937" font-weight="600">88 dev completions re-scored offline</text>
+<text x="520.0" y="114.0" text-anchor="middle" font-size="12.5" fill="#1f2937">P1: 0 divergences  /  P3: 1 divergence</text>
+<text x="520.0" y="130.0" text-anchor="middle" font-size="12.5" fill="#1f2937">MRO/2015: orig ok, 2 CF wrong</text>
+<text x="520.0" y="146.0" text-anchor="middle" font-size="12.5" fill="#1f2937">Binary 1.0 vs CGER 0.5</text>
+<rect x="30" y="220" width="640" height="110" rx="10" fill="#f3f4f6" stroke="#e5e7eb"/>
+<text x="350.0" y="263.0" text-anchor="middle" font-size="12.5" fill="#1f2937" font-weight="600">zero-variance groups: P2 76/120 (63.3%)  vs  P3 79/120 (65.8%)  -  arms use independent rollouts, not paired</text>
+<text x="350.0" y="279.0" text-anchor="middle" font-size="12.5" fill="#1f2937">CGER &lt;= Binary by construction (early exit on original failure); divergence requires partial CF failure</text>
+<text x="350.0" y="295.0" text-anchor="middle" font-size="12.5" fill="#1f2937">post-SFT programs are mostly all-consistent or all-wrong, so the discriminative regime is rare</text>
+<line x1="330" y1="118" x2="370" y2="118" stroke="#6b7280" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="30" y="380" font-size="11" fill="#6b7280">Training rollouts were not persisted (process flaw, recorded); the offline re-scoring above is fully reproducible via scripts/final_audit.py.</text>
+</svg>

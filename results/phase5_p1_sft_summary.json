@@ -1,0 +1,21 @@
+{
+  "model": "/root/rivermind-data/models/models/Qwen--Qwen2.5-1.5B-Instruct/snapshots/master",
+  "config": "configs/sft_grounded.yaml",
+  "n_samples": 489,
+  "optimizer_steps": 62,
+  "train_elapsed_seconds": 213.90163987595588,
+  "peak_memory_bytes": 8252113408,
+  "training_metrics": {
+    "train_runtime": 213.6405,
+    "train_samples_per_second": 4.578,
+    "train_steps_per_second": 0.29,
+    "total_flos": 1.0932251915440128e+16,
+    "train_loss": 0.17967764744835515,
+    "entropy": 0.14536244307573026,
+    "mean_token_accuracy": 0.9474725723266602,
+    "num_tokens": 1224084.0,
+    "epoch": 2.0
+  },
+  "adapter": "/root/rivermind-data/phase5/p1_sft/adapter",
+  "assistant_only_check": "PROGRAM: divide(C2, C20), multiply(#0, CONST_100)<|im_end|>\n"
+}

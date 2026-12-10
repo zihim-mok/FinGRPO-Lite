@@ -1,0 +1,2046 @@
+{
+ "model": "/root/rivermind-data/models/models/Qwen--Qwen2.5-1.5B-Instruct/snapshots/master",
+ "metrics": {
+  "variant": "p0",
+  "num_prompts": 48,
+  "num_candidates": 192,
+  "elapsed_seconds": 284.7,
+  "seconds_per_prompt": 5.93,
+  "parse_success_rate": 0.2604166666666667,
+  "strict_accuracy": 0.036458333333333336,
+  "binary_distribution": {
+   "0.0": 185,
+   "0.2": 0,
+   "0.5": 0,
+   "1.0": 7
+  },
+  "uar_distribution": {
+   "0.0": 181,
+   "0.2": 1,
+   "0.5": 3,
+   "1.0": 7
+  },
+  "zero_variance_binary_group_ratio": 0.8958333333333334,
+  "zero_variance_uar_group_ratio": 0.875,
+  "mean_completion_tokens": 170.68229166666666,
+  "truncation_rate": 0.19270833333333334
+ },
+ "rows": [
+  {
+   "id": "VLO/2012/page_27.pdf-2",
+   "answer": "68.55%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage decline for each group from 2007 to 2008, I'll use the formula:\n\nPercentage Decline = [(Value in 2007 - Value in 2008) / Value in 2007] * 100%\n\nFor Valero Common Stock:\n(31.45 - 100) / 100 = -68.55%\n|-68.55%|\n\nFor S&P 500:\n(63.00 - 100) / 100 = -37.00%\n|-37.00%|\n\nFor Old Peer Group:\n(80.98 - 100) / 100 = -19.02%\n|-19.02%|\n\nFor New Peer Group:\n(66.27 - 100) / 100 = -33.73%\n|-33.73%|\n\nThe largest percentage decline from 2007-2008 among these four groups was in the **Old Peer Group** at -19.02%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 254,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the declines:\n\nValero common stock - ((100 - 31.45) / 100) * 100 = 68.95%\n\nS&P 500 - ((100 - 63.00) / 100) * 100 = 37.00%\n\nOld Peer Group - ((100 - 80.98) / 100) * 100 = 19.02%\n\nNew Peer Group - ((100 - 66.27) / 100) * 100 = 33.93%\n\nThe largest decline in percentage was from the Old Peer Group, at 19.02%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 169,
+     "truncated": false
+    },
+    {
+     "text": "To find the biggest decline, we need to calculate the annual returns for 2007, 2008, 2009, 2010, 2011, and 2012 for each group:\n\n- Valero common stock: Declined from 31.45% in 2007 to 25.09% in 2008, which is -16.21%\n- S&P 500: Decreased from 63.00% to 79.67%, which is -16.42%\n- Old Peer Group: From 80.98% to 76.54%, which is -11.29%\n- New Peer Group: From 66.27% to 86.87%, which is +21.05%\n\nThe biggest decline from 2007-2008 was 11.29% in the old peer group.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 223,
+     "truncated": false
+    },
+    {
+     "text": "To find the biggest decline, I'll calculate the percentage decrease for each group from 2007-2008:\n\nValero Common Stock:\n(31.45 - 100) / 100 * 100 = -68.5%\n\nS&P 500:\n(63.00 - 100) / 100 * 100 = -37%\n\nOld Peer Group:\n(80.98 - 100) / 100 * 100 = -20%\n\nNew Peer Group:\n(66.27 - 100) / 100 * 100 = -33.7%\n\nThe largest negative value is -68.5%, which corresponds to Valero Common Stock.\n\nTherefore, the biggest decline in percentage, from 2007-2008, among the four groups is -68.5%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 209,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "HUM/2004/page_78.pdf-1",
+   "answer": "5.38%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage of property and equipment and other assets among the total assets, follow these steps:\n\n1. Identify the total assets by adding up all asset values in thousands:\n   Cash and cash equivalents: 15,270\n   Investment securities: 84,527\n   Premiums receivable and other current assets: 20,616\n   Property and equipment and other assets: 68,470\n   Medical and other expenses payable: -71,063\n   Other current liabilities: -21,604\n   Other liabilities: -82\n   Total Assets = 15,270 + 84,527 + 20,616 + 68,470 - 71,063 - 21,604 - 82\n\n2. Calculate the percentage:\n   ((68,470 / 296,592) * 100)\n\nPercentage = (68,470 / 296,592) * 100 ≈ 23.03%\n\nTherefore, <answer>2",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "<answer>49</answer>",
+     "answer": "49",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 8,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage of property and equipment and other assets among the total assets, you need to follow these steps:\n\n1. Identify the values for \"property and equipment and other assets\" and \"total assets\":\n   Property and Equipment and Other Assets: $68,470,000\n   Total Assets: $967,470,000\n\n2. Divide the amount of \"property and equipment and other assets\" by the total assets.\n   Percentage = (Property and Equipment and Other Assets / Total Assets) * 100\n   \n   Percentage = ($68,470,000 / $967,470,000) * 100 ≈ 7.08%\n\nTherefore, the percentage of property and equipment and other assets among the total assets is 7.08%. \n\n<answer>7.08</answer>",
+     "answer": "7.08",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 192,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage, first sum up total assets:\n\nTotal Assets = Cash & Cash Equivalents + Investment Securities + Premiums Receivable and Other Current Assets + Property and Equipment and Other Assets + Medical and Other Expenses Payable + Other Current Liabilities + Other Liabilities\n\nTotal Assets = $15270 + $84527 + $20616 + $6847 + (-$71063) + ($-21604) + $(-$82)\n\nTotal Assets = $49738\n\nNow, divide Property and Equipment and Other Assets by Total Assets and multiply by 100% to get the percentage:\n\n(6847 / 49738) * 100% = 13.74%\n\nTherefore, the percentage of property and equipment and other assets among the total assets is 13.74%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 194,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "SLB/2009/page_46.pdf-3",
+   "answer": "-23%",
+   "candidates": [
+    {
+     "text": "The average price per share decreased from $82.95 in 2007 to $63.91 in 2009.\n\n<answer>63.91 - 82.95 = -19.04</answer>",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 58,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the change in average price per share from 2007 to 2009:\n\n- Average price paid per share in 2007: $82.95\n- Average price paid per share in 2009: $63.91\n\nDecrease = Average price paid per share in 2007 - Average price paid per share in 2009\nDecrease = $82.95 - $63.91\nDecrease = $19.04",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 115,
+     "truncated": false
+    },
+    {
+     "text": "The change in average price per share from 2007 to 2009 is calculated as follows:\n\nAverage price in 2007 = $82.95\nAverage price in 2009 = $63.91\n\nDecrease = Average price in 2007 - Average price in 2009\n         = $82.95 - $63.91\n         = $19.04\n\nTherefore, the average price per share decreased by $19.04 from 2007 to 2009.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 130,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage decrease in the average price per share from 2007 to 2009, we need to use the formula for calculating the percentage change:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100 \\]\n\nLet's plug in the values:\n\n- New value (average price per share in 2009): $63.91\n- Old value (average price per share in 2007): $82.95\n\nNow, perform the calculation:\n\n\\[ \\text{Percentage Decrease} = \\left( \\frac{63.91 - 82.95}{82.95} \\right) \\times 100 \\]\n\\[ \\text{Percentage Decrease} = \\left( \\frac{-19.04}{82.95} \\right) \\times 100 \\]\n\\[ \\text{Percentage Decrease} = -0.2289 \\times 100 \\]\n\\[ \\text{Percentage Decrease} = -22.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    }
+   ]
+  },
+  {
+   "id": "RE/2006/page_31.pdf-4",
+   "answer": "13.5%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage change, we need to use the formula:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100 \\]\n\nFrom the table, we see:\n- Net Reserves in 2005: $450.5 million\n- Net Reserves in 2006: $511.4 million\n\nPlugging these values into our formula gives us:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{511.4 - 450.5}{450.5} \\right) \\times 100 \\]\n\\[ \\text{Percentage Change} = \\left( \\frac{60.9}{450.5} \\right) \\times 100 \\]\n\\[ \\text{Percentage Change} = 0.1364 \\times 100 \\]\n\\[ \\text{Percentage Change} = 13.64\\% \\]\n\nTherefore, the percentage change in the net reserves from 2005 to 2006 was **+",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage change in net reserves from 2005 to 2006:\n\n1. Identify the net reserves for each year:\n   - 2005: $450.5 million\n   - 2006: $511.4 million\n\n2. Use the formula for percentage change:\n   Percentage Change = ((New Value - Original Value) / Original Value) * 100\n   \n   Plugging in the values:\n   Percentage Change = (($511.4 million - $450.5 million) / $450.5 million) * 100\n   \n3. Calculate:\n   Percentage Change = ($60.9 million / $450.5 million) * 100 ≈ 13.59%\n\nTherefore, the percentage change in net reserves from 2005 to 2006 was approximately **13.59%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 203,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change, we use the formula:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100 \\]\n\nFor net reserves from 2005 to 2006:\n\n\\[\n\\text{Percentage Change} = \\left( \\frac{450.5 - 511.4}{511.4} \\right) \\times 100\n\\]\n\n\\[\n\\text{Percentage Change} = \\left( \\frac{-60.9}{511.4} \\right) \\times 100\n\\]\n\n\\[\n\\text{Percentage Change} = -11.94\\%\n\\]\n\nSo, the percentage change in the net reserves from 2005 to 2006 is -11.94%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 202,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in net reserves from 2005 to 2006:\n\n1. Calculate the difference between net reserves for 2006 and 2005.\n   Net reserves 2006 = $511.4 million\n   Net reserves 2005 = $450.5 million\n   \n   Difference = $511.4 million - $450.5 million = $60.9 million\n\n2. Divide the difference by the original value (2005's net reserves).\n\nPercentage Change = (Difference / Original Value) * 100\n                  = ($60.9 million / $450.5 million) * 100\n                  ≈ 13.58%\n\nTherefore, the percentage change in the net reserves from 2005 to 2006 was approximately **13.58%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 200,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "HOLX/2009/page_153.pdf-1",
+   "answer": "9.8%",
+   "candidates": [
+    {
+     "text": "To calculate the portion of the total future minimum lease payments due in the next 12 months, follow these steps:\n\n1. Identify the future minimum lease payments for each year up to the next 12 months.\n   - Fiscal 2010: $1,508\n   - Fiscal 2011: $1,561\n   - Fiscal 2012: $1,616\n   - Fiscal 2013: $1,672\n   - Fiscal 2014: $1,731\n   - Thereafter: $7,288\n\n2. Sum up the amounts for the next 12 months.\n   $1,508 + $1,561 + $1,616 + $1,672 + $1,731 = $7,188\n\n3. Divide the sum by the total future minimum lease payments ($9,282).\n\nCalculation:\n\\[ \\frac{7,188}{9,282} \\approx 0.7765 \\]\n\nConvert to percentage:\n\\[ 0.7765 \\times",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the portion of the total future minimum lease payments due in the next 12 months, we need to follow these steps:\n\n1. Identify the total future minimum lease payments.\n2. Identify the amount for the next 12 months.\n3. Calculate the ratio of the amounts.\n\nTotal Future Minimum Lease Payments = $9282\nAmount Due in Next 12 Months = $1508\n\nRatio Calculation:\n\\[ \\text{Portion Due in Next 12 Months} = \\frac{\\text{Amount Due in Next 12 Months}}{\\text{Total Future Minimum Lease Payments}} \\]\n\\[ \\text{Portion Due in Next 12 Months} = \\frac{1508}{9282} \\approx 0.162 \\]\n\nTherefore, the portion of the total future minimum lease payments due in the next 12 months is approximately 0.162 or 16.2%. \n\n<answer>16.2</answer>",
+     "answer": "16.2",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 212,
+     "truncated": false
+    },
+    {
+     "text": "To find the percentage, we need to divide the amount due in the next 12 months ($1508) by the total future minimum lease payments ($9282).\n\n$$ \\frac{1508}{9282} = 0.163 $$\n\nNow, convert this decimal to a percentage:\n\n$$ 0.163 \\times 100\\% = 16.3\\% $$\n\nTherefore, the answer is <answer>16.3%</answer>.",
+     "answer": "16.3%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 110,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the portion of the total future minimum lease payments that is due in the next 12 months, we need to:\n\n1. Identify the total future minimum lease payments.\n2. Calculate the remaining payment after 12 months.\n3. Compute the percentage of the total payments due in the first twelve months.\n\nLet's go through these steps:\n\n### Step 1: Total Future Minimum Lease Payments\nThe \"Total\" column shows the sum of the monthly payments up to each year:\n```plaintext\n| amount          |\nfiscal 2010      |   $ 1508\nfiscal 2011      |  $ 1561\nfiscal 2012      |  $ 1616\nfiscal 2013      |  $ 1672\nfiscal 2014      |  $ 1731\nthereafter       |  $ 7288\n```\nAdd them together:\n\\[\n1508 + 1561 + 1616 + 1672 + 1731 + 7288 = 15578\n\\]\n\n###",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    }
+   ]
+  },
+  {
+   "id": "UNP/2014/page_31.pdf-1",
+   "answer": "8%",
+   "candidates": [
+    {
+     "text": "To calculate depreciation totals for 2013 and 2012, we need to sum the values:\n\nFor 2013:\n- Depreciation related to road properties: Up 7%\n- Additional deprecation from larger capital spending: 1%\n\nTotal for 2013 = 7% + 1% = 8%\n\nFor 2012:\n- Depreciation related to road properties: Down 1%\n- Additional deprecation from larger capital spending: -1%\n\nTotal for 2012 = -1% - 1% = -2%\n\nNow let's add these together to get the net difference:\n2013 Total depreciation increase = 8%\n2012 Total depreciation decrease = -2%\n\nNet Total Increase/Decrease in Depreciation = 8% - 2% = 6%\n\n<answer>6%</answer>",
+     "answer": "6%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 189,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the total depreciation increase between 2013 and 2012:\n\nDepreciation increase = Depreciation 2013 - Depreciation 2012\n\nPlugging in the values:\nDepreciation increase = 7% (2013) - 1% (2012)\n\nCalculating this gives us:\n\nDepreciation increase = 0.07 * 100 - 0.01 * 100 = 7% - 1%\n= 6%\n\nTherefore, the total depreciation was up by 6% in both 2013 and 2012.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 141,
+     "truncated": false
+    },
+    {
+     "text": "To find out the total depreciation increase from 2013 to 2012, I'll add together the values for depreciation for these two years:\n\nDepreciation 2013: +7%\nDepreciation 2012: +1%\n\nTotal increase = Depreciation 2013 + Depreciation 2012\nTotal increase = +7% + (+1%)\nTotal increase = +8%\n\nTherefore, the total depreciation was up by 8% in both 2013 and 2012 combined. \n\n<answer>8</answer>",
+     "answer": "8",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 129,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the total depreciation increase for 2013 and 2012:\n\nDepreciation in 2013 = 7%\nDepreciation in 2012 = 1%\n\nTotal Increase = 7% + 1% = 8%\n\nTherefore, the total depreciation increase for 2013 and 2012 is 8%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 81,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "ETR/2008/page_212.pdf-4",
+   "answer": "26.5%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage of the total owned and leased capability owned by Entergy Louisiana:\n\n1. Total owned and leased capability = 5854 + 4685 + 1169 = 11,708 MW\n2. Entergy Louisiana's capability = 4685 MW\n3. Percentage = (Entergy Louisiana's capability / Total) * 100\n   = (4685 / 11,708) * 100 ≈ 40%\n\nTherefore, the answer is: <answer>40%</answer>",
+     "answer": "40%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 127,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage, we divide the amount owned by Entergy Louisiana by the total owned and leased capability and then multiply by 100:\n\n\\[ \\text{Percentage} = \\left(\\frac{\\text{Entergy Louisiana's owned and leased capability}}{\\text{Total owned and leased capability}}\\right) \\times 100 \\]\n\nGiven data:\nEntergy Louisiana's owned and leased capability = 5854 MW\nTotal owned and leased capability = 22078 MW\n\nNow let's compute the value:\n\n\\[ \\text{Percentage} = \\left(\\frac{5854}{22078}\\right) \\times 100 \\approx 26.50 \\% \\]\n\nThus, the final answer is:\n\n<answer>26.50</answer>",
+     "answer": "26.50",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 173,
+     "truncated": false
+    },
+    {
+     "text": "To find the percentage, we need to divide the owned and leased capability of Entergy Louisiana by the total owned and leased capability and then multiply by 100.\n\nOwned and leased capability of Entergy Louisiana = 5854 MW\nTotal owned and leased capability = 22078 MW\n\nPercentage = (5854 / 22078) × 100 ≈ 26.5%",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 92,
+     "truncated": false
+    },
+    {
+     "text": "<answer>27.3% (computed by dividing the 4685 MW owned and leased capability of Entergy Louisiana by the total 22,078 MW)</answer>",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 41,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "RL/2016/page_9.pdf-2",
+   "answer": "1%",
+   "candidates": [
+    {
+     "text": "The Asia (c) geographical region had 136 doors according to the given data. The total number of doors was 13,502. To calculate the percentage:\n\n\\[ \\frac{136}{13502} \\times 100 = 1.01\\% \\]\n\nSo, Asia (c) accounted for 1.01% of the doors in the wholesale segment as of April 2, 2016. \n\n<answer>1.01%</answer>",
+     "answer": "1.01%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.5,
+     "completion_tokens": 112,
+     "truncated": false
+    },
+    {
+     "text": "<answer>1%</answer>",
+     "answer": "1%",
+     "parsed": true,
+     "binary_reward": 1.0,
+     "uar_reward": 1.0,
+     "completion_tokens": 7,
+     "truncated": false
+    },
+    {
+     "text": "<answer>1%</answer>",
+     "answer": "1%",
+     "parsed": true,
+     "binary_reward": 1.0,
+     "uar_reward": 1.0,
+     "completion_tokens": 7,
+     "truncated": false
+    },
+    {
+     "text": "<answer>1%</answer>",
+     "answer": "1%",
+     "parsed": true,
+     "binary_reward": 1.0,
+     "uar_reward": 1.0,
+     "completion_tokens": 7,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "ETR/2015/page_18.pdf-3",
+   "answer": "-25.1%",
+   "candidates": [
+    {
+     "text": "To calculate the growth rate of net revenue from 2014 to 2015 for Entergy Wholesale Commodities:\n\nGrowth Rate = [(Final Value - Initial Value) / Initial Value] x 100%\n\nGiven data:\n2014 net revenue: $2,224 million\n2015 net revenue: $1,666 million\n\nLet's plug these values into our formula:\n\nGrowth Rate = [($1,666 - $2,224)/$2,224] x 100%\nGrowth Rate = [-558/2,224] x 100%\nGrowth Rate ≈ -25% or -25%\n\nTherefore, the growth rate of net revenue from 2014 to 2015 for Entergy Wholesale Commodities is -25%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 188,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the growth rate, we need to determine the percentage increase in net revenue from 2014 to 2015:\n\n1) Identify the initial value (2014 net revenue): $2224 million\n2) Identify the final value (2015 net revenue): $1666 million\n3) Calculate the difference between these two values:\n   Difference = Final Value - Initial Value\n                  = $1666 - $2224\n                  = -$558 million\n4) Since it's a decrease, use the formula to find the percentage change:\n   Growth Rate (%) = (Difference / Initial Value) × 100%\n                  = (-$558 / $2224) × 100%\n                  ≈ -25%\n\n<answer>-25%</answer>\n\nThe net revenue decreased by approximately 25% from 2014 to 2015 for Entergy Wholesale Commodities.",
+     "answer": "-25%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.5,
+     "completion_tokens": 210,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the growth rate of net revenue from 2014 to 2015, we need to use the formula:\n\n\\[ \\text{Growth Rate} = \\left( \\frac{\\text{Net Revenue in 2015} - \\text{Net Revenue in 2014}}{\\text{Net Revenue in 2014}} \\right) \\times 100 \\]\n\nGiven data:\n\n- Net Revenue in 2014 = $2224 million\n- Net Revenue in 2015 = $1666 million\n\nNow let's perform the calculation step-by-step:\n\n1. Subtract the Net Revenue in 2014 from the Net Revenue in 2015:\n   \\( 1666 - 2224 = -558 \\) (indicating a decrease)\n\n2. Divide the result by the Net Revenue in 2014:\n   \\( \\frac{-558}{2224} \\approx -0.2517 \\)\n\n3. Multiply by 100 to get the percentage:\n   \\( -0.2517 \\times 100 \\",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the growth rate of net revenue from 2014 to 2015:\n\nFirst, determine the difference between 2015 net revenue and 2014 net revenue:\n$1666 (2015) - $2224 (2014) = -$558 million\n\nNext, divide this difference by the 2014 net revenue:\n-558 / 2224 ≈ -0.251 or -25.1%\n\nTo express this as a percentage:\n-25.1% = -25.1 × 100% = -25.1%\n\nTherefore, the net revenue decreased by approximately 25.1% from 2014 to 2015.\n\n<answer>-25.1%</answer>",
+     "answer": "-25.1%",
+     "parsed": true,
+     "binary_reward": 1.0,
+     "uar_reward": 1.0,
+     "completion_tokens": 182,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "RL/2011/page_12.pdf-1",
+   "answer": "39%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage of total doors that Europe represents:\n\n1. Total doors = United States and Canada + Europe + Asia + Worldwide\n2. Percentage of European doors = (Number of doors in Europe / Total doors) * 100\n\nLet's plug in the values:\nTotal doors = 5943 (USA and Canada) + 3919 (Europe) + 93 (Asia)\nPercentage of European doors = (3919 / 9955) * 100 ≈ 39.36%\n\nTherefore, the percentage of total doors that Europe represents is **39.36%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 137,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage of total doors for Europe, follow these steps:\n\n1. Identify the number of doors for Europe from the given data.\n   Europe's doors = 3919\n\n2. Identify the total number of doors.\n   Total doors = 9955\n\n3. Calculate the percentage using the formula:\n   \\[\n   \\text{Percentage} = \\left( \\frac{\\text{Number of Doors}}{\\text{Total Number of Doors}} \\right) \\times 100\n   \\]\n\n4. Plug in the values:\n   \\[\n   \\text{Percentage} = \\left( \\frac{3919}{9955} \\right) \\times 100\n   \\]\n\n5. Compute the result:\n   \\[\n   \\text{Percentage} = 0.3938 \\times 100 \\approx 39.38\\%\n   \\]\n\nSo, the percentage of total doors for Europe is **39.38%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 217,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage, we divide the number of doors in Europe by the total number of doors, then multiply by 100:\n\n(3919 / 9955) * 100 = 39.36%\n\nTherefore, <answer>39.36%</answer> of the total doors are in Europe.",
+     "answer": "39.36%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.5,
+     "completion_tokens": 74,
+     "truncated": false
+    },
+    {
+     "text": "<answer>39% </answer>",
+     "answer": "39%",
+     "parsed": true,
+     "binary_reward": 1.0,
+     "uar_reward": 1.0,
+     "completion_tokens": 9,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "AAPL/2015/page_24.pdf-3",
+   "answer": "154%",
+   "candidates": [
+    {
+     "text": "To calculate the cumulative total shareholder return, we need to follow these steps:\n\n1. Calculate the ending value of Apple Inc.'s shares.\n2. Compare this to the starting value ($100).\n3. Subtract the starting value from the ending value to get the gain.\n\n**Step-by-step calculation:**\n\n1. **Ending value**: September 2015 = $254\n   - Starting value (September 2010) = $100\n   - Gain over the period = Ending value - Starting value\n     \\[\n     \\text{Gain} = \\$254 - \\$100 = \\$154\n     \\]\n\n2. **Calculate the percentage increase**:\n   \\[\n   \\text{Percentage increase} = \\left(\\frac{\\text{Gain}}{\\text{Starting Value}}\\right) \\times 100\n   \\]\n   \\[\n   \\text{Percentage Increase} = \\left(\\frac{154}{100}\\right) \\times 100 = 154\\%\n   \\]\n\nThus, the percentage cumulative total shareholder return for the four years ended 2014 is **154%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage cumulative total shareholder return for Apple Inc. over the four years from 2014 to 2018, we'll follow these steps:\n\n1. **Calculate the value at the end of each year:**\n   - September 2014: $170\n   - September 2015: $254\n\n2. **Determine the change in value each year:**\n   - From 2014 to 2015: $254 - $170 = +$84\n\n3. **Calculate the percentage increase:**\n\n\\[\n\\text{Percentage Increase} = \\left( \\frac{\\text{Final Value}}{\\text{Initial Value}} - 1 \\right) \\times 100\n\\]\n\nUsing the values from the table:\n\n\\[\n\\text{Percentage Increase} = \\left( \\frac{254}{170} - 1 \\right) \\times 100 = (1.494 - 1) \\times 100 = 0.494 \\times 100 = 49.4\\%\n\\]\n\nTherefore, the percentage",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage cumulative total shareholder return over the four years (ending September 2015), we can use the formula:\n\n\\[ \\text{Cumulative Total Shareholder Return} = \\left( \\frac{\\text{Ending Price}}{\\text{Starting Price}} - 1 \\right) \\times 100\\% \\]\n\nFor Apple Inc. from September 2010 to September 2014, the calculation would be as follows:\n\n\\[ \\text{CAGR}_{Apple} = \\left( \\frac{254}{100} - 1 \\right) \\times 100\\% \\]\n\\[ = 1.54 - 1 \\times 100\\% \\]\n\\[ = 54\\% \\]\n\nSo, the percentage cumulative total shareholder return for the four years ending September 2014 was 54%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 191,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage cumulative total shareholder return, we need to find the difference between the ending values of each asset and then divide by the beginning value:\n\nEnding Apple Inc. Value = $254\nBeginning Apple Inc. Value = $170\nPercentage Return = ((Ending - Beginning) / Beginning) * 100\n= (($254 - $170)/$170) * 100\n= (0.7429 * 100)\n≈ 74.29%\n\nTherefore, the percentage cumulative total shareholder return for the four years ended September 2014 was approximately **74.29%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 143,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "ETR/2017/page_19.pdf-2",
+   "answer": "3.85%",
+   "candidates": [
+    {
+     "text": "To calculate the reduction of income tax expense as a percentage of net revenue:\n\n1. Identify the Income Tax Expense, Net of Unrecognized Tax Benefits in 2016: $238 million\n2. Identify the Net Revenue for 2016: $6179 million\n3. Calculate the percentage: \n   \\[\n   \\frac{238}{6179} \\times 100\\% \\approx 3.85\\%\n   \\]\n\nThus, the reduction of income tax expense as a percentage of net revenue in 2016 is approximately **3.85%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 135,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the reduction of income tax expense as a percentage of net revenue, we need to follow these steps:\n\n1. Identify the total income tax expense and net revenue.\n2. Calculate the ratio of the income tax expense to net revenue.\n3. Express this ratio as a percentage.\n\nGiven data:\nIncome tax expense = $238 million\nNet revenue = $6179 million\n\nCalculation:\n(238 / 6179) * 100 ≈ 3.85%\n\nTherefore, the reduction of income tax expense as a percentage of net revenue in 2016 is **3.85%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 136,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the reduction of income tax expense as a percentage of net revenue in 2016:\n\n1. **Income Tax Expense**: The table shows a reduction of income tax expense, net of unrecognized tax benefits, of $238 million.\n2. **Net Revenue**: The net revenue for 2016 is given as $6,179 million.\n\nFormula to calculate as a percentage:\n\\[ \\text{Reduction Percentage} = \\left( \\frac{\\text{Reduction Income Tax Expense}}{\\text{Net Revenue}} \\right) \\times 100 \\]\n\nSubstituting the values:\n\\[ \\text{Reduction Percentage} = \\left( \\frac{238}{6,179} \\right) \\times 100 \\]\n\n\\[ \\text{Reduction Percentage} \\approx 3.85\\% \\]\n\nThus, the reduction of income tax expense as a percentage of net revenue in 2016 is approximately 3.85%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 213,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the reduction of income tax expense as a percentage of net revenue:\n\nIncome Tax Expense Reduction = $238 million / $6179 million * 100%\n\n= 0.0386 * 100%\n≈ 3.86%",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 59,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "ETR/2011/page_377.pdf-2",
+   "answer": "50.3%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage attributed to the change in net wholesale revenue, we need to follow these steps:\n\n1. Identify the change in net revenue between 2009 and 2010.\n2. Identify the contribution from net wholesale revenue.\n3. Calculate the percentage based on the contributions.\n\nStep 1: Change in net revenue from 2009 to 2010 = Net 2010 - Net 2009\n= $540.2 - $485.1\n= $55.1 million\n\nStep 2: Contribution from net wholesale revenue = Volume/Weather + Rough Production Cost Equalization\n= $27.2 + $18.6\n= $45.8 million\n\nStep 3: Percentage attribution = (Contribution / Total) * 100%\n= ($45.8 / $55.1) * 100%\n≈ 82.9%\n\nTherefore, <answer>82.9%</answer> of the revenue growth is attributed to the change in net wholesale revenue.",
+     "answer": "82.9%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 231,
+     "truncated": false
+    },
+    {
+     "text": "To calculate this, we need to divide the growth in net wholesale revenue by the original net revenue for 2009:\n\n(Net Wholesale Revenue Growth / Original Net Revenue) * 100 = Percentage Change\n\nThe calculation would be:\n\n(115.1 / 485.1) * 100 = 23.76%\n\nTherefore, <answer>23.76%</answer> is attributed to the change in net wholesale revenue.",
+     "answer": "23.76%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 100,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage attributed to the change in net wholesale revenue, we need to find the difference between 2010 net revenue and 2009 net revenue:\n\nChange in Net Revenue = 2010 net revenue - 2009 net revenue\nChange in Net Revenue = $540.2 million - $485.1 million = $55.1 million\n\nNext, we divide this change by the original value (2009 net revenue) and multiply by 100 to get the percentage:\n\nPercentage Change = (Change in Net Revenue / 2009 net revenue) * 100%\nPercentage Change = ($55.1 million / $485.1 million) * 100%\n\nNow let's perform the calculation:\n\nPercentage Change ≈ (55.1 / 485.1) * 100% ≈ 11.46%\n\nTherefore, the net wholesale revenue is approximately **11.46%** of the total revenue change from 2009 to 2010. \n\n<answer>11.46</answer>",
+     "answer": "11.46",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 247,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage attributed to the change in net wholesale revenue:\n\n1. Identify the contribution of net wholesale revenue to total revenue.\n   Net wholesale revenue contributed to total revenue: $485.1 million / $540.2 million = 91.4%\n\nTherefore, approximately 91.4% of the revenue growth can be attributed to the increase in net wholesale revenue.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 81,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "LMT/2014/page_93.pdf-2",
+   "answer": "-13%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage change, use this formula:\n\n\\[\n\\text{Percentage Change} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100\n\\]\n\nPlugging in the values:\n\n\\[\n\\text{Percentage Change} = \\left( \\frac{164 - 167}{167} \\right) \\times 100 = -2% \n\\]\n\n<answer>-2%</answer>",
+     "answer": "-2%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 112,
+     "truncated": false
+    },
+    {
+     "text": "$164,000,000 / $189,000,000 * 100 = 86.4% decrease",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 38,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in non-cash stock-based compensation expense from 2013 to 2014, you subtract the amount from 2013 from the amount for 2014 and then divide that difference by the amount for 2013:\n\n(Non-Cash Stock-Based Compensation Expense in 2014 - Non-Cash Stock-Based Compensation Expense in 2013) / Non-Cash Stock-Based Compensation Expense in 2013\n\nPlugging in the numbers:\n\n($164 million - $189 million) / $189 million = -0.1406\n\nNow, convert this decimal into a percentage:\n\n-0.1406 * 100% = -14.06%\n\nTherefore, the percentage change in non-cash stock-based compensation expense from 2013 to 2014 was -14.06%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 200,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in non-cash stock-based compensation expense from 2013 to 2014:\n\n1. Identify the values for each year:\n   2014: $164 million\n   2013: $189 million\n\n2. Calculate the difference between the two years:\n   $164 million - $189 million = -$25 million\n\n3. Divide the difference by the 2013 value to get the ratio:\n   (-$25 million) / $189 million = -0.13113701632163949\n\n4. Convert this ratio to a percentage:\n   -0.13113701632163949 × 100% ≈ -13.11%\n\nTherefore, there was an approximately 13.11% decrease in non-cash stock-based compensation expense from 2013 to 2014.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 222,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "STT/2014/page_69.pdf-3",
+   "answer": "19.5%",
+   "candidates": [
+    {
+     "text": "The percent change in average U.S. short-duration advances between 2012 and 2013 is calculated as follows:\n\nChange = (New value - Old value) / Old value * 100%\n\nFor U.S. short-duration advances:\nChange = ($3,867 million - $3,365 million) / $3,365 million * 100%\n       = $502 million / $3,365 million * 100%\n       ≈ 14.94%\n\nTherefore, the percentage change in average U.S. short-duration advances from 2012 to 2013 is about **14.94%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 153,
+     "truncated": false
+    },
+    {
+     "text": "To find the percentage change in average U.S. short-duration advances from 2012 to 2013:\n\nStep 1: Identify the values from the table.\nAverage U.S. short-duration advances in 2012: $1,972 million\nAverage U.S. short-duration advances in 2013: $2,356 million\n\nStep 2: Use the formula for percentage change.\nPercentage change = ((Value in 2013 - Value in 2012) / Value in 2012) * 100\n\nStep 3: Plug the values into the formula.\nPercentage change = (($2,356 million - $1,972 million) / $1,972 million) * 100\n\nStep 4: Calculate the value.\nPercentage change = ($384 million / $1,972 million) * 100 ≈ 19.47%\n\nThe percent change in average U.S. short-duration advances between 2012 and 2013 is approximately 19.47%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 243,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in average U.S. short-duration advances between 2012 and 2013, use the formula:\n\n\\[ \\text{Percentage Change} = \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\times 100\\% \\]\n\nPlugging in the values given in the table:\n\n\\[ \\text{Percentage Change} = \\frac{3867 - 3365}{3365} \\times 100\\% \\]\n\\[ \\text{Percentage Change} = \\frac{502}{3365} \\times 100\\% \\]\n\\[ \\text{Percentage Change} ≈ 15.00\\% \\]\n\nTherefore, the percent change in average U.S. short-duration advances between 2012 and 2013 is approximately **15.00**%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 200,
+     "truncated": false
+    },
+    {
+     "text": "To find the percentage change in average U.S. short-duration advances between 2012 and 2013:\n\nStep 1: Identify the values for each year.\n   - 2012: $1,972 million\n   - 2013: $2,356 million\n\nStep 2: Calculate the difference between 2013 and 2012.\n   Difference = 2013 value - 2012 value\n                = $2,356 million - $1,972 million\n                = $384 million\n\nStep 3: Divide the difference by the 2012 value to get the ratio.\n   Ratio = Difference / 2012 value\n         = $384 million / $1,972 million\n         ≈ 0.1956 or 19.56%\n\nStep 4: Convert the ratio into a percentage.\n   Percentage Change = Ratio × 100%\n                    = 19.56%\n                    ≈ 19.56%\n\nTherefore, the percentage change in average U.S. short-duration advances between 20",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    }
+   ]
+  },
+  {
+   "id": "ANET/2015/page_155.pdf-3",
+   "answer": "-6.0%",
+   "candidates": [
+    {
+     "text": "The expected growth rate in the rent expense for operating leases in 2016, based on the provided data, can be calculated as follows:\n\nTotal rent expense from 2015-2016 = $6.7 million + $3.3 million + $3.6 million = $13.6 million\nExpected growth rate = ((New Value - Previous Value) / Previous Value) * 100%\n= ((13.6 million - 6.7 million) / 6.7 million) * 100%\n≈ 85.9%\n\nTherefore, the expected growth rate in the rent expense for operating leases in 2016 is approximately 85.9%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 152,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the expected growth rate in the rent expense for operating leases in 2016, we need to compare the rent expense for 2016 with the average rent expense from prior years:\n\n- Rent expense for 2016: $6,306 thousand\n- Rent expense for 2015: Not specified, but it's likely lower since this figure is for 2016.\n- Average rent expense for 2015, 2014, and 2013 can be calculated as follows:\n\n   (Rent expense for 2016 + Rent expense for 2015) / 2\n   \n   = ($6,306 thousand + Rent expense for 2015) / 2\n\nThe exact amount for the 2015 rent expense is not provided in the table. However, based on typical fluctuations and historical patterns, we might estimate an average expense similar to those seen in recent years. Assuming the 2015 rental expense is around $3.4 million, then:\n\nAverage rent expense for 2015 - 2013 ≈ $3.3 million each year\nAverage rent expense �",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the expected growth rate, we need to determine the change from the previous year:\n\n- Rent expense for 2016: $6,306 thousand\n- Rent expense for 2015: $3,300 thousand\n\nChange = $6,306 - $3,300 = $3,006\n\nGrowth rate = (Change / Previous Year's Value) * 100%\n= ($3,006 / $3,300) * 100%\n≈ 0.8991 * 100%\n≈ 89.91%\n\nFinal numerical answer: <answer>89.91%</answer>",
+     "answer": "89.91%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 153,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the expected growth rate in the rent expense for operating leases in 2016, we need to follow these steps:\n\n1. Identify the rent expense for each year mentioned.\n2. Calculate the difference between consecutive years' expenses.\n3. Use the formula for simple growth rate: \n   Growth Rate = ((New Value - Old Value) / Old Value) * (12/Num Periods)\n\nUsing this formula:\n\n1. The rent expense for 2016 is given as $6,306 thousand.\n2. To find the change from 2015 to 2016:\n   Change = $6,306 - $6,700 thousand\n   Change = -$394 thousand\n   \n3. Applying the growth rate formula:\n   Growth Rate = (-$394 / $6,700 thousand) * (12/1)\n                  = -5.98%\n\nTherefore, the expected growth rate in the rent expense for operating leases in 2016 is approximately **-5.98%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 227,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "ZBH/2003/page_42.pdf-1",
+   "answer": "71%",
+   "candidates": [
+    {
+     "text": "To find the percentage of total contractual obligations that are comprised of long-term debt, we divide the amount due from long-term debt ($1103.0) by the total contractual obligations ($1552.2), and then multiply by 100:\n\n$$ \\frac{1103}{1552.2} * 100 = 69.58\\% $$\n\nTherefore, the percentage of total contractual obligations that is comprised of long-term debt is <answer>69.58%</answer>.",
+     "answer": "69.58%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.2,
+     "completion_tokens": 114,
+     "truncated": false
+    },
+    {
+     "text": "To find the percentage of total contractual obligations that long-term debt represents, we divide the amount owed by long-term debt by the total contractual obligations, then multiply by 100:\n\n\\[ \\left( \\frac{Long-term\\,debt}{Total\\,contractual\\,obligations} \\right) \\times 100 = \\left( \\frac{1103.0}{1552.2} \\right) \\times 100 \\]\n\n\\[ = 0.7067 \\times 100 \\]\n\n\\[ = 70.67\\% \\]\n\nTherefore, long-term debt comprises 70.67% of total contractual obligations.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 150,
+     "truncated": false
+    },
+    {
+     "text": "To find the percentage of total contractual obligations comprised of long-term debt, we'll divide the amount of long-term debt by the total contractual obligations and multiply by 100:\n\n$$\\frac{Long-term debt}{Total contractual obligations} \\times 100 = \\frac{1103}{1552.2} \\times 100 ≈ 69.68\\%$$\n\n<answer>69.68</answer>",
+     "answer": "69.68",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 99,
+     "truncated": false
+    },
+    {
+     "text": "To find the percentage of total contractual obligations that is made up by long-term debt, we can follow these steps:\n\n1. Identify the values from the table for \"long-term debt\":\n   - The \"total\" column for long-term debt shows $1552.2.\n   - The \"less than 1 year\" column for long-term debt shows $137.6.\n\n2. Calculate the proportion of long-term debt compared to total contractual obligations:\n   \\[\n   \\text{Proportion} = \\frac{\\text{Long-term debt (total)}}{\\text{Total contractual obligations}} = \\frac{137.6}{1552.2}\n   \\]\n\n3. Convert this proportion to a percentage by multiplying by 100:\n   \\[\n   \\text{Percentage} = \\left( \\frac{137.6}{1552.2} \\right) \\times 100\n   \\]\n\nNow perform the calculation:\n\n\\[\n\\text{Percentage} = \\left( \\frac{137.6}{1552.2} \\right) \\times 100 \\approx 8.96\\%\n\\]\n\nTherefore,",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    }
+   ]
+  },
+  {
+   "id": "AMT/2014/page_157.pdf-4",
+   "answer": "10.5%",
+   "candidates": [
+    {
+     "text": "To calculate the growth rate, we need to use the formula:\n\n\\[ \\text{Growth Rate} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100\\% \\]\n\nGiven the values:\n- New Value for 2014 = $14.83\n- Old Value for 2013 = $13.42\n\n\\[ \\text{Growth Rate} = \\left( \\frac{14.83 - 13.42}{13.42} \\right) \\times 100\\% = \\left( \\frac{1.41}{13.42} \\right) \\times 100\\% \\approx 10.45\\% \\]\n\nTherefore, the growth rate in the weighted average fair value per share of ESPP share purchase options from 2013 to 2014 is approximately **10.45**%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 224,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the growth rate, we need to use the formula:\n\n\\[ \\text{Growth Rate} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100\\% \\]\n\nGiven:\n- Weighted Average Fair Value Per Share of ESPP Share Purchase Options in 2013 ($13.42)\n- Weighted Average Fair Value Per Share of ESPP Share Purchase Options in 2014 ($14.83)\n\nPlugging these values into the formula gives us:\n\n\\[ \\text{Growth Rate} = \\left( \\frac{14.83 - 13.42}{13.42} \\right) \\times 100\\% \\]\n\\[ \\text{Growth Rate} = \\left( \\frac{1.41}{13.42} \\right) \\times 100\\% \\]\n\\[ \\text{Growth Rate} = 0.1046 \\times 100\\% \\]\n\\[ \\text{Growth Rate} = 10.46\\% \\]\n\n",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the growth rate, we need the change in values and the initial value:\n\nGrowth Rate = [Change in Value / Initial Value] * 100%\n\nWeighted Average Fair Value per Share in 2014 ($14.83)\nWeighted Average Fair Value per Share in 2013 ($13.42)\n\nGrowth Rate = [(14.83 - 13.42) / 13.42] * 100%\n         = 0.141 * 100%\n         = 14.1%",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 129,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the growth rate, we use the formula:\n\n\\[ \\text{Growth Rate} = \\left( \\frac{\\text{New Value}}{\\text{Old Value}} - 1 \\right) \\times 100\\% \\]\n\nPlugging in the values from the given data:\n\n- The old value (2013 value) is \\( \\$13.42 \\).\n- The new value (2014 value) is \\( \\$14.83 \\).\n\n\\[ \\text{Growth Rate} = \\left( \\frac{14.83}{13.42} - 1 \\right) \\times 100\\% \\]\n\\[ \\text{Growth Rate} = \\left( 1.10 - 1 \\right) \\times 100\\% \\]\n\\[ \\text{Growth Rate} = 0.10 \\times 100\\% \\]\n\\[ \\text{Growth Rate} = 10\\% \\]\n\nTherefore, the growth rate in the weighted average fair value per share of ESPP share purchase options from 2013 to 2014 is **10",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    }
+   ]
+  },
+  {
+   "id": "ETR/2017/page_20.pdf-1",
+   "answer": "4.97%",
+   "candidates": [
+    {
+     "text": "To calculate the percent change in net revenue from 2016 to 2017, we can use the formula:\n\n\\[ \\text{Percent Change} = \\left( \\frac{\\text{Net Revenue}_{2017} - \\text{Net Revenue}_{2016}}{\\text{Net Revenue}_{2016}} \\right) \\times 100\\% \\]\n\nGiven the values:\n\n\\[ \\text{Net Revenue}_{2017} = \\$1469 \\]\n\\[ \\text{Net Revenue}_{2016} = \\$1542 \\]\n\nPlugging these into the formula:\n\n\\[ \\text{Percent Change} = \\left( \\frac{1469 - 1542}{1542} \\right) \\times 100\\% \\]\n\\[ \\text{Percent Change} = \\left( \\frac{-73}{1542} \\right) \\times 100\\% \\]\n\\[ \\text{Percent Change} \\approx -4.76\\% \\]\n\nTherefore, the percent change in net revenue from 2016 to 2017 is approximately",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percent change in net revenue from 2016 to 2017, we need to:\n\n1) Find the difference between 2017 net revenue and 2016 net revenue.\n   Difference = 2017 net revenue - 2016 net revenue\n               = $1469 - $1542\n               = -$73 million\n\n2) Calculate the percent change by dividing the difference by the 2016 net revenue and multiplying by 100.\n   Percent Change = (-$73 / $1542) * 100\n                  ≈ -4.73%\n\nTherefore, the percent change in net revenue from 2016 to 2017 is **-4.73%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 174,
+     "truncated": false
+    },
+    {
+     "text": "<answer>-5%</answer>\n\nExplanation: \nNet revenue decreased by $73 million, so we calculate the percentage change:\n\n(-$73 / $1542) * 100 = -4.75%\n\nTherefore, the net revenue decreased by approximately 4.75% from 2016 to 2017.",
+     "answer": "-5%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 76,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percent change in net revenue from 2016 to 2017:\n\n\\[ \\text{Percent Change} = \\left( \\frac{\\text{Net Revenue}_{2017} - \\text{Net Revenue}_{2016}}{\\text{Net Revenue}_{2016}} \\right) \\times 100 \\]\n\nGiven values:\n\\[\n\\text{Net Revenue}_{2016} = \\$1,542 \\]\n\\[\n\\text{Net Revenue}_{2017} = \\$1,469 \\]\n\nSubstitute these values into the formula:\n\n\\[\n\\text{Percent Change} = \\left( \\frac{1,469 - 1,542}{1,542} \\right) \\times 100\n\\]\n\n\\[\n= \\left( \\frac{-73}{1,542} \\right) \\times 100\n\\]\n\n\\[\n= -0.0477 \\times 100\n\\]\n\n\\[\n= -4.77\\%\n\\]\n\nTherefore,\n<answer>-4.77%</answer>",
+     "answer": "-4.77%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 253,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "ECL/2017/page_57.pdf-2",
+   "answer": "71.6%",
+   "candidates": [
+    {
+     "text": "To find the portion of the balance of cash and cash equivalents on hand that is held outside U.S., you need to divide the amount held outside the U.S. by the total amount of cash and cash equivalents:\n\n$151,000,000 / $211,000,000 = 0.7196\n\nConverting this to a percentage:\n\n0.7196 * 100% ≈ 71.96%\n\nTherefore, approximately 71.96% of the cash and cash equivalents on hand is held outside U.S. in 2017.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 136,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage of cash and cash equivalents held outside the U.S., divide the amount held outside the U.S. ($151 million) by the total cash and cash equivalents ($211 million).\n\nCalculation:\n$$ \\frac{151}{211} \\times 100\\% = 72.36\\% $$\n\nTherefore, approximately **72.36%** of the balance of cash and cash equivalents on hand is held outside the U.S. in 2017.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 112,
+     "truncated": false
+    },
+    {
+     "text": "To find the percentage of cash and cash equivalents held outside U.S., divide the cash and cash equivalents outside U.S. by the total cash and cash equivalents, then multiply by 100:\n\n\\[\n\\text{Percentage} = \\left(\\frac{\\$151,000,000}{\\$211,000,000}\\right) \\times 100 \\approx 72.04\\%\n\\]\n\nTherefore, approximately **72.04%** of the cash and cash equivalents on hand is held outside U.S. in 2017.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 131,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the portion of the balance of cash and cash equivalents on hand that is held outside U.S., I'll follow these steps:\n\n1. Identify the cash and cash equivalents on hand figures for both 2017 and 2016.\n2. Subtract the $184 million held outside U.S. in 2016, since it's given separately.\n3. Divide the remaining figure by the 2017 figure to find the percentage.\n\nCalculation:\n\n2017 cash and cash equivalents: $211 million\nSubtracting 2016 value ($184 million): $211 - $184 = $27 million\n\nPercentage calculation:\n($27 / $211) * 100% ≈ 12.92%\n\nTherefore, the portion of the balance of cash and cash equivalents on hand held outside U.S. in 2017 is approximately **12.92%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 209,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "GS/2013/page_52.pdf-3",
+   "answer": "17%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage of total net revenues in the Institutional Client Services segment in 2012 that came from Equities Client Execution:\n\n1. Find the value of Equities Client Execution in 2012: **$3171**\n2. Calculate the proportion by dividing it by the total net revenue for the entire Institutional Client Services segment in 2012.\n   \\[\n   \\frac{3171}{18124} = 0.1753\n   \\]\n3. Convert the decimal into a percentage by multiplying by 100:\n   \\[\n   0.1753 \\times 100 = 17.53\\%\n   \\]\n\nTherefore, the percentage of total net revenues made up of Equities Client Execution in the Institutional Client Services segment in 2012 was **17.53%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 191,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage of total net revenues Institutional Client Services Segment in 2012 that was made up of Equities Client Execution:\n\nStep 1: Identify the relevant numbers.\nEquities Client Execution revenue for 2012 = $8210 million\nTotal Net Revenues for 2012 = $18124 million\n\nStep 2: Calculate the percentage.\nPercentage = (Equities Client Execution Revenue / Total Net Revenues) * 100\n         = ($8210 / $18124) * 100\n         ≈ 45.31%\n\nTherefore, approximately **45.31%** of total net revenues for the Institutional Client Services segment in 2012 were made up of Equities Client Execution.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 170,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage of total net revenues in the Institutional Client Services segment in 2012 that was made up by Equities Client Execution, follow these steps:\n\n1. Identify the relevant values:\n   - Total Net Revenues in 2012 = $18,124 million\n   - Equities Client Execution Revenue in 2012 = $2,594 million\n   \n2. Use the formula for percentage calculation:\n   \\[\n   \\text{Percentage} = \\left( \\frac{\\text{Part}}{\\text{Whole}} \\right) \\times 100\n   \\]\n\n3. Plug in the numbers:\n   \\[\n   \\text{Percentage} = \\left( \\frac{2594}{18124} \\right) \\times 100 \\approx 14.34\\%\n   \\]\n\nTherefore, approximately **14.34%** of the total net revenues in the Institutional Client Services segment in 2012 were made up by Equities Client Execution.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 225,
+     "truncated": false
+    },
+    {
+     "text": "To find the percentage of total net revenues made up by equities client execution, you need to use the following formula:\n\n\\[ \\text{Percentage} = \\left( \\frac{\\text{Total Revenue from Equities Client Execution}}{\\text{Total Net Revenues}} \\right) \\times 100 \\]\n\nFrom the data provided:\n\n1. Total revenue from equities client execution = $2594 million\n2. Total net revenues = $18124 million\n\nNow let's calculate the percentage:\n\n\\[ \\text{Percentage} = \\left( \\frac{2594}{18124} \\right) \\times 100 \\approx 14.34\\% \\]\n\nSo the percentage of total net revenues made up by equities client execution in 2012 was approximately **14.34%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 185,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "GPN/2015/page_82.pdf-1",
+   "answer": "32.7%",
+   "candidates": [
+    {
+     "text": "To calculate the effective income tax rate, we need to know both the income tax benefit and the net income. However, since you've provided the income tax benefit but no information about the net income, I'll assume that \"net income\" refers to the same figure given for share-based expenses ($5.6 million) across all years presented. \n\nGiven:\nIncome Tax Benefit: $5.6 million\n\nNo additional details are provided regarding the company's net income. Therefore, based solely on the income tax benefit amount:\n\nEffective Income Tax Rate = (Income Tax Benefit / Net Income) * 100%\n= ($5.6 million / $5.6 million) * 100%\n= 100%\n\nPlease note this calculation assumes that the net income shown for each year equals the share-based compensation expense reported, which might not always hold true in real-world scenarios due to potential differences between reported taxes paid and actual taxable profits.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 193,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the effective income tax rate, we need the net income for the years provided:\n\n2015: -$6.9 million\n2014: -$7.1 million\n2013: -$5.6 million\n\nThe formula for calculating the effective income tax rate is:\n\n\\[ \\text{Effective Income Tax Rate} = \\frac{\\text{Net Income}}{\\text{Share-Based Compensation Expense}} \\times 100 \\]\n\nFirst, let's add up all the share-based compensation expenses for these years:\n\n\\[ 2015 + 2014 + 2013 = (-6.9) + (-7.1) + (-5.6) = -19.6 \\]\n\nNext, we can use the 2015 net income of -$6.9 million divided by the sum of the costs calculated above:\n\n\\[ \\text{Effective Tax Rate} = \\frac{-19.6}{-19.6} \\times 100 \\]\n\n\\[ \\text{Effective Tax Rate} = 100\\% \\]\n\nTherefore, the effective income tax rate which generated the income tax benefit from the share-based expense in 201",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the effective income tax rate, we need to:\n\n1. Identify the income tax benefit amount.\n2. Determine the net income.\n3. Use the formula: Income Tax Rate = (Income Tax Benefit / Net Income) * 100\n\nGiven data:\n- Income tax benefit in 2015 = -$6.9 million (negative because it's an expense)\n\nNet Income:\nFrom the table, we can see:\n2015 income statement shows Share-Based Compensation Expense of $21.1 million,\n2014 is $29.8 million,\nand 2013 is $18.4 million.\nTotal for 2014-2015= $21.1 + $29.8 = $50.9 million\n\nSo, Net Income = Total Expenses - Total Earnings =\n   = ($50.9 + $21.1) - $18.4\n    = $72 million - $18.4 million\n    = $53.6 million\n\nEffective Income Tax Rate Calculation:\n($-6.9m / $53.6m) * 100 ≈ 12.8%\n\n",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the effective income tax rate, we need to divide the income tax benefit by the share-based compensation expense for 2015:\n\nIncome tax benefit = ($-6.9 million) / Share-based compensation expense = (-$6.9 million) / $21.1 million ≈ -32.6%\n\nThe negative sign indicates that there was a tax benefit rather than a tax expense. To find the absolute percentage, we use:\n\nEffective income tax rate = |-32.6%| = 32.6%\n\nThus, the effective income tax rate which generated the income tax benefit from the share-based expense in 2015 is **32.6%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 145,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "GPN/2007/page_97.pdf-2",
+   "answer": "39.9%",
+   "candidates": [
+    {
+     "text": "To find the portion of the approved securities that are issued, we need to calculate the ratio of \"number of securities to be issued upon exercise of outstanding options, warrants and rights\" to \"number of securities remaining available for future issuance under equity compensation plans (excluding securities reflected in column (a))\".\n\nAccording to the data:\n\nFor **Approved Plans**:\nNumber of Securities to Be Issued = 517,1000\nNumber of Securities Remaining Available = 777,9000\n\nPercentage of Approved Plans Issued = (517,1000 / 777,9000) * 100%\n= 0.6717 * 100%\n≈ 67.17%\n\nFor **Unapproved Plans**:\nThe Unapproved Plans section does not provide specific numbers, but based on the given total, it appears there were no unapproved plans listed separately from the approved ones.\n\nThus, for the approved plans:\n<answer>67.17%</answer>",
+     "answer": "67.17%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 218,
+     "truncated": false
+    },
+    {
+     "text": "To determine what portion of the approved securities is issued, I'll divide the number of securities approved by security holders by the total number of securities listed across all categories:\n\n**Approved Securities**: 5,171,000\n**Total Securities**: 5,171,000\n\nCalculation:\n\\[\n\\frac{5,171,000}{5,171,000} = 1 \\text{ or } 100\\%\n\\]\n\nTherefore, **100%** of the approved securities are issued.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 122,
+     "truncated": false
+    },
+    {
+     "text": "To find the portion of the approved securities that is issued, we need to divide the number of securities issued under approved compensation plans by the total number of securities approved by security holders.\n\nFrom the table:\n\nNumber of securities issued under approved plans = 7779000\n\nTotal number of securities approved by security holders = 5171000 + 7779000 = 12940000\n\nPortion of approved securities issued = (7779000 / 12940000) * 100 ≈ 60%\n\nTherefore, approximately **60%** of the approved securities are issued.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 146,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage of approved securities that are issued, you would take the number of securities issued under the approved plans and divide it by the total number of approved securities, then multiply by 100.\n\nGiven data:\n\nAppreciated securities = 7779000\n\nTotal approved securities = 7779000 + [2014 * ($25)] = 7779000 + 5171000 = 12950000\n\nPercentage of appreciated securities issued = (7779000 / 12950000) * 100 = 60%\n\nTherefore, <answer>60%</answer> of the approved securities are issued.",
+     "answer": "60%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 163,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "CME/2012/page_100.pdf-3",
+   "answer": "5.1%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage increase:\n\n1. Find the difference between the obligations in 2012 ($22.7 million) and 2011 ($21.6 million).\n   Difference = $22.7 million - $21.6 million = $1.1 million\n\n2. Divide the difference by the 2011 obligation.\n   Increase per year = $1.1 million / $21.6 million ≈ 0.0507 or 5.07%\n\nTherefore, the percentage increase in the obligation for the MRRP from 2011 to 2012 was approximately **5.07%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 145,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage increase, we need to find the difference between the obligations for 2011 and 2012, then divide by the 2011 obligation and multiply by 100.\n\nDifference = Obligation for 2012 - Obligation for 2011\n            = $22.7 million - $21.6 million\n            = $1.1 million\n\nPercentage Increase = ((Obligation for 2012 - Obligation for 2011) / Obligation for 2011) * 100\n                    = ($1.1 million / $21.6 million) * 100\n                    ≈ 5.06%\n\nTherefore, the percentage increase in the obligation for the MRRP from 2011 to 2012 is approximately **5.06%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 194,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage increase:\n\n1. **Find the difference**: \n   - From 2011: $22.7 million\n   - From 2012: $21.6 million\n   \n2. **Subtract the earlier amount from the later**:\n   - $21.6 million - $22.7 million = -$1.1 million (negative because it's an increase)\n\n3. **Calculate the percentage change**:\n   - Percentage Change = (Difference / Original Amount) * 100%\n   - Percentage Change = (-$1.1 / $22.7) * 100%\n\n4. **Perform the calculation**:\n   - % Change = (-\\$0.04814) * 100% ≈ -4.814%\n\nTherefore, the percentage increase in the obligation for the MRRP from 2011 to 2012 was approximately **-4.814%** or 4.814%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 219,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage increase in the obligation for the MRRP from 2011 to 2012, we first need to determine the difference between the two years' obligations:\n\nObligation for 2011: $21.6 million\nObligation for 2012: $22.7 million\n\nDifference = $22.7 million - $21.6 million = $1.1 million\n\nNext, we calculate the percentage change using the formula:\n\nPercentage Increase = ((Final Value - Initial Value) / Initial Value) * 100\n\nSubstituting the values we found:\n\nPercentage Increase = (($22.7 million - $21.6 million) / $21.6 million) * 100\nPercentage Increase = ($1.1 million / $21.6 million) * 100\nPercentage Increase ≈ 5.08%\n\nTherefore, the percentage increase in the obligation for the MRRP from 2011 to 2012 was approximately **5.08%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 233,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "AES/2000/page_111.pdf-4",
+   "answer": "-26%",
+   "candidates": [
+    {
+     "text": "To calculate the change in revenue:\n\n1. Identify the revenues for both years - Year 1998 = $8,091 million; Year 1999 = $6,241 million\n2. Subtract the lower revenue value from the higher revenue value\n   Change = Higher Revenue Value - Lower Revenue Value\n   Change = $6,241 - $8,091 = -$1,850 million\n\nThe negative value indicates a decrease in revenue.\n\nFinal Answer: The change in revenue for 1998 compared to 1999 was -$1,850 million.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 134,
+     "truncated": false
+    },
+    {
+     "text": "<answer>284</answer>",
+     "answer": "284",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 9,
+     "truncated": false
+    },
+    {
+     "text": "<answer>-901</answer>",
+     "answer": "-901",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 9,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the change in revenue between 1998 and 1999:\n\nRevised Income Statement:\nOperating income in 1999: $1,839 million\nOperating income in 1998: $2,079 million\n\nChange in Operating Income = Operating income in 1999 - Operating income in 1998\n= $1,839 million - $2,079 million\n= -$240 million\n\nTherefore, the change in revenue for 2019s investments in 50% or less owned investments accounted for using the equity method between 1998 and 1999 was a decrease of $240 million.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 156,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "RSG/2013/page_69.pdf-2",
+   "answer": "8.2%",
+   "candidates": [
+    {
+     "text": "To calculate the percent growth in free cash flow from 2012 to 2013:\n\n1. Calculate the difference between free cash flow in 2013 and 2012.\n   Free Cash Flow(2013) - Free Cash Flow(2012) = ($691.3 million) - ($639.0 million) = $52.3 million\n   \n2. Divide the difference by the value in 2012 to get the growth percentage.\n   ($52.3 / $639.0) * 100 = 8.13%\n   \nTherefore, the percent of the growth in the free cash flow from 2012 to 2013 is **8.13%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 171,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage growth in free cash flow from 2012 to 2013, you need to follow these steps:\n\n1. Identify the free cash flow values for both years.\n   Free cash flow in 2012: $1513.8 million\n   Free cash flow in 2013: $1548.2 million\n\n2. Use the formula for percentage growth:\n   \\[\n   \\text{Percentage Growth} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100\\%\n   \\]\n\n3. Plug in the numbers:\n   \\[\n   \\text{Percentage Growth} = \\left( \\frac{1548.2 - 1513.8}{1513.8} \\right) \\times 100\\% = \\left( \\frac{34.4}{1513.8} \\right) \\times 100\\%\n   \\]\n   \n4. Calculate the result:\n   \\[\n   \\text{Percentage Growth} = 0.022732",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage growth in free cash flow from 2012 to 2013, you use the formula:\n\n\\[ \\text{Growth Rate} = \\left( \\frac{\\text{Free Cash Flow}_{\\text{2013}}}{\\text{Free Cash Flow}_{\\text{2012}}} - 1 \\right) \\times 100 \\% \\]\n\nGiven values:\n- Free Cash Flow in 2013 (\\(FCF_{2013}\\)) = \\( \\$ 691.3 \\) million\n- Free Cash Flow in 2012 (\\(FCF_{2012}\\)) = \\( \\$ 639.0 \\) million\n\nPlug these into the formula:\n\n\\[ \\text{Growth Rate} = \\left( \\frac{691.3}{639.0} - 1 \\right) \\times 100 \\% \\]\n\\[ \\text{Growth Rate} = \\left( 1.0859 - 1 \\right) \\times 100 \\% \\]\n\\[ \\text{Growth Rate} = 0.0859",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage growth in free cash flow from 2012 to 2013:\n\n1. First, identify the free cash flow values for both years:\n   Free cash flow in 2012 = $1513.8 million\n   Free cash flow in 2013 = $1548.2 million\n\n2. Calculate the difference between these two amounts:\n   Increase in free cash flow = $1548.2 million - $1513.8 million = $34.4 million\n\n3. Divide this difference by the value of free cash flow in 2012:\n   Growth rate = ($34.4 / $1513.8) * 100% ≈ 2.27%\n\nTherefore, the percent of growth in the free cash flow from 2012 to 2013 is approximately **2.27%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 202,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "MRO/2006/page_92.pdf-2",
+   "answer": "-0.7%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage change in total assets due to the adoption of SFAS No. 158, we first need to identify the values before and after its implementation:\n\nInitial Total Assets: $3,0831 million\nAdjustment to Total Assets due to SFAS No. 158: $(235) million\n\nThe amount by which total assets decreased due to SFAS No. 158 is $(235) million. To find the percentage decrease, we divide this number by the initial total assets and multiply by 100:\n\nPercentage Change = ((Decrease Amount / Initial Value) * 100)\n                    = ((-$235) / $3,0831 * 100)\n\nLet's compute the exact value:\n\nPercentage Change = (-235/30831) * 100 ≈ -0.76%\n\nTherefore, the negative sign indicates a decrease in total assets. The percentage change in total assets due to the adoption of SFAS No. 158 was approximately -0.76%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 231,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in total assets, we need to find the difference between the total assets after and before the application of SFAS No. 158 and then divide that by the total assets before the application:\n\nTotal assets after = $30,831 million\nTotal assets before = $31,066 million\n\nChange in Total Assets = Total assets after - Total assets before\n= $30,831 million - $31,066 million\n= -$235 million\n\nPercentage Change = Change in Total Assets / Total assets before * 100%\n= (-$235 million) / ($31,066 million) * 100%\n≈ -7.5%\n\nTherefore, the percentage change in total assets due to the adoption of SFAS No. 158 was approximately -7.5%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 185,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in total assets due to the adoption of FAS No. 158, we need to determine the difference between the \"after\" and \"before\" values of total assets, then divide by the \"before\" value, and multiply by 100.\n\nLet's break down the calculation:\n\n1. **Total Assets Before Application of FAS No. 158:** \n   \\[\n   31,066 \\text{ million}\n   \\]\n\n2. **Total Assets After Application of FAS No. 158:**\n   \\[\n   30,831 \\text{ million}\n   \\]\n\n3. **Calculate the Difference Between \"After\" and \"Before\":**\n   \\[\n   30,831 \\text{ million} - 31,066 \\text{ million} = -235 \\text{ million}\n   \\]\n\n4. **Calculate the Percentage Change:**\n   \\[\n   \\left(\\frac{-235}{31,066}\\right) \\times 100 = -7.46\\%\n   \\]\n\nTherefore, the percentage change in total assets due to the",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage change in total assets due to the adoption of SFAS No. 158:\n\n1. Identify the difference between before and after the implementation.\n   Before: Total Assets = $3,0831 million\n   After: Adjusted Total Assets = $3,1066 million\n   \n2. Calculate the absolute change.\n   Absolute Change = After - Before = ($3,1066 million) - ($3,0831 million) = +235 million\n   \n3. Calculate the percentage change.\n   Percentage Change = (Absolute Change / Before) * 100%\n                  = ($235 million / $3,0831 million) * 100%\n                  ≈ 7.59%\n\nTherefore, the percentage change in total assets due to the adoption of SFAS No. 158 was approximately **7.59%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 193,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "SNA/2013/page_59.pdf-1",
+   "answer": "12.9%",
+   "candidates": [
+    {
+     "text": "To calculate the growth rate in dividends paid per common share from 2012 to 2013, we need to use the formula:\n\n\\[\n\\text{Growth Rate} = \\left( \\frac{\\text{Dividend Paid in Year 2}}{\\text{Dividend Paid in Year 1}} - 1 \\right) \\times 100\n\\]\n\nFrom the data:\n- Dividend Paid in 2012: $1.40\n- Dividend Paid in 2013: $1.58\n\nNow let's compute it:\n\n\\[\n\\text{Growth Rate} = \\left( \\frac{1.58}{1.40} - 1 \\right) \\times 100\n\\]\n\\[\n= (1.1286 - 1) \\times 100\n\\]\n\\[\n= 0.1286 \\times 100\n\\]\n\\[\n= 12.86\\%\n\\]\n\nTherefore, the growth rate in dividends paid per common share from 2012 to 2013 is **12.86%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the growth rate in dividends paid per common share from 2012 to 2013:\n\nGrowth Rate = (Final Value - Initial Value) / Initial Value × 100%\n\nFor dividends paid per common share:\n\nFinal Value = $1.58\nInitial Value = $1.40\n\nGrowth Rate = ($1.58 - $1.40) / $1.40 × 100%\n                = $0.18 / $1.40 × 100%\n                ≈ 0.1286 × 100%\n                ≈ 12.86%\n\nThe growth rate in dividends paid per common share from 2012 to 2013 is approximately **12.86%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 174,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the growth rate in dividends paid per common share from 2012 to 2013, we need to use the formula:\n\nGrowth Rate = [(New Value - Old Value) / Old Value] * 100\n\nWhere:\n- New Value = Cash Dividends Paid per Common Share in 2013 ($1.58)\n- Old Value = Cash Dividends Paid per Common Share in 2012 ($1.40)\n\nLet's plug these values into the formula:\n\nGrowth Rate = [($1.58 - $1.40) / $1.40] * 100\n           = [$0.18 / $1.40] * 100\n           ≈ 12.86%\n\nTherefore, the growth rate in dividends paid per common share from 2012 to 2013 was approximately 12.86%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 203,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the growth rate in dividends paid per common share from 2012 to 2013:\n\n1. Use the formula for calculating compound annual growth rate (CAGR):\n   \\[ CAGR = \\left( \\frac{P_{\\text{final}}}{P_{\\text{initial}}} \\right)^{\\frac{1}{n}} - 1 \\]\n   \n   Where \\( P_{\\text{final}} \\) is the value in 2013, \\( P_{\\text{initial}} \\) is the value in 2012, and \\( n \\) is the number of years between these two values.\n   \n2. Plug in the values:\n   - \\( P_{\\text{final}} = \\$1.58 \\)\n   - \\( P_{\\text{initial}} = \\$1.40 \\)\n   - \\( n = 2 \\) (years)\n\n3. Calculate:\n   \\[ CAGR = \\left( \\frac{1.58}{1.40} \\right)^{\\frac{1}{2}} - 1 \\]\n\n4. Calculate within parentheses:\n   \\[ \\frac{1.58}{1.4",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    }
+   ]
+  },
+  {
+   "id": "MRO/2008/page_70.pdf-3",
+   "answer": "$ 0.82",
+   "candidates": [
+    {
+     "text": "To find the difference between the total 2008 crack spreads of Chicago and U.S. Gulf Coast, I will add up the crack spreads listed:\n\nChicago LLS 6-3-2-1 = $3.27\nU.S. GULF COAST LLS 6-3-2-1 = $2.45\n\n$3.27 + $2.45 = $5.72\n\nThe final answer is 5.72.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 103,
+     "truncated": false
+    },
+    {
+     "text": "To find the difference between the total 2008 crack spreads of Chicago LLS and U.S. Gulf Coast LLS, I'll need to sum up the values given for each:\n\nChicago LLS: $3.27 \nU.S. Gulf Coast LLS: $2.45\n\n$3.27 - $2.45 = $0.82\n\nTherefore, the difference between the total 2008 crack spreads of Chicago LLS and U.S. Gulf Coast LLS is **$0.82**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 116,
+     "truncated": false
+    },
+    {
+     "text": "To find the difference between the total 2008 crack spreads of Chicago (LLS) and U.S. Gulf Coast (USS), I will add:\n\nChicago LLS crack spreads (dollars per barrel): $3.27  \nU.S. Gulf Coast LLS crack spreads (dollars per barrel): $2.45  \n\n$3.27 + $2.45 = **$5.72**",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 91,
+     "truncated": false
+    },
+    {
+     "text": "To find the difference between the total 2008 crack spreads of Chicago (LLS) and U.S. Gulf Coast (LLS), I'll add the values:\n\nChicago LLS: $3.27\nU.S. Gulf Coast LLS: $2.45\n\n$3.27 + $2.45 = $5.72\n\nTherefore, the difference between the total 2008 crack spreads of Chicago and U.S. Gulf Coast is $5.72.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 107,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "FIS/2007/page_52.pdf-4",
+   "answer": "33.5%",
+   "candidates": [
+    {
+     "text": "To determine the portion of operating leases due in the next 12 months, we'll divide the total amount of operating leases by the total of all contractual obligations listed in the \"Fiscal Year 2008-2011\" section:\n\nTotal Operating Leases = $833,82 + $630,60 + $352,69 + $215,98 + $148,60 = **$1,872,59**\n\nTotal Contractual Obligations = $889,180 + $615,875 + $595,694 + $476,524 + $2130,154 = **$2,577,227**\n\nNow calculate the percentage:\n\n\\( \\frac{1,872,59}{2,577,227} \\times 100 \\% = 7.26\\% \\)\n\nTherefore, the portion of operating leases due within the next 12 months is approximately 7.26%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 241,
+     "truncated": false
+    },
+    {
+     "text": "To find the proportion of operating leases that are due within the next 12 months, I'll look at the \"2011\" column in the After table:\n\nOperating leases at December 31, 2011 = $215,980\n\nThe total number of years shown is 2011, so it's just 1 year.\nTherefore, the proportion of operating leases due within the next 12 months is simply $215,980 / $215,980 = 1.00 or 100%.\n\nIn other words, **all operating leases are due in the next 12 months**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 144,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage of operating leases due within the next 12 months, follow these steps:\n\n1. Identify the total operating leases: $833,820.\n2. Identify the upcoming years' operating leases for each year: \n   - 2008: $0\n   - 2009: $63,060\n   - 2010: $35,269\n   - 2011: $21,598\n   - 2012: $14,860\n3. Sum up the operating leases for the upcoming years:\n   $0 + $63,060 + $35,269 + $21,598 + $14,860 = $134,787\n4. Calculate the total number of years considered:\n   There are 4 years out of which you're considering just the upcoming 3 (since 2012 has no data beyond it).\n\nNow, compute the percentage of operating leases due within the next 12 months:\n\n\\[ \\text{Percentage} = \\left( \\frac{\\text{Total",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the portion of operating leases due within the next 12 months, we'll use the data provided for each year:\n\n- 2008: $833,820 / Total = 833,820 / 664,3762 * 100 = 12.52%\n- 2009: $630,600 / Total = 630,600 / 664,3762 * 100 = 9.43%\n- 2010: $352,690 / Total = 352,690 / 664,3762 * 100 = 5.34%\n- 2011: $215,980 / Total = 215,980 / 664,3762 * 100 = 3.29%\n- 2012: $148,600 / Total = 148,600 / 664,3762 *",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    }
+   ]
+  },
+  {
+   "id": "ADBE/2018/page_88.pdf-1",
+   "answer": "27.5%",
+   "candidates": [
+    {
+     "text": "To find the average volatility used to value employee stock purchase rights in 2018, I'll calculate the average volatility across the given ranges:\n\nFor 2018:\n- Low end of range: 26% with 26%\n- Mid point of range: (22% + 29%) / 2 = 25.5%\n- High end of range: 29%\n\nNow, let's take these into account for the calculation.\nLow end: (26 * 0.26) + (26 * 0.74)\nMid point: (22 * 0.255) + (29 * 0.745)\nHigh end: (29 * 0.29)\n\nSumming them up gives:\n(26 * 0.26) + (26 * 0.74) = 6.76\n(22 * 0.255) + (29 * 0.745) = 3.089 + 21.555 = 24.644\n(29 * 0.29) = 8",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the average volatility, I'll sum up the ranges given:\n\nVolatility range for 2018: 26% to 29%\nVolatility range for 2017: 22% to 27%\nVolatility range for 2016: 26 to 29%\n\nFirst two values: \n26 + 22 = 48\n\nThird and fourth values: \n29 + 27 = 56\n\nAverage: \n(48 + 56) / 2 = 104 / 2 = 52%\n\nThe average volatility used to value employee stock purchase rights in 2018 was **52%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 153,
+     "truncated": false
+    },
+    {
+     "text": "To find the average volatility, I'll add up the given volatilities and divide by 3:\n\nVolatility (2018): 26% (26%) - 29% (29%)\n                  (22% (22%) - 27% (27%))\n                  (26% - 29%)\nAverage Volatility = (26 + 29 + 22 + 27 + 26 + 29)/6 ≈ 25.33%\n\nSo, the average volatility used to value employee stock purchase rights in 2018 is approximately **25.33%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 144,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the average volatility, I'll add up all the values:\n\n26% * 2 = 52%\n27% * 2 = 54%\n\nNow divide this sum by 2:\n\n(52 + 54) / 2 = 53%\n\nSo the average volatility used to value employee stock purchase rights in 2018 is **53%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 84,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "BLK/2016/page_120.pdf-1",
+   "answer": "13.7%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage of the total future minimum commitments under the operating leases, we'll divide the future minimum commitments for 2017 by the total future minimum commitments for all years combined, then multiply by 100.\n\nTotal future minimum commitments = $142 + $135 + $125 + $120 + $112 + $112 + $1038 = $1721\n\nFuture minimum commitments for 2017 = $142\n\nPercentage = ($142 / $1721) * 100 ≈ 8.28%\n\nSo, the answer is:\n\n<answer>8.28%</answer>",
+     "answer": "8.28%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 151,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage, we need to divide the future minimum commitments for 2017 by the total future minimum commitments for all years combined, then multiply by 100:\n\nFuture minimum commitments in 2017 = $142 million\nTotal future minimum commitments = $1038 million\n\nPercentage calculation:\n$$ \\frac{142}{1038} \\times 100 \\approx 13.67\\% $$\n\nTherefore, the future minimum commitments under the operating leases in 2017 is approximately **13.67%** of the total future minimum commitments under the operating leases.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 137,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage, first determine the total future minimum commitments under operating leases. This includes both the committed amounts mentioned in the table and the \"thereafter\" amount:\n\nFuture minimum commitments (as stated) = $1,038 million\n$142 million + $135 million + $125 million + $120 million + $112 million + $112 million + $112 million + $12 million = $609 million\n\nTotal future minimum commitments = $1,038 million (committed) + $609 million (\"thereafter\") = $1,647 million\n\nNow calculate the percentage:\n\n(Committed future minimum commitments / Total future minimum commitments) * 100\n= ($609 million / $1,647 million) * 100 ≈ 36.87%\n\nTherefore,\nThe future minimum commitments under operating leases in 2017 represent approximately **36.87%** of the total future minimum commitments under operating leases.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 224,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage, we need to know the total future minimum commitments:\n\nFrom the provided data:\nFuture minimum commitments = $1038 million\n\nNow we can calculate it:\n(13/1038) * 100 ≈ 1.25%\n\n<answer>1.25%</answer>",
+     "answer": "1.25%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 69,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "IQV/2018/page_59.pdf-2",
+   "answer": "19.4%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage change in benefits obligations from 2018 to 2019:\n\n1. Identify the value in 2018 and 2019:\n   Benefits obligations in 2018 = $25 million\n   Benefits obligations in 2019 = $27 million\n\n2. Calculate the difference between 2019 and 2018:\n   Difference = $27 million - $25 million = $2 million\n\n3. Divide the difference by the value in 2018 to get the ratio:\n   Ratio = $2 million / $25 million = 0.08\n\n4. Convert the ratio to a percentage:\n   Percentage change = 0.08 × 100% = 8%\n\nThe percentage change in benefits obligations from 2018 to 2019 is +8%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 191,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in benefits obligations from 2018 to 2019, use the following formula:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100 \\]\n\nFor 2018 and 2019:\n\\[ \\text{Old Value} = 25 \\]\n\\[ \\text{New Value} = 27 \\]\n\n\\[ \\text{Percentage Change} = \\left( \\frac{27 - 25}{25} \\right) \\times 100 = 12\\% \\]\n\n<answer>12</answer>",
+     "answer": "12",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 157,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in benefits obligations from 2018 to 2019:\n\n1. Identify the values for each year:\n   - Benefits obligations for 2018: $25 million\n   - Benefits obligations for 2019: $27 million\n\n2. Use the formula for percentage change:\n   Percentage Change = [(New Value - Original Value) / Original Value] * 100\n\n3. Plug in the numbers:\n   Percentage Change = [($27 million - $25 million) / $25 million] * 100\n\n4. Calculate the difference and divide by the original value:\n   Difference = $27 million - $25 million = $2 million\n   Percentage Change = ($2 million / $25 million) * 100 ≈ 8%\n\nTherefore, the percentage change in benefits obligations from 2018 to 2019 is approximately 8%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 203,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in benefits obligations from 2018 to 2019, use this formula:\n\nPercentage Change = [(New Value - Original Value) / Original Value] * 100\n\nFor Benefits Obligations:\nOriginal value (2018): $25 million\nNew value (2019): $27 million\n\nPercentage Change = [($27 - $25) / $25] * 100\n= [$2 / $25] * 100\n= 8%\n\nTherefore, the percentage change in benefits obligations from 2018 to 2019 is 8%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 142,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "MAS/2017/page_37.pdf-1",
+   "answer": "1.6%",
+   "candidates": [
+    {
+     "text": "To calculate the difference in operating profit margins as adjusted from 2015 to 2016, we subtract the margin for 2016 from the margin for 2015:\n\nOperating Profit Margin for 2015: 12.8%\nOperating Profit Margin for 2016: 14.6%\n\nDifference: \n14.6% - 12.8% = 1.8% \n\nThe operating profit margin in 2016 was 1.8 percentage points higher than in 2015.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 123,
+     "truncated": false
+    },
+    {
+     "text": "<answer>14%</answer>",
+     "answer": "14%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 8,
+     "truncated": false
+    },
+    {
+     "text": "<answer>10%</answer>",
+     "answer": "10%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 8,
+     "truncated": false
+    },
+    {
+     "text": "<answer>1.1%</answer>",
+     "answer": "1.1%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 9,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "IP/2013/page_62.pdf-1",
+   "answer": "42%",
+   "candidates": [
+    {
+     "text": "To calculate this, follow these steps:\n\n1. **Identify Printing Papers Sales**: \n   - From the given data, Printing Papers Net Sales for 2013 is $2.6 billion.\n   \n2. **Identify Total North American Sales**:\n   - The total North American Printing Papers sales over the three years are $2.7 billion (for 2013) + $2.8 billion (for 2012) + $2.6 billion (for 2011) = $8.1 billion.\n\n3. **Calculate Percentage**:\n   \\[\n   \\text{Percentage} = \\left( \\frac{\\text{Printing Papers Sales}}{\\text{Total North American Sales}} \\right) \\times 100\n   \\]\n   Substituting values,\n   \\[\n   \\text{Percentage} = \\left( \\frac{2.6}{8.1} \\right) \\times 100 \\approx 32%\n   \\]\n\nTherefore, in 2013, Printing Papers net sales were approximately **32%** of the total North American Printing Papers sales.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 243,
+     "truncated": false
+    },
+    {
+     "text": "To calculate this, we use the following formula:\n\n(Printing Papers Net Sales / North American Printing Papers Total Sales) * 100\n\nPlugging in the numbers:\n\n= ($6205 million / $2.6 billion) * 100 = 238%\n\nTherefore, <answer>238%</answer> of printing papers sales where attributable to north american printing papers net sales in 2013.",
+     "answer": "238%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 91,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage of printing papers sales attributed to North American Printing Papers, divide the net sales of North American Printing Papers by the total net sales and multiply by 100:\n\n(2.6 / 2.7) * 100 = 96.29%\n\nTherefore, 96.29% of printing papers sales were attributable to North American Printing Papers in 2013.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 87,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage, use this formula:\n\n   Percentage = (North American Sales / Total Printing Papers Sales) * 100\n   \n   Substituting the numbers:\n   \n   Percentage = ($6205 million / $26000 million) * 100\n   \n   Percentage ≈ 23.78%\n\nTherefore, the percentage of printing papers sales in 2013 that where attributable to North American sales is **23.78%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 102,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "EMN/2006/page_108.pdf-1",
+   "answer": "-21.9%",
+   "candidates": [
+    {
+     "text": "-1%",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 3,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change, we need to use the formula:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100\\% \\]\n\nGiven values:\n- Cumulative Translation Adjustment at December 31, 2004: \\( -248 \\)\n- Cumulative Translation Adjustment at December 31, 2006: \\( -207 \\)\n\nPlugging these into our formula:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{-207 - (-248)}{-248} \\right) \\times 100\\% \\]\n\n\\[ \\text{Percentage Change} = \\left( \\frac{-207 + 248}{-248} \\right) \\times 100\\% \\]\n\n\\[ \\text{Percentage Change} = \\left( \\frac{41}{-248} \\right) \\times 100\\% \\]\n\n\\[ \\text{Percentage Change} = -0.1649 \\times 100\\%",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage change, we need to use the formula:\n\n\\[ \\text{Percentage Change} = \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\times 100\\% \\]\n\nFrom the given data:\n\n- New value (December 31, 2006) = $-207$\n- Old value (December 31, 2004) = $-248$\n\n\\[ \\text{Percentage Change} = \\frac{-207 - (-248)}{-248} \\times 100\\% = \\frac{41}{-248} \\times 100\\% \\approx -16.59\\% \\]\n\nSo, the percent change in cumulative translation adjustment from 2004 to 2006 is approximately **-16.59%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 199,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percent change in cumulative translation adjustment from 2004 to 2006:\n\n1. Find the values for 2004 and 2006:\n   2004: $-248$\n   2006: $-207$\n\n2. Calculate the difference:\n   Difference = 2006 value - 2004 value\n               = (-207) - (-248)\n               = 41\n\n3. Divide the difference by the original value (2004):\n   $\\frac{41}{-248} \\approx -0.1663$\n\n4. Convert to percentage by multiplying by 100:\n   Percentage Change = $-0.1663 \\times 100 \\approx -16.63\\%$\n\nTherefore, the percent change in cumulative translation adjustment between 2004 and 2006 is approximately **-16.63%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 220,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "IP/2014/page_66.pdf-1",
+   "answer": "59%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage:\n\nPercentage = (North American Consumer Packaging Net Sales / Total Consumer Packaging Sales) * 100\n           = ($2,000 million / $3,403 million + $3,435 million + $3,170 million) * 100%\n           ≈ 55.8%\n\nTherefore, North American consumer packaging net sales represented approximately **55.8%** of total consumer packaging sales in 2014.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 104,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage, we need to find North American Consumer Packaging Net Sales as a percentage of Total Consumer Packaging Sales:\n\n1. Calculate North American Consumer Packaging Net Sales:\n   - For 2014: $2.0 billion\n   - For 2013: $2.0 billion\n   - For 2012: $2.0 billion\n   North America: ($2.0 + $2.0 + $2.0) / 3 = $2.0 billion\n\n2. Calculate total Consumer Packaging Sales:\n   North America: $2.0 billion\n   Other Regions: $3.0 billion\n   Total: $5.0 billion\n\n3. Calculate the percentage:\n   North American Consumer Packaging Net Sales / Total Consumer Packaging Sales * 100%\n   (2000M / 5000M) * 100% = 40%\n\nTherefore, North American Consumer Packaging Net Sales were 40% of Total Consumer Packaging Sales in 2014.\n\n<answer>40%</answer>",
+     "answer": "40%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 228,
+     "truncated": false
+    },
+    {
+     "text": "To find the percentage, we need to use the formula:\n\n\\[ \\text{Percentage} = \\left( \\frac{\\text{North American Consumer Packaging Net Sales}}{\\text{Consumer Packaging Total Sales}} \\right) \\times 100 \\]\n\nFrom the given data:\n\nNorth American Consumer Packaging Net Sales = $2.0 billion\nConsumer Packaging Total Sales = $2.0 billion\n\nPlugging these values into the formula:\n\n\\[ \\text{Percentage} = \\left( \\frac{2.0}{2.0} \\right) \\times 100 = 100\\% \\]\n\nTherefore, North American Consumer Packaging net sales accounted for **100%** of total consumer packaging sales in 2014.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 157,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage of North American Consumer Packaging Net Sales as a portion of Total Consumer Packaging Sales:\n\nTotal Consumer Packaging Sales = $2,000 + $920 = $2,920 million\n\nNorth American Consumer Packaging Net Sales = $2,000 million\n\nPercentage = ($2,000 / $2,920) * 100 = **68.30%**",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 90,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "FBHS/2017/page_48.pdf-1",
+   "answer": "44.4%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage of the five-year notes due 2020 with a coupon of 3% ($400 million / $900 million) you would do:\n\n\\[ \\text{Percentage} = \\left( \\frac{\\$400\\, \\text{million}}{\\$900\\, \\text{million}} \\right) \\times 100 \\]\n\n\\[ \\text{Percentage} = 0.4444 \\times 100 \\]\n\n\\[ \\text{Percentage} = 44.44 \\% \\]\n\n<answer>44.44</answer>",
+     "answer": "44.44",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 134,
+     "truncated": false
+    },
+    {
+     "text": "To find the percentage of the five-year notes due 2020 with a coupon of 3% of the senior notes in June 2015:\n\n1. Calculate the proportion of the five-year notes relative to the total senior notes issuance.\n   \\[\n   \\frac{400}{400 + 500} = \\frac{400}{900}\n   \\]\n2. Convert this ratio to a percentage.\n   \\[\n   \\left(\\frac{400}{900}\\right) \\times 100\\% = 44.44\\%\n   \\]\n\nTherefore, the five-year notes were **44.44%** of the senior notes in the June 2015 offering. \n\n<answer>44.44%</answer>",
+     "answer": "44.44%",
+     "parsed": true,
+     "binary_reward": 1.0,
+     "uar_reward": 1.0,
+     "completion_tokens": 176,
+     "truncated": false
+    },
+    {
+     "text": "To determine the percentage of the five-year notes due 2020 with a coupon of 3% ($400 million) out of the total senior notes offering ($400 million + $500 million = $900 million), you can use this calculation:\n\n\\[ \\text{Percentage} = \\left(\\frac{\\$400\\, \\text{million}}{\\$900\\, \\text{million}}\\right) \\times 100 \\]\n\n\\[ \\text{Percentage} = \\left(\\frac{4}{9}\\right) \\times 100 \\approx 44.44\\% \\]\n\nTherefore, the five-year notes due 2020 with a coupon of 3% represent about **44.44%** of the total senior notes in June 2015.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 183,
+     "truncated": false
+    },
+    {
+     "text": "<answer>3%</answer>",
+     "answer": "3%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 7,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "SWKS/2010/page_105.pdf-3",
+   "answer": "92.5%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage change in net cash outflows:\n\n1. Identify the values:\n   Net Cash Outflows in FY 2010 = -$95,329\n   Net Cash Outflows in FY 2009 = -$49,528\n\n2. Calculate the difference:\n   Difference = Net Cash Outflows in FY 2010 - Net Cash Outflows in FY 2009\n                = -$95,329 - (-$49,528)\n                = -$95,329 + $49,528\n                = -$45,801\n\n3. Divide the difference by the original value (FY 2009):\n   Ratio = |-45,801| / $49,528\n         = $45,801 / $49,528\n\n4. Multiply by 100% to get the percentage:\n   Percentage Change = ($45,801 / $49,528) * 100%\n                    ≈ 92%\n\nTherefore, the percentage change in the net cash outflows in 20",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage change, we use the formula:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100\\% \\]\n\nFor net cash outflows in fiscal years 2010 and 2009:\n\n- Net cash outflows in 2010: -$95,329\n- Net cash outflows in 2009: -$49,528\n\nLet's plug these values into the formula:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{-95,329 - (-49,528)}{-95,329} \\right) \\times 100\\% \\]\n\\[ = \\left( \\frac{-95,329 + 49,528}{-95,329} \\right) \\times 100\\% \\]\n\\[ = \\left( \\frac{-45,791}{-95,329} \\right) \\times 100\\% \\]\n\\[",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage change, use this formula:\n\nPercentage Change = ((New Value - Old Value) / Old Value) * 100%\n\nFirst, find the difference between net cash outflows in 2010 and 2009:\n\nNet Cash Outflows in 2010 = -$95,329 (given)\nNet Cash Outflows in 2009 = -$49,528 (given)\n\nDifference = Net Cash Outflows in 2010 - Net Cash Outflows in 2009\n            = (-$95,329) - (-$49,528)\n            = $45,801\n\nNext, divide the difference by the old value (Net Cash Outflows in 2009):\n\n(Change / Original Amount) * 100%\n= ($45,801 / -$49,528) * 100%\n≈ -91.83% (rounded to two decimal places)\n\nTherefore, the percentage change in the net cash outflows from 2009 to 2010 is approximately **-91.83%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage change in net cash outflows from 2009 to 2010, we use this formula:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100 \\]\n\nPlugging in the values given:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{95,329 - 49,528}{49,528} \\right) \\times 100 \\]\n\\[ = \\left( \\frac{45,801}{49,528} \\right) \\times 100 \\]\n\\[ = 0.9255 \\times 100 \\]\n\\[ = 92.55\\% \\]\n\nTherefore, the net cash outflows decreased by approximately **92.55%** from 2009 to 2010.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 218,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "C/2009/page_195.pdf-1",
+   "answer": "84%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage change:\n\n- **Allowance for Loan Losses in 2009:** $3,6033 million\n- **Allowance for Loan Losses in 2008:** $2,9616 million\n\nThe formula is: \n\\[ \\text{Percentage Change} = \\left(\\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}}\\right) \\times 100 \\]\n\nPlugging in the values:\n\\[ \\text{Percentage Change} = \\left(\\frac{36033 - 29616}{29616}\\right) \\times 100 \\]\n\\[ \\text{Percentage Change} = \\left(\\frac{6417}{29616}\\right) \\times 100 \\]\n\\[ \\text{Percentage Change} ≈ 21.65\\% \\]\n\nTherefore, the percentage change in the allowance for loan losses from 2008 to 2009 was approximately <answer>21.65%</answer>.",
+     "answer": "21.65%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 238,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change, we need to follow these steps:\n\n1. Identify the allowance for loan losses values for both years.\n   - 2008: $16,117 million\n   - 2009: $36,033 million\n\n2. Use the formula for percentage change:\n   \\[\n   \\text{Percentage Change} = \\left(\\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}}\\right) \\times 100\n   \\]\n\n3. Plug in the values:\n   \\[\n   \\text{Percentage Change} = \\left(\\frac{36,033 - 16,117}{16,117}\\right) \\times 100\n   \\]\n\n4. Calculate the result:\n   \\[\n   \\text{Percentage Change} = \\left(\\frac{19,916}{16,117}\\right) \\times 100 \\approx 122.05\\%\n   \\]\n\nThe percentage change in the allowance for loan losses from 2008 to 2009 is approximately **1",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage change in the allowance for loan losses from 2008 to 2009:\n\n1. Identify the values:\n   - Allowance for loan losses at beginning of 2009 = $2,961.6 million\n   - Allowance for loan losses at end of 2008 = $2,961.6 million\n\n2. Calculate the difference:\n   Difference = End value - Beginning value = $2,961.6 million - $2,961.6 million = $0 million\n   \n3. Compute the percentage change:\n   Percentage Change = (Difference / Initial Value) * 100\n                   = ($0 / $2,961.6) * 100\n                   = 0%\n\nTherefore, there was no percentage change in the allowance for loan losses from 2008 to 2009. The final answer is <answer>0%</answer>.",
+     "answer": "0%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 206,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in the allowance for loan losses from 2008 to 2009, we need to use the following formula:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{\\text{Value in 2009} - \\text{Value in 2008}}{\\text{Value in 2008}} \\right) \\times 100 \\]\n\nGiven data is as follows:\n\n- Allowance for loan losses in 2008: $16,117 million\n- Allowance for loan losses in 2009: $29,616 million\n\nNow, let's apply these values into our formula:\n\n\\[ \n\\begin{align*}\n\\text{Percentage Change} &= \\left( \\frac{29,616 - 16,117}{16,117} \\right) \\times 100 \\\\\n&= \\left( \\frac{13,499}{16,117} \\right) \\times 100 \\\\\n&= 0.8384 \\times 100 \\\\\n&= 8",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    }
+   ]
+  },
+  {
+   "id": "ADI/2007/page_82.pdf-1",
+   "answer": "-4.4%",
+   "candidates": [
+    {
+     "text": "To calculate the growth rate in rental expense under operating leases from 2006 to 2007, we need to use the formula:\n\n\\[ \\text{Growth Rate} = \\left( \\frac{\\text{Rental Expense}_{\\text{2007}} - \\text{Rental Expense}_{\\text{2006}}}{\\text{Rental Expense}_{\\text{2006}}} \\right) \\times 100 \\]\n\nGiven values:\n- Rental Expense in 2006 ($45 million)\n- Rental Expense in 2007 ($43 million)\n\nSubstitute these values into the formula:\n\n\\[ \\text{Growth Rate} = \\left( \\frac{43 - 45}{45} \\right) \\times 100 \\]\n\\[ \\text{Growth Rate} = \\left( \\frac{-2}{45} \\right) \\times 100 \\]\n\\[ \\text{Growth Rate} = -4.44\\% \\]\n\nTherefore, the growth rate in rental expense under operating leases in 2007 is -4.44%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 251,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the growth rate in rental expense under operating leases from 2006 to 2007, we need to follow these steps:\n\n1. Identify the rental expenses for both years.\n2. Use the formula for percentage change to find the growth rate.\n\nRental expense in 2006: $45 million\nRental expense in 2007: $43 million\n\nThe formula for percentage change is:\n\n\\[ \\text{Growth Rate} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100\\% \\]\n\nPlugging in the values:\n\n\\[ \\text{Growth Rate} = \\left( \\frac{43 - 45}{45} \\right) \\times 100\\% = \\left( \\frac{-2}{45} \\right) \\times 100\\% = -4.44\\% \\]\n\nTherefore, the growth rate in rental expense under operating leases in 2007 is -4.44%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 237,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the growth rate in rental expense under operating leases from 2006 to 2007:\n\n1. Rental expense in 2006: $45 million\n2. Rental expense in 2007: $43 million\n\nGrowth Rate = ((New Value - Original Value) / Original Value) × 100%\n= (($43 million - $45 million) / $45 million) × 100%\n= (-$2 million / $45 million) × 100%\n≈ -4.4%\n\nThe negative sign indicates a decrease, so there was not actually any growth; instead, there was a decline in rental expense.\n\n<answer>-4.4%</answer>",
+     "answer": "-4.4%",
+     "parsed": true,
+     "binary_reward": 1.0,
+     "uar_reward": 1.0,
+     "completion_tokens": 157,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the growth rate in rental expense under operating leases from 2006 to 2007:\n\n1. Rental expense in 2006: $45 million\n2. Rental expense in 2007: $43 million\n\nGrowth rate formula: \n\\[\n\\text{Growth Rate} = \\left( \\frac{\\text{Rental Expense}_2 - \\text{Rental Expense}_1}{\\text{Rental Expense}_1} \\right) \\times 100\n\\]\n\nSubstitute the values:\n\\[\n\\text{Growth Rate} = \\left( \\frac{43 - 45}{45} \\right) \\times 100 = \\left( \\frac{-2}{45} \\right) \\times 100 = -4.44\\%\n\\]\n\nThe negative sign indicates a decrease, not growth. Therefore, there was **no growth** in rental expenses in 2007 compared to 2006. \n\n<answer>0</answer>",
+     "answer": "0",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 230,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "STT/2001/page_85.pdf-1",
+   "answer": "14.0%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage change in the balance of loan commitments from 2000 to 2001:\n\nStep 1: Identify the values for each year.\n- In 2000, loan commitments were $11,367 million.\n- In 2001, loan commitments were $12,962 million.\n\nStep 2: Use the formula for percentage change:\n\\[ \\text{Percentage Change} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100 \\]\n\nSubstitute the values into the formula:\n\\[ \\text{Percentage Change} = \\left( \\frac{12,962 - 11,367}{11,367} \\right) \\times 100 \\]\n\nStep 3: Calculate the result:\n\\[ \\text{Percentage Change} = \\left( \\frac{1,595}{11,367} \\right) \\times 100 \\]\n\\[ \\text{Percentage Change} ≈ 14.06\\% \\]\n\nTherefore, the percentage change in the",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage change, we use the formula:\n\n\\[ \\text{Percentage Change} = \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\times 100\\% \\]\n\nGiven values for 2000 and 2001:\n\n- New Value (2001) = $12962 million\n- Old Value (2000) = $11367 million\n\n\\[ \\text{Percentage Change} = \\frac{12962 - 11367}{11367} \\times 100\\% \\]\n\\[ \\text{Percentage Change} = \\frac{1595}{11367} \\times 100\\% \\]\n\\[ \\text{Percentage Change} ≈ 14.02\\% \\]\n\nTherefore, the percentage change in the balance of loan commitments from 2000 to 2001 is approximately **14.02%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 226,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in the balance of loan commitments from 2000 to 2001, we use the formula:\n\n\\[ \\text{Percentage Change} = \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\times 100\\% \\]\n\nPlugging in the values for 2000 and 2001:\n\n\\[ \\text{Percentage Change} = \\frac{12962 - 11367}{11367} \\times 100\\% \\]\n\\[ \\text{Percentage Change} = \\frac{1595}{11367} \\times 100\\% \\]\n\\[ \\text{Percentage Change} \\approx 14.04\\% \\]\n\nTherefore, the percentage change in the balance of loan commitments from 2000 to 2001 is approximately **14.04%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 211,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in the balance of loan commitments from 2000 to 2001, we use the formula for percentage change:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100 \\]\n\nHere,\n- The new value (loan commitments in 2001) is $129,620 million.\n- The old value (loan commitments in 2000) is $113,670 million.\n\nLet's plug these values into the formula:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{129620 - 113670}{113670} \\right) \\times 100 \\]\n\n\\[ \\text{Percentage Change} = \\left( \\frac{15950}{113670} \\right) \\times 100 \\]\n\n\\[ \\text{Percentage Change} = 0.14007 \\times 100 \\]\n\n\\[ \\text{Percentage Change} = 14",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    }
+   ]
+  },
+  {
+   "id": "ECL/2017/page_57.pdf-3",
+   "answer": "-35.5%",
+   "candidates": [
+    {
+     "text": "To calculate the growth rate in the balance of cash and cash equivalents on hand from 2016 to 2017:\n\n1) **Determine the cash and cash equivalents on hand in both years:**\n   - December 31, 2017: $211 million\n   - December 31, 2016: $327 million\n\n2) **Calculate the difference:**\n   \\[\n   211\\text{ million} - 327\\text{ million} = -116\\text{ million}\n   \\]\n\nSince it's negative, it means there was a decrease in the cash and cash equivalents from 2016 to 2017.\n\n3) **Calculate the percentage change:**\n   \\[\n   \\frac{-116}{327} \\times 100 \\approx -35.58\\%\n   \\]\n\nTherefore, the growth rate in the balance of cash and cash equivalents on hand from 2016 to 2017 is approximately **-35.58%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 239,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the growth rate, we need the change in value and the base value:\n\nChange = Cash and cash equivalents as of Dec 31, 2017 ($211 million) - Cash and cash equivalents as of Dec 31, 2016 ($327 million)\n       = -$116 million\n\nBase Value = Cash and cash equivalents as of Dec 31, 2016 ($327 million)\n\nGrowth Rate (%) = ((New Value - Base Value)/Base Value) * 100%\n                = (($211 - $327)/$327)*100%\n                = (-$116/$327) * 100%\n                = -35.40%\n\nThe negative sign indicates a decline. Therefore, the growth rate in the balance of cash and cash equivalents on hand from 2016 to 2017 is -35.4%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 207,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the growth rate in the balance of cash and cash equivalents on hand from 2016 to 2017:\n\n1. Identify the value in 2017: $211 million\n2. Identify the value in 2016: $327 million\n3. Calculate the difference between 2017 and 2016 values:\n   $211 million - $327 million = -$116 million (This indicates a decrease)\n4. Calculate the percentage change:\n   (-$116 million / $327 million) * 100 = -35.54%\n\nTherefore, the growth rate in the balance of cash and cash equivalents on hand from 2016 to 2017 is approximately -35.54%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 177,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the growth rate, we need to find the difference between the end-of-period values:\n\nDifference = Cash and Cash Equivalents December 31, 2017 ($211M) - Cash and Cash Equivalents December 31, 2016 ($327M)\nDifference = -$116M\n\nNext, divide this change by the ending value for 2016:\n\n(-$116M) / ($327M) = -0.3481 ≈ -34.8%\n\nTherefore, the balance of cash and cash equivalents decreased by approximately 34.8% from 2016 to 2017.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 151,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "BLK/2012/page_31.pdf-1",
+   "answer": "11.2%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage change in asset allocation from December 31, 2011 to December 31, 2012:\n\nInitial value = $12,606.7 million\nFinal value = $14,016 million\n\nPercentage change = ((Final value - Initial value) / Initial value) * 100\n\nCalculation:\n((14,016 - 12,606.7) / 12,606.7) * 100 ≈ 11.92%\n\nTherefore, the percent change in asset allocation from December 31, 2011 to December 31, 2012 is approximately **11.92**%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 163,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in asset allocation from 12/31/2011 to 12/31/2012:\n\nFirst, identify the values for each time period:\nFor 12/31/2011: $1,260,670 million\nFor 12/31/2012: $1,401,600 million\n\nNext, apply the formula to find the percentage increase or decrease:\n\\[ \\text{Percentage Change} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100 \\]\n\nPlugging in the numbers:\n\\[ \\text{Percentage Change} = \\left( \\frac{1,401,600 - 1,260,670}{1,260,670} \\right) \\times 100 \\]\n\\[ \\text{Percentage Change} = \\left( \\frac{140,930}{1,260,670} \\right) \\times 100 \\]\n\\[ \\",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage change in asset allocation from 12/31/2011 to 12/31/2012, you can follow this formula:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100 \\]\n\nPlugging in the values from the table:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{267748 - 126067}{126067} \\right) \\times 100 \\]\n\\[ \\text{Percentage Change} = \\left( \\frac{141681}{126067} \\right) \\times 100 \\]\n\\[ \\text{Percentage Change} ≈ 111\\% \\]\n\nTherefore, the percent change in asset allocation from 12/31/2011 to 12/31/2012 was approximately **111%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 235,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in asset allocation from 12/31/2011 to 12/31/2012, we need to:\n\n1. Identify the starting value in 2011 ($1,260,67 million)\n2. Identify the ending value in 2012 ($2,677,48 million)\n3. Calculate the difference between the two values\n4. Divide this difference by the original value\n5. Multiply by 100 to get the percentage\n\nLet's go through these steps:\n\n1) Starting value in 2011 = $1,260,67 million\n2) Ending value in 2012 = $2,677,48 million\n3) Difference = Ending Value - Starting Value = $2,677,48 million - $1,260,67 million = $1,416,81 million\n4) Division by Original Value = $1,416,81 / $1,260,67 = 1.1198 (rounded to 4 decimal places)\n5) Multiplying",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    }
+   ]
+  },
+  {
+   "id": "HWM/2015/page_95.pdf-2",
+   "answer": "7.7%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage improvement:\n\n1. Calculate the total change in atoi for both years: \n   $16 - $167 = -$151\n\n2. Calculate the difference between the two years' atoi values:\n   $16 - $180 = -$164\n\n3. Calculate the ratio of the change to the initial value:\n   (-$151) / ($167 - $180) = -$151 / $(-$13)\n\n4. Multiply by 100 to get the percentage:\n   (-$151 / -$13) * 100 = 11, 623%\n\nThe percentual improvement of net productivity and overall higher volumes during the 2013-2014 period was approximately 11, 623%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 179,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentual improvement of net productivity and overall higher volumes:\n\nFirst, we need to determine the increase in ATOI between 2013 and 2014.\nATOI in 2013 was $167 million.\nATOI in 2014 was $180 million.\nIncrease = $180 - $167 = $13 million\n\nThe increase as a percentage of the base amount (ATOI in 2013):\nPercent change = ($13 / $167) * 100 ≈ 7.85%\n\nFor overall higher volumes:\nVolumes in 2014 were approximately 20% higher than in 2013 (as stated \"higher volumes\" in both years).\n\nSo, if we want to compare these two increases, they seem to reflect different aspects of performance. However, since both volumes and productivity changes are being asked about separately, I'll provide separate answers based on each metric's specific context:\n\n1. **Net Productivity Improvement**:\n   - Total improvement: $13 million\n   - Percentage change: approximately 7.85%\n\n2. **Overall Higher Volumes**:\n  ",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage improvement of net productivity and overall higher volumes:\n\n1. Calculate the total increase in atoi from 2013 to 2014:\n   - Total increase = $166 - $167 = -$1 ($1 less)\n   - This indicates an improvement, not an increase.\n   \n2. The calculation would typically look at the difference between the beginning and ending values:\n   Improvement in total atoi = -($1 / $167) * 100 ≈ -0.6%\n   \nThus, the net productivity had a negative improvement or decrease of approximately 0.6%.\n\nFinal Answer: <answer>-0.6%</answer>",
+     "answer": "-0.6%",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 142,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage improvement in net productivity and overall higher volumes, we'll look at two parts:\n\n1. Net productivity improvements\n2. Higher volumes\n\nFor each period:\n\n**Net Productivity Improvements:**\n2013 - $167 million\n2014 - $180 million\nPercentage change = ($180 million - $167 million) / $167 million * 100%\n= $13 million / $167 million * 100%\n≈ 7.8%\n\nSo, there was an increase in net productivity of approximately 7.8%.\n\n**Overall Higher Volumes:**\n2013 - 1951 million USD\n2014 - 2021 million USD\nVolume increase = $2021 million - $1951 million = $70 million\nPercentage change = ($70 million / $1951 million) * 100%\n≈ 3.56%\n\nTherefore, there was an increase of about 3.56% in overall higher volumes between 2013 and 2014.\n\nThe sum of these two percentages gives us the overall improvement",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    }
+   ]
+  },
+  {
+   "id": "FITB/2013/page_163.pdf-3",
+   "answer": "11.8%",
+   "candidates": [
+    {
+     "text": "To calculate the percentage change, we need to use the formula:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\right) \\times 100 \\]\n\nGiven:\n- Nonrecurring losses in 2012: $26 million\n- Nonrecurring losses in 2013: $19 million\n\nLet's plug these into the formula:\n\n\\[ \\text{Percentage Change} = \\left( \\frac{19 - 26}{26} \\right) \\times 100 \\]\n\\[ \\text{Percentage Change} = \\left( \\frac{-7}{26} \\right) \\times 100 \\]\n\\[ \\text{Percentage Change} = -26.92\\% \\]\n\nTherefore, the percentage change in nonrecurring losses from 2012 to 2013 is **-26.92**%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 215,
+     "truncated": false
+    },
+    {
+     "text": "To determine the percentage change in nonrecurring losses from 2012 to 2013, we need to identify the nonrecurrent losses for both years:\n\n- For 2013: $19 million\n- For 2012: $17 million\n\nWe calculate the percentage change by finding the difference between the two figures and then dividing by the original figure (2012):\n\n\\[ \\text{Percentage Change} = \\frac{\\text{New Value} - \\text{Old Value}}{\\text{Old Value}} \\times 100\\% \\]\n\nLet's plug in the numbers:\n\n\\[ \\text{Percentage Change} = \\frac{19 - 17}{17} \\times 100\\% = \\frac{2}{17} \\times 100\\% \\approx 11.76\\% \\]\n\nTherefore, the percentage change in nonrecurring losses from 2012 to 2013 was approximately **+11.76%**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 226,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the percentage change in nonrecurring losses from 2012 to 2013, we need to follow these steps:\n\n1. Identify the nonrecurring losses for each year.\n2. Calculate the difference between the two years' losses.\n3. Divide this difference by the 2012 loss amount.\n4. Multiply by 100 to get the percentage.\n\nLet's break it down step-by-step:\n\n1. Nonrecurring losses for 2012: $17 million\n2. Nonrecurring losses for 2013: $19 million\n\nDifference = Losses in 2013 - Losses in 2012\n           = $19 million - $17 million\n           = $2 million\n\nPercentage Change = (Losses in 2013 - Losses in 2012) / Losses in 2012 * 100%\n                 = ($2 million / $17 million) * 100%\n                 ≈ 11.76%\n\nSo, the percentage change in nonrecurring losses from 2012 to 2013 is approximately **+1",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 256,
+     "truncated": true
+    },
+    {
+     "text": "To calculate the percentage change in nonrecurring losses from 2012 to 2013:\n\n1. Identify the nonrecurring losses for each year:\n   - 2012: $26,000,000\n   - 2013: $19,000,000\n\n2. Calculate the difference between the two years:\n   $19,000,000 - $26,000,000 = -$7,000,000\n\n3. Divide this difference by the 2012 amount:\n   (-$7,000,000) / $26,000,000 ≈ -0.2692\n\n4. Convert this ratio into a percentage:\n   -0.2692 * 100% ≈ -26.92%\n\nTherefore, the percentage change in nonrecurring losses from 2012 to 2013 is approximately -26.92%.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 233,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "C/2018/page_296.pdf-4",
+   "answer": "3.4%",
+   "candidates": [
+    {
+     "text": "To calculate the total credit commitments and lines of credit from 2017 to 2018:\n\n1. Identify the relevant columns for the years requested.\n2. Add up the values in the \"Total\" column for both 2017 and 2018.\n\nFor 2017:\nTotal = $5,000 + $26,740 = $31,740 million\n\nFor 2018:\nTotal = $6,960,070 + $67,830 = $7,027,870 million\n\nSumming these totals gives us:\n\n$31,740 + $7,027,870 = $7,359,610 million\n\nTherefore, the total credit commitments and lines of credit from 2017 to 2018 was <answer>$7,359,610</answer> million.",
+     "answer": "$7,359,610",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 211,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the credit commitments and lines of credit total from 2017 to 2018, we need to add up the values for each category:\n\nU.S.: December 31, 2018 - U.S. Commitments: $10,188,940 million\nOutside of U.S.: December 31, 2018 - Outside U.S. Commitments: $20,316,500 million\n\nTotal: $10,188,940 + $20,316,500 = $30,505,440 million",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 141,
+     "truncated": false
+    },
+    {
+     "text": "To find the credit commitments and lines of credit total from 2017 to 2018, I'll subtract the 2017 figure from the 2018 figure:\n\nTotal from 2017 = $9,851,740 million\nTotal from 2018 = $10,188,940 million\n\n$10,188,940 million - $9,851,740 million = $337,200 million\n\nTherefore, the answer is <answer>$337,200</answer>.",
+     "answer": "$337,200",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 136,
+     "truncated": false
+    },
+    {
+     "text": "To calculate the total credit commitments and lines of credit from 2017 to 2018, we need to add the values from both years:\n\nIn millions of dollars:\n2017: $985,174\n2018: $1,018,894\n\nTotal = $985,174 + $1,018,894 = $2,004,068\n\nTherefore, the total credit commitments and lines of credit from 2017 to 2018 was **$2,004,068 million**.",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 138,
+     "truncated": false
+    }
+   ]
+  },
+  {
+   "id": "MSI/2009/page_67.pdf-1",
+   "answer": "$ 4135",
+   "candidates": [
+    {
+     "text": "<answer>10,086</answer>",
+     "answer": "10,086",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 12,
+     "truncated": false
+    },
+    {
+     "text": "$1,0086",
+     "answer": null,
+     "parsed": false,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 7,
+     "truncated": false
+    },
+    {
+     "text": "<answer>10,086</answer>",
+     "answer": "10,086",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 12,
+     "truncated": false
+    },
+    {
+     "text": "<answer>10086</answer>",
+     "answer": "10086",
+     "parsed": true,
+     "binary_reward": 0.0,
+     "uar_reward": 0.0,
+     "completion_tokens": 11,
+     "truncated": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,648 @@
+{
+ "stats": {
+  "records": 612,
+  "by_split": {
+   "train": 512,
+   "dev": 100
+  },
+  "with_cf": 561,
+  "variant_events_by_type": {
+   "CF-R": 535,
+   "CF-D": 550,
+   "CF-U": 92
+  },
+  "verified_variant_events": {},
+  "cf_u_events": 0,
+  "records_with_only_cf_u": 0
+ },
+ "cases": [
+  {
+   "id": "GIS/2019/page_45.pdf-1::CF-R",
+   "original_id": "GIS/2019/page_45.pdf-1",
+   "split": "train",
+   "question": "in 2019 what was the percent of the net earnings to the net cash provided by operating activities",
+   "gold_answer": "63.6%",
+   "gold_program_grounded": [
+    "divide(C2, C20)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "CF-R",
+   "changed_slots": {
+    "C2": [
+     "1786.2",
+     "2679.3"
+    ]
+   },
+   "new_answer": "95.45065906661916636978981119%",
+   "n_evidence_refs": 38,
+   "context_head": "Before table:\nfree cash flow conversion rate we believe this measure provides useful information to investors because it is important for assessing our efficiency in converting earnings to cash and returning cash to shareholders .\nthe calculation of free cash flow conversion rate and net cash provided by operating activities conversion rate , its equivalent gaap measure , follows: .\nTable:\nin millions | fiscal 2019 [C1]\nnet earnings including earnings attributable to redeemable and noncontrolling interests asreported | $ 1786.2 [C2]\nnet tax benefit ( a ) | $ -7.2 [C3] ( 7.2 [C4] )\ntax item ( a"
+  },
+  {
+   "id": "AAL/2015/page_74.pdf-1::CF-R",
+   "original_id": "AAL/2015/page_74.pdf-1",
+   "split": "train",
+   "question": "what is the percent of the labor-related deemed claim as part of the total reorganization items net in 2013",
+   "gold_answer": "65.3%",
+   "gold_program_grounded": [
+    "divide(C48, C56)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "CF-R",
+   "changed_slots": {
+    "C48": [
+     "1733",
+     "2599.5"
+    ]
+   },
+   "new_answer": "97.90960451977401129943502825%",
+   "n_evidence_refs": 60,
+   "context_head": "Before table:\ntable of contents the following discussion of nonoperating income and expense excludes the results of the merger in order to provide a more meaningful year-over-year comparison .\ninterest expense , net of capitalized interest decreased $ 249 million in 2014 from 2013 primarily due to a $ 149 million decrease in special charges recognized year-over-year as further described below , as well as refinancing activities that resulted in $ 100 million less interest expense recognized in 2014 .\n( 1 ) in 2014 , we recognized $ 33 million of special charges relating to non-cash interest ac"
+  },
+  {
+   "id": "WRK/2018/page_56.pdf-3::CF-R",
+   "original_id": "WRK/2018/page_56.pdf-3",
+   "split": "train",
+   "question": "what was the percent of the total long-term debt including current portion excluding capital lease obligations that was due in 2019",
+   "gold_answer": "12.03%",
+   "gold_program_grounded": [
+    "divide(C10, C9)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "CF-R",
+   "changed_slots": {
+    "C10": [
+     "726.6",
+     "1089.9"
+    ]
+   },
+   "new_answer": "18.04769001490312965722801788%",
+   "n_evidence_refs": 56,
+   "context_head": "Before table:\ncontractual obligations we summarize our enforceable and legally binding contractual obligations at september 30 , 2018 , and the effect these obligations are expected to have on our liquidity and cash flow in future periods in the following table .\ncertain amounts in this table are based on management fffds estimates and assumptions about these obligations , including their duration , the possibility of renewal , anticipated actions by third parties and other factors , including estimated minimum pension plan contributions and estimated benefit payments related to postretirement"
+  },
+  {
+   "id": "INTC/2013/page_71.pdf-2::CF-R",
+   "original_id": "INTC/2013/page_71.pdf-2",
+   "split": "train",
+   "question": "as part of the proceeds from the clear wire transactions what was the percent of the gain recognized included in the equity investments , net on the consolidated statements of income .",
+   "gold_answer": "93.4%",
+   "gold_program_grounded": [
+    "divide(C35, C34)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "CF-R",
+   "changed_slots": {
+    "C35": [
+     "439",
+     "658.5"
+    ]
+   },
+   "new_answer": "140.1063829787234042553191489%",
+   "n_evidence_refs": 35,
+   "context_head": "Before table:\nthe fair value of our grants receivable is determined using a discounted cash flow model , which discounts future cash flows using an appropriate yield curve .\nas of december 28 , 2013 , and december 29 , 2012 , the carrying amount of our grants receivable was classified within other current assets and other long-term assets , as applicable .\nour long-term debt recognized at amortized cost is comprised of our senior notes and our convertible debentures .\nthe fair value of our senior notes is determined using active market prices , and it is therefore classified as level 1 .\nthe f"
+  },
+  {
+   "id": "JPM/2010/page_144.pdf-2::CF-R",
+   "original_id": "JPM/2010/page_144.pdf-2",
+   "split": "train",
+   "question": "on what percent of trading days were there market gains above $ 210 million?",
+   "gold_answer": "4.6%",
+   "gold_program_grounded": [
+    "divide(C27, C26)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "CF-R",
+   "changed_slots": {
+    "C27": [
+     "12",
+     "18"
+    ]
+   },
+   "new_answer": "6.896551724137931034482758621%",
+   "n_evidence_refs": 49,
+   "context_head": "Before table:\nmanagement 2019s discussion and analysis 144 jpmorgan chase & co./2010 annual report compared with $ 57 million for 2009 .\ndecreases in cio and mort- gage banking var for 2010 were again driven by the decline in market volatility and position changes .\nthe decline in mortgage banking var at december 31 , 2010 , reflects management 2019s deci- sion to reduce risk given market volatility at the time .\nthe firm 2019s average ib and other var diversification benefit was $ 59 million or 37% ( 37 % ) of the sum for 2010 , compared with $ 82 million or 28% ( 28 % ) of the sum for 2009 ."
+  },
+  {
+   "id": "MAA/2018/page_19.pdf-2::CF-R",
+   "original_id": "MAA/2018/page_19.pdf-2",
+   "split": "train",
+   "question": "what is the percentage of consolidated communities among the total communities?",
+   "gold_answer": "99.67%",
+   "gold_program_grounded": [
+    "divide(C24, C28)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "CF-R",
+   "changed_slots": {
+    "C24": [
+     "303",
+     "454.5"
+    ]
+   },
+   "new_answer": "149.5065789473684210526315789%",
+   "n_evidence_refs": 44,
+   "context_head": "Before table:\n2022 level and volatility of interest or capitalization rates or capital market conditions ; 2022 loss of hedge accounting treatment for interest rate swaps ; 2022 the continuation of the good credit of our interest rate swap providers ; 2022 price volatility , dislocations and liquidity disruptions in the financial markets and the resulting impact on financing ; 2022 the effect of any rating agency actions on the cost and availability of new debt financing ; 2022 significant decline in market value of real estate serving as collateral for mortgage obligations ; 2022 significant "
+  },
+  {
+   "id": "HII/2018/page_64.pdf-4::CF-D",
+   "original_id": "HII/2018/page_64.pdf-4",
+   "split": "train",
+   "question": "what portion of total backlog is related to ingalls segment?",
+   "gold_answer": "37.4%",
+   "gold_program_grounded": [
+    "divide(C41, C59)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "CF-D",
+   "changed_slots": {
+    "C36": [
+     "9943",
+     "19886"
+    ]
+   },
+   "new_answer": "37.39879253053774512098095194%",
+   "n_evidence_refs": 88,
+   "context_head": "Before table:\ndecember 2016 acquisition of camber and higher volumes in fleet support and oil and gas services , partially offset by lower nuclear and environmental volumes due to the resolution in 2016 of outstanding contract changes on a nuclear and environmental commercial contract .\nsegment operating income 2018 - operating income in the technical solutions segment for the year ended december 31 , 2018 , was $ 32 million , compared to operating income of $ 21 million in 2017 .\nthe increase was primarily due to an allowance for accounts receivable in 2017 on a nuclear and environmental comm"
+  },
+  {
+   "id": "STT/2012/page_42.pdf-4::CF-D",
+   "original_id": "STT/2012/page_42.pdf-4",
+   "split": "train",
+   "question": "what is the cumulative total shareholder return on state street's common stock in 2012 as a percentage of the average shareholder return on common stock in the s&p 500?",
+   "gold_answer": "56%",
+   "gold_program_grounded": [
+    "divide(C23, C30)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "CF-D",
+   "changed_slots": {
+    "C13": [
+     "2008",
+     "4016"
+    ]
+   },
+   "new_answer": "55.96330275229357798165137615%",
+   "n_evidence_refs": 36,
+   "context_head": "Before table:\nshareholder return performance presentation the graph presented below compares the cumulative total shareholder return on state street's common stock to the cumulative total return of the s&p 500 index and the s&p financial index over a five-year period .\nthe cumulative total shareholder return assumes the investment of $ 100 in state street common stock and in each index on december 31 , 2007 at the closing price on the last trading day of 2007 , and also assumes reinvestment of common stock dividends .\nthe s&p financial index is a publicly available measure of 80 of the standar"
+  },
+  {
+   "id": "ETR/2009/page_107.pdf-2::CF-D",
+   "original_id": "ETR/2009/page_107.pdf-2",
+   "split": "train",
+   "question": "what portion of the securitization bonds issued by entergy gulf states reconstruction funding has a maturity date in 2022?",
+   "gold_answer": "34.7%",
+   "gold_program_grounded": [
+    "divide(C41, C42)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "CF-D",
+   "changed_slots": {
+    "C28": [
+     "5.51",
+     "11.02"
+    ]
+   },
+   "new_answer": "34.71927162367223065250379363%",
+   "n_evidence_refs": 42,
+   "context_head": "Before table:\nentergy corporation and subsidiaries notes to financial statements in november 2000 , entergy's non-utility nuclear business purchased the fitzpatrick and indian point 3 power plants in a seller-financed transaction .\nentergy issued notes to nypa with seven annual installments of approximately $ 108 million commencing one year from the date of the closing , and eight annual installments of $ 20 million commencing eight years from the date of the closing .\nthese notes do not have a stated interest rate , but have an implicit interest rate of 4.8% ( 4.8 % ) .\nin accordance with the"
+  },
+  {
+   "id": "MA/2010/page_107.pdf-1::CF-D",
+   "original_id": "MA/2010/page_107.pdf-1",
+   "split": "train",
+   "question": "what was the percent of the change in the significant unobservable inputs from 2008 to 2009",
+   "gold_answer": "-6.25%",
+   "gold_program_grounded": [
+    "subtract(C34, C27)",
+    "divide(#0, C27)",
+    "multiply(#1, CONST_100)"
+   ],
+   "variant_type": "CF-D",
+   "changed_slots": {
+    "C28": [
+     "-28",
+     "-56"
+    ]
+   },
+   "new_answer": "-6.25%",
+   "n_evidence_refs": 47,
+   "context_head": "Before table:\nmastercard incorporated notes to consolidated financial statements 2014continued the municipal bond portfolio is comprised of tax exempt bonds and is diversified across states and sectors .\nthe portfolio has an average credit quality of double-a .\nthe short-term bond funds invest in fixed income securities , including corporate bonds , mortgage-backed securities and asset-backed securities .\nthe company holds investments in ars .\ninterest on these securities is exempt from u.s .\nfederal income tax and the interest rate on the securities typically resets every 35 days .\nthe securi"
+  },
+  {
+   "id": "HOLX/2011/page_122.pdf-2::CF-D",
+   "original_id": "HOLX/2011/page_122.pdf-2",
+   "split": "train",
+   "question": "what portion of the sentinelle medical's purchase price is related to contingent consideration?",
+   "gold_answer": "25.8%",
+   "gold_program_grounded": [
+    "divide(C28, C29)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "CF-D",
+   "changed_slots": {
+    "C27": [
+     "84751",
+     "169502"
+    ]
+   },
+   "new_answer": "25.820342929164733787888071%",
+   "n_evidence_refs": 33,
+   "context_head": "Before table:\ntable of contents the company concluded that the acquisition of sentinelle medical did not represent a material business combination , and therefore , no pro forma financial information has been provided herein .\nsubsequent to the acquisition date , the company 2019s results of operations include the results of sentinelle medical , which is included within the company 2019s breast health reporting segment .\nthe company accounted for the sentinelle medical acquisition as a purchase of a business under asc 805 .\nthe purchase price was comprised of an $ 84.8 million cash payment , w"
+  },
+  {
+   "id": "ZBH/2008/page_70.pdf-1::CF-D",
+   "original_id": "ZBH/2008/page_70.pdf-1",
+   "split": "train",
+   "question": "what is the percent change in information technology integration from 2006 to 2007?",
+   "gold_answer": "15.4%",
+   "gold_program_grounded": [
+    "subtract(C22, C21)",
+    "divide(#0, C21)",
+    "multiply(#1, CONST_100)"
+   ],
+   "variant_type": "CF-D",
+   "changed_slots": {
+    "C10": [
+     "-1.2",
+     "-2.4"
+    ]
+   },
+   "new_answer": "15.38461538461538461538461538%",
+   "n_evidence_refs": 84,
+   "context_head": "Before table:\ndecember 31 , 2008 , 2007 and 2006 , included ( in millions ) : .\nTable:\n | 2008 [C5] | 2007 [C6] | 2006 [C7]\ngain on disposition adjustment or impairment of acquired assets and obligations | $ -9.0 [C8] ( 9.0 [C9] ) | $ -1.2 [C10] ( 1.2 [C11] ) | $ -19.2 [C12] ( 19.2 [C13] )\nconsulting and professional fees | 10.1 [C14] | 1.0 [C15] | 8.8 [C16]\nemployee severance and retention | 1.9 [C17] | 1.6 [C18] | 3.3 [C19]\ninformation technology integration | 0.9 [C20] | 2.6 [C21] | 3.0 [C22]\nin-process research & development | 38.5 [C23] | 6.5 [C24] | 2.9 [C25]\nintegration personnel | 2013"
+  },
+  {
+   "id": "MRO/2012/page_41.pdf-3::CF-U",
+   "original_id": "MRO/2012/page_41.pdf-3",
+   "split": "train",
+   "question": "what percentage of total revenues consited of e&p production in 2012?",
+   "gold_answer": "89.8%",
+   "gold_program_grounded": [
+    "divide(C54, C67)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "CF-U",
+   "changed_slots": {
+    "C52": [
+     "2012",
+     "2012000"
+    ],
+    "C53": [
+     "2011",
+     "2011000"
+    ],
+    "C54": [
+     "14084",
+     "14084000"
+    ],
+    "C55": [
+     "13029",
+     "13029000"
+    ],
+    "C56": [
+     "1552",
+     "1552000"
+    ],
+    "C57": [
+     "1588",
+     "1588000"
+    ],
+    "C58": [
+     "2014",
+     "2014000"
+    ],
+    "C59": [
+     "93",
+     "93000"
+    ],
+    "C60": [
+     "15636",
+     "15636000"
+    ],
+    "C61": [
+     "14710",
+     "14710000"
+    ],
+    "C62": [
+     "2014",
+     "2014000"
+    ],
+    "C63": [
+     "-47",
+     "-47000"
+    ],
+    "C64": [
+     "47",
+     "47000"
+    ],
+    "C65": [
+     "52",
+     "52000"
+    ],
+    "C66": [
+     "2014",
+     "2014000"
+    ],
+    "C67": [
+     "15688",
+     "15688000"
+    ],
+    "C68": [
+     "14663",
+     "14663000"
+    ]
+   },
+   "new_answer": "89.77562468128505864354920959%",
+   "n_evidence_refs": 77,
+   "context_head": "Before table:\nkey operating and financial activities significant operating and financial activities during 2012 include : 2022 net proved reserve additions for the e&p and osm segments combined of 389 mmboe , for a 226 percent reserve replacement 2022 increased proved liquid hydrocarbon and synthetic crude oil reserves by 316 mmbbls , for a reserve replacement of 268 percent for these commodities 2022 recorded more than 95 percent average operational availability for operated e&p assets 2022 increased e&p net sales volumes , excluding libya , by 8 percent 2022 eagle ford shale average net sale"
+  },
+  {
+   "id": "UNP/2014/page_30.pdf-2::CF-U",
+   "original_id": "UNP/2014/page_30.pdf-2",
+   "split": "train",
+   "question": "non cash expense are what percent of total operating expense in 2014?",
+   "gold_answer": "12.5%",
+   "gold_program_grounded": [
+    "divide(C32, C46)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "CF-U",
+   "changed_slots": {
+    "C8": [
+     "2014",
+     "2014000"
+    ],
+    "C9": [
+     "2013",
+     "2013000"
+    ],
+    "C10": [
+     "2012",
+     "2012000"
+    ],
+    "C11": [
+     "2014",
+     "2014000"
+    ],
+    "C12": [
+     "2013",
+     "2013000"
+    ],
+    "C13": [
+     "2013",
+     "2013000"
+    ],
+    "C14": [
+     "2012",
+     "2012000"
+    ],
+    "C15": [
+     "5076",
+     "5076000"
+    ],
+    "C16": [
+     "4807",
+     "4807000"
+    ],
+    "C17": [
+     "4685",
+     "4685000"
+    ],
+    "C18": [
+     "6",
+     "6000"
+    ],
+    "C19": [
+     "6",
+     "6000"
+    ],
+    "C20": [
+     "3",
+     "3000"
+    ],
+    "C21": [
+     "3",
+     "3000"
+    ],
+    "C22": [
+     "3539",
+     "3539000"
+    ],
+    "C23": [
+     "3534",
+     "3534000"
+    ],
+    "C24": [
+     "3608",
+     "3608000"
+    ],
+    "C25": [
+     "-2",
+     "-2000"
+    ],
+    "C26": [
+     "2",
+     "2000"
+    ],
+    "C27": [
+     "2558",
+     "2558000"
+    ],
+    "C28": [
+     "2315",
+     "2315000"
+    ],
+    "C29": [
+     "2143",
+     "2143000"
+    ],
+    "C30": [
+     "10",
+     "10000"
+    ],
+    "C31": [
+     "8",
+     "8000"
+    ],
+    "C32": [
+     "1904",
+     "1904000"
+    ],
+    "C33": [
+     "1777",
+     "1777000"
+    ],
+    "C34": [
+     "1760",
+     "1760000"
+    ],
+    "C35": [
+     "7",
+     "7000"
+    ],
+    "C36": [
+     "1",
+     "1000"
+    ],
+    "C37": [
+     "1234",
+     "1234000"
+    ],
+    "C38": [
+     "1235",
+     "1235000"
+    ],
+    "C39": [
+     "1197",
+     "1197000"
+    ],
+    "C40": [
+     "3",
+     "3000"
+    ],
+    "C41": [
+     "924",
+     "924000"
+    ],
+    "C42": [
+     "849",
+     "849000"
+    ],
+    "C43": [
+     "788",
+     "788000"
+    ],
+    "C44": [
+     "9",
+     "9000"
+    ],
+    "C45": [
+     "8",
+     "8000"
+    ],
+    "C46": [
+     "15235",
+     "15235000"
+    ],
+    "C47": [
+     "14517",
+     "14517000"
+    ],
+    "C48": [
+     "14181",
+     "14181000"
+    ],
+    "C49": [
+     "5",
+     "5000"
+    ],
+    "C50": [
+     "5",
+     "5000"
+    ],
+    "C51": [
+     "2",
+     "2000"
+    ],
+    "C52": [
+     "2",
+     "2000"
+    ]
+   },
+   "new_answer": "12.49753856252051197899573351%",
+   "n_evidence_refs": 86,
+   "context_head": "Before table:\noperating expenses millions 2014 2013 2012 % (  % ) change 2014 v 2013 % (  % ) change 2013 v 2012 .\nTable:\nmillions | 2014 [C8] | 2013 [C9] | 2012 [C10] | % (  % ) change 2014 [C11] v 2013 [C12] | % (  % ) change 2013 [C13] v 2012 [C14]\ncompensation and benefits | $ 5076 [C15] | $ 4807 [C16] | $ 4685 [C17] | 6% [C18] ( 6 [C19] % ) | 3% [C20] ( 3 [C21] % )\nfuel | 3539 [C22] | 3534 [C23] | 3608 [C24] | - | -2 [C25] ( 2 [C26] )\npurchased services and materials | 2558 [C27] | 2315 [C28] | 2143 [C29] | 10 [C30] | 8 [C31]\ndepreciation | 1904 [C32] | 1777 [C33] | 1760 [C34] | 7 [C35] |"
+  },
+  {
+   "id": "GIS/2019/page_45.pdf-1::multi",
+   "original_id": "GIS/2019/page_45.pdf-1",
+   "split": "train",
+   "question": "in 2019 what was the percent of the net earnings to the net cash provided by operating activities",
+   "gold_answer": "63.6%",
+   "gold_program_grounded": [
+    "divide(C2, C20)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "MULTI",
+   "n_variants": 2,
+   "variant_ids": [
+    "GIS/2019/page_45.pdf-1::CF-R",
+    "GIS/2019/page_45.pdf-1::CF-D"
+   ],
+   "new_answers": [
+    "95.45065906661916636978981119%",
+    "63.63377271107944424652654079%"
+   ],
+   "n_evidence_refs": 38,
+   "context_head": "Before table:\nfree cash flow conversion rate we believe this measure provides useful information to investors because it is important for assessing our efficiency in converting earnings to cash and returning cash to shareholders .\nthe calculation of free cash flow conversion rate and net cash provided by operating activities conversion rate , its equivalent gaap measure , follows: .\nTable:\nin millions | fiscal 2019 [C1]\nnet earnings including earnings attributable to redeemable and noncontrolling interests asreported | $ 1786.2 [C2]\nnet tax benefit ( a ) | $ -7.2 [C3] ( 7.2 [C4] )\ntax item ( a"
+  },
+  {
+   "id": "AAL/2015/page_74.pdf-1::multi",
+   "original_id": "AAL/2015/page_74.pdf-1",
+   "split": "train",
+   "question": "what is the percent of the labor-related deemed claim as part of the total reorganization items net in 2013",
+   "gold_answer": "65.3%",
+   "gold_program_grounded": [
+    "divide(C48, C56)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "MULTI",
+   "n_variants": 2,
+   "variant_ids": [
+    "AAL/2015/page_74.pdf-1::CF-R",
+    "AAL/2015/page_74.pdf-1::CF-D"
+   ],
+   "new_answers": [
+    "97.90960451977401129943502825%",
+    "65.27306967984934086629001883%"
+   ],
+   "n_evidence_refs": 60,
+   "context_head": "Before table:\ntable of contents the following discussion of nonoperating income and expense excludes the results of the merger in order to provide a more meaningful year-over-year comparison .\ninterest expense , net of capitalized interest decreased $ 249 million in 2014 from 2013 primarily due to a $ 149 million decrease in special charges recognized year-over-year as further described below , as well as refinancing activities that resulted in $ 100 million less interest expense recognized in 2014 .\n( 1 ) in 2014 , we recognized $ 33 million of special charges relating to non-cash interest ac"
+  },
+  {
+   "id": "AAL/2014/page_89.pdf-3::multi",
+   "original_id": "AAL/2014/page_89.pdf-3",
+   "split": "train",
+   "question": "what percentage of total reorganization items net consisted of labor-related deemed claim?",
+   "gold_answer": "65.6%",
+   "gold_program_grounded": [
+    "divide(C55, C63)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "MULTI",
+   "n_variants": 2,
+   "variant_ids": [
+    "AAL/2014/page_89.pdf-3::CF-R",
+    "AAL/2014/page_89.pdf-3::CF-D"
+   ],
+   "new_answers": [
+    "98.46590909090909090909090909%",
+    "65.64393939393939393939393939%"
+   ],
+   "n_evidence_refs": 67,
+   "context_head": "Before table:\ntable of contents interest expense , net of capitalized interest decreased $ 129 million , or 18.1% ( 18.1 % ) , in 2014 from the 2013 period primarily due to a $ 63 million decrease in special charges recognized period-over-period as further described below , as well as refinancing activities that resulted in $ 65 million less interest expense recognized in 2014 .\nin 2014 , american recognized $ 29 million of special charges relating to non-cash interest accretion on bankruptcy settlement obligations .\nin 2013 , american recognized $ 48 million of special charges relating to pos"
+  },
+  {
+   "id": "WRK/2018/page_56.pdf-3::multi",
+   "original_id": "WRK/2018/page_56.pdf-3",
+   "split": "train",
+   "question": "what was the percent of the total long-term debt including current portion excluding capital lease obligations that was due in 2019",
+   "gold_answer": "12.03%",
+   "gold_program_grounded": [
+    "divide(C10, C9)",
+    "multiply(#0, CONST_100)"
+   ],
+   "variant_type": "MULTI",
+   "n_variants": 2,
+   "variant_ids": [
+    "WRK/2018/page_56.pdf-3::CF-R",
+    "WRK/2018/page_56.pdf-3::CF-D"
+   ],
+   "new_answers": [
+    "18.04769001490312965722801788%",
+    "12.03179334326875310481867859%"
+   ],
+   "n_evidence_refs": 56,
+   "context_head": "Before table:\ncontractual obligations we summarize our enforceable and legally binding contractual obligations at september 30 , 2018 , and the effect these obligations are expected to have on our liquidity and cash flow in future periods in the following table .\ncertain amounts in this table are based on management fffds estimates and assumptions about these obligations , including their duration , the possibility of renewal , anticipated actions by third parties and other factors , including estimated minimum pension plan contributions and estimated benefit payments related to postretirement"
+  }
+ ]
+}

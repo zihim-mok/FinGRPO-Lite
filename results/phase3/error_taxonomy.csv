@@ -1,0 +1,17 @@
+primary_failure,count,share
+Missing Answer Tag,73,0.5703
+Truncated Completion,22,0.1719
+Numeric Error,17,0.1328
+Unit Mismatch,8,0.0625
+Sign Error,5,0.0391
+Malformed Answer Tag,2,0.0156
+Strict Correct,1,0.0078
+
+label,count,share
+missing_answer_tag,95,0.7422
+numeric_error,30,0.2344
+missing_unit,9,0.0703
+unit_mismatch,9,0.0703
+sign_error,5,0.0391
+malformed_answer_tag,2,0.0156
+strict_correct,1,0.0078

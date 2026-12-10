@@ -1,0 +1,1 @@
+"""FinGRPO-Lite research package."""

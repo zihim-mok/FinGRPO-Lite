@@ -1,0 +1,13 @@
+# P1: program cold-start SFT from the BASE model (never an E1-E4 checkpoint)
+model_name: /root/rivermind-data/models/models/Qwen--Qwen2.5-1.5B-Instruct/snapshots/master
+seed: 42
+precision: bf16
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.0
+learning_rate: 0.0001
+epochs: 2
+max_length: 3072
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 8
+logging_steps: 5

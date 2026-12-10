@@ -1,0 +1,2607 @@
+{
+ "metrics": {
+  "model": "/root/rivermind-data/models/models/Qwen--Qwen2.5-1.5B-Instruct/snapshots/master",
+  "adapter": null,
+  "n_samples": 88,
+  "parse_rate": 1.0,
+  "valid_ref_rate": 0.17045454545454544,
+  "exec_rate": 0.17045454545454544,
+  "original_exec_accuracy": 0.0,
+  "joint_orig_all_cf_accuracy": 0.0,
+  "false_positive_program_rate": 0.0,
+  "mode_a_cf_exec_accuracy": 0.0,
+  "mode_b_regen_cf_accuracy": 0.0,
+  "mode_a_cases": 148,
+  "mode_b_cases": 148,
+  "total_generated_tokens": 4917,
+  "generation_seconds": 123.2,
+  "interpreter_seconds": 0.0483,
+  "error_breakdown": {
+   "malformed": 64,
+   "ok": 15,
+   "invalid_iref": 2,
+   "hardcoded_literal": 6,
+   "unknown_op": 1
+  }
+ },
+ "predictions": [
+  {
+   "id": "ETR/2004/page_213.pdf-2",
+   "completion": "PROGRAM: divide(C29, C2) * 100",
+   "program": [
+    "divide(C29, C2) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "JPM/2008/page_85.pdf-3",
+   "completion": "PROGRAM: divide(C33, C32)",
+   "program": [
+    "divide(C33, C32)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "136104",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "204156",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "136104",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "204156",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "136104",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "PNC/2013/page_207.pdf-1",
+   "completion": "PROGRAM: divide(C25, C26) * 100",
+   "program": [
+    "divide(C25, C26) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [],
+   "mode_b": []
+  },
+  {
+   "id": "AOS/2004/page_11.pdf-2",
+   "completion": "PROGRAM: divide(#112, #109) * 100",
+   "program": [
+    "divide(#112, #109) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "MSI/2006/page_61.pdf-3",
+   "completion": "PROGRAM: multiply(divide(C47, 100), 100)",
+   "program": [
+    "multiply(divide(C47, 100), 100)"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "GIS/2012/page_64.pdf-2",
+   "completion": "PROGRAM: divide(C44, sum(C40, C47)), multiply(100, #0)",
+   "program": [
+    "divide(C44, sum(C40, C47))",
+    "multiply(100, #0)"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "L/2015/page_59.pdf-4",
+   "completion": "PROGRAM: ((subtract(C25, C24)), multiply((divide(C24, C22)), 100))",
+   "program": [
+    "((subtract(C25, C24)), multiply((divide(C24, C22)), 100))"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ADI/2011/page_81.pdf-1",
+   "completion": "PROGRAM: divide(#1, #2)",
+   "program": [
+    "divide(#1, #2)"
+   ],
+   "original": {
+    "status": "invalid_iref",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "invalid_iref",
+     "correct": false
+    },
+    {
+     "status": "invalid_iref",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "invalid_iref",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ETR/2004/page_213.pdf-4",
+   "completion": "PROGRAM: divide(C37, C27) * 100",
+   "program": [
+    "divide(C37, C27) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "AMT/2005/page_54.pdf-2",
+   "completion": "PROGRAM: divide(#57, #58) * 100",
+   "program": [
+    "divide(#57, #58) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [],
+   "mode_b": []
+  },
+  {
+   "id": "AON/2009/page_48.pdf-4",
+   "completion": "PROGRAM: divide(C31, C32) * 100",
+   "program": [
+    "divide(C31, C32) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [],
+   "mode_b": []
+  },
+  {
+   "id": "GPN/2009/page_70.pdf-2",
+   "completion": "PROGRAM: divide(C15, C20)",
+   "program": [
+    "divide(C15, C20)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "0.6967622381222010603798836671",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "1.045143357183301590569825501",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "0.6967622381222010603798836671",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "1.045143357183301590569825501",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "0.6967622381222010603798836671",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "AMT/2008/page_32.pdf-3",
+   "completion": "PROGRAM: ((C9-C10)/C10)*100",
+   "program": [
+    "((C9-C10)/C10)*100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "UNP/2008/page_27.pdf-1",
+   "completion": "PROGRAM: multiply(C31, 100), divide(C31, C36)",
+   "program": [
+    "multiply(C31, 100)",
+    "divide(C31, C36)"
+   ],
+   "original": {
+    "status": "hardcoded_literal",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    },
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    },
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "JPM/2005/page_37.pdf-1",
+   "completion": "PROGRAM: multiply(C12, C48) / multiply(C12, C48 + C49), multiply(100, #0)",
+   "program": [
+    "multiply(C12, C48) / multiply(C12, C48 + C49)",
+    "multiply(100, #0)"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "KHC/2016/page_23.pdf-3",
+   "completion": "PROGRAM: divide(C15, sum(C9, C11, C13)), multiply(#0, CONST_100)",
+   "program": [
+    "divide(C15, sum(C9, C11, C13))",
+    "multiply(#0, CONST_100)"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "OKE/2008/page_86.pdf-2",
+   "completion": "PROGRAM: ((C27-C18)/C18)*100%",
+   "program": [
+    "((C27-C18)/C18)*100%"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [],
+   "mode_b": []
+  },
+  {
+   "id": "GPN/2017/page_77.pdf-3",
+   "completion": "PROGRAM: subtract(C1, C6), subtract(C2, C7), subtract(C3, C8), subtract(C5, C9), subtract(C10, C11)",
+   "program": [
+    "subtract(C1, C6)",
+    "subtract(C2, C7)",
+    "subtract(C3, C8)",
+    "subtract(C5, C9)",
+    "subtract(C10, C11)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "-141674",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "-141674",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "-141674",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "-141674",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "-141674",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "HOLX/2010/page_124.pdf-1",
+   "completion": "PROGRAM: divide(C27, C33) * 100",
+   "program": [
+    "divide(C27, C33) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "VLO/2018/page_25.pdf-1",
+   "completion": "PROGRAM: multiply(C17, C19)",
+   "program": [
+    "multiply(C17, C19)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "176353.02",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "176353.02",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "176353.02",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "176353.02",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "176353.02",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ETR/2008/page_355.pdf-1",
+   "completion": "PROGRAM: divide(multiply(#0, C17), multiply(#0, C8)), multiply(100, CONST_100)",
+   "program": [
+    "divide(multiply(#0, C17), multiply(#0, C8))",
+    "multiply(100, CONST_100)"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "UNP/2006/page_37.pdf-1",
+   "completion": "PROGRAM: multiply(C11, 100) / sum(C8:C13) * 100",
+   "program": [
+    "multiply(C11, 100) / sum(C8:C13) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "PNC/2013/page_112.pdf-2",
+   "completion": "PROGRAM: multiply(C12, 100), divide(C12, C10)",
+   "program": [
+    "multiply(C12, 100)",
+    "divide(C12, C10)"
+   ],
+   "original": {
+    "status": "hardcoded_literal",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    },
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ABMD/2006/page_75.pdf-2",
+   "completion": "PROGRAM: divide(C45, multiply(C44, C4)), multiply(100, #0)",
+   "program": [
+    "divide(C45, multiply(C44, C4))",
+    "multiply(100, #0)"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [],
+   "mode_b": []
+  },
+  {
+   "id": "IPG/2015/page_48.pdf-2",
+   "completion": "PROGRAM: ((C26 / C28) * 100) - 100",
+   "program": [
+    "((C26 / C28) * 100) - 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [],
+   "mode_b": []
+  },
+  {
+   "id": "JPM/2008/page_85.pdf-1",
+   "completion": "PROGRAM: multiply(C36, C38) / C39 * 100",
+   "program": [
+    "multiply(C36, C38) / C39 * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "GPN/2009/page_70.pdf-3",
+   "completion": "PROGRAM: divide(#0, C20) * 100",
+   "program": [
+    "divide(#0, C20) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ANSS/2013/page_55.pdf-1",
+   "completion": "PROGRAM: divide(multiply(C12, C13), C41) * 100",
+   "program": [
+    "divide(multiply(C12, C13), C41) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ETR/2017/page_316.pdf-2",
+   "completion": "PROGRAM: divide(multiply(C26, #100), multiply(C17, #100)), multiply(100, #0)",
+   "program": [
+    "divide(multiply(C26, #100), multiply(C17, #100))",
+    "multiply(100, #0)"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "AMT/2005/page_105.pdf-3",
+   "completion": "PROGRAM: divide(C24, C9) * 100",
+   "program": [
+    "divide(C24, C9) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [],
+   "mode_b": []
+  },
+  {
+   "id": "GPN/2009/page_70.pdf-4",
+   "completion": "PROGRAM: divide(#0, C20) * 100",
+   "program": [
+    "divide(#0, C20) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "PM/2015/page_127.pdf-2",
+   "completion": "PROGRAM: divide(multiply(#0, C24), multiply(#0, C25)), multiply(100, #0)",
+   "program": [
+    "divide(multiply(#0, C24), multiply(#0, C25))",
+    "multiply(100, #0)"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "FIS/2007/page_94.pdf-2",
+   "completion": "PROGRAM: divide(C17, 12)",
+   "program": [
+    "divide(C17, 12)"
+   ],
+   "original": {
+    "status": "hardcoded_literal",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    },
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    },
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "LLY/2018/page_63.pdf-3",
+   "completion": "PROGRAM: divide(C5, C16) * 100",
+   "program": [
+    "divide(C5, C16) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "APD/2013/page_32.pdf-1",
+   "completion": "PROGRAM: ((C23 - C24) / C24) * 100",
+   "program": [
+    "((C23 - C24) / C24) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "PNC/2016/page_177.pdf-1",
+   "completion": "PROGRAM: divide(C11, C29) * 100",
+   "program": [
+    "divide(C11, C29) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "V/2013/page_41.pdf-1",
+   "completion": "PROGRAM: sum(C26, C28)",
+   "program": [
+    "sum(C26, C28)"
+   ],
+   "original": {
+    "status": "unknown_op",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "unknown_op",
+     "correct": false
+    },
+    {
+     "status": "unknown_op",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "20061140823.0",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "4943899153500",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "HOLX/2008/page_142.pdf-2",
+   "completion": "PROGRAM: divide(C16, C6) * 100",
+   "program": [
+    "divide(C16, C6) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "BLK/2012/page_37.pdf-1",
+   "completion": "PROGRAM: divide(C19, C22) * 100",
+   "program": [
+    "divide(C19, C22) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "HOLX/2007/page_129.pdf-2",
+   "completion": "PROGRAM: divide(C35, C36) * 100",
+   "program": [
+    "divide(C35, C36) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ILMN/2007/page_78.pdf-3",
+   "completion": "PROGRAM: ((C16 / C17) * 100) - 100",
+   "program": [
+    "((C16 / C17) * 100) - 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "AAL/2015/page_118.pdf-2",
+   "completion": "PROGRAM: divide(multiply(C14, C15), C14), multiply(100, #0)",
+   "program": [
+    "divide(multiply(C14, C15), C14)",
+    "multiply(100, #0)"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ETFC/2013/page_26.pdf-1",
+   "completion": "PROGRAM: divide(C6, C1) * 100",
+   "program": [
+    "divide(C6, C1) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ETR/2002/page_86.pdf-1",
+   "completion": "PROGRAM: ((subtract(C22, C21)) / C21) * 100",
+   "program": [
+    "((subtract(C22, C21)) / C21) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "HII/2014/page_69.pdf-2",
+   "completion": "PROGRAM: divide(C72, C74)",
+   "program": [
+    "divide(C72, C74)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "0.6558376760172968178290276084",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "0.6558376760172968178290276084",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "0.6558376760172968178290276084",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    },
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "STT/2009/page_73.pdf-2",
+   "completion": "PROGRAM: divide(C6, C4) * 100",
+   "program": [
+    "divide(C6, C4) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [],
+   "mode_b": []
+  },
+  {
+   "id": "DRE/2007/page_59.pdf-1",
+   "completion": "PROGRAM: divide(C36, C35)",
+   "program": [
+    "divide(C36, C35)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "-0.1712012338079990041011667231",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "-0.1712012338079990041011667231",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "-0.1712012338079990041011667231",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "EW/2017/page_82.pdf-1",
+   "completion": "PROGRAM: divide(C11, C21) * 100",
+   "program": [
+    "divide(C11, C21) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "HII/2014/page_69.pdf-1",
+   "completion": "PROGRAM: multiply(C41, 28%), multiply(C42, 28%), multiply(C43, 28%), multiply(C44, 28%), multiply(C45, 28%), multiply(C46, 28%)",
+   "program": [
+    "multiply(C41, 28%)",
+    "multiply(C42, 28%)",
+    "multiply(C43, 28%)",
+    "multiply(C44, 28%)",
+    "multiply(C45, 28%)",
+    "multiply(C46, 28%)"
+   ],
+   "original": {
+    "status": "hardcoded_literal",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    },
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    },
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "APD/2014/page_39.pdf-2",
+   "completion": "PROGRAM: divide(C81, C74)",
+   "program": [
+    "divide(C81, C74)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "0.02215598609041231992051664183",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "0.03323397913561847988077496274",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "0.03325049701789264413518886680",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "JPM/2007/page_147.pdf-2",
+   "completion": "PROGRAM: multiply(C57, #0)",
+   "program": [
+    "multiply(C57, #0)"
+   ],
+   "original": {
+    "status": "invalid_iref",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "invalid_iref",
+     "correct": false
+    },
+    {
+     "status": "invalid_iref",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "invalid_iref",
+     "correct": false
+    },
+    {
+     "status": "invalid_iref",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "HOLX/2012/page_113.pdf-1",
+   "completion": "PROGRAM: divide(C46, C49)",
+   "program": [
+    "divide(C46, C49)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "0.9989149524089567028248496542",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "1.498372428613435054237274481",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "0.9989149524089567028248496542",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "1.498372428613435054237274481",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "0.9989149524089567028248496542",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "IPG/2008/page_93.pdf-1",
+   "completion": "PROGRAM: divide(total_contingent_acquisition_obligations_due_in_12_months[C59], total_contingent_acquisition_obligations_total[C53])",
+   "program": [
+    "divide(total_contingent_acquisition_obligations_due_in_12_months[C59], total_contingent_acquisition_obligations_total[C53])"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "MA/2008/page_126.pdf-1",
+   "completion": "PROGRAM: ((C54 / C45) * 100) - 100",
+   "program": [
+    "((C54 / C45) * 100) - 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "AWK/2013/page_132.pdf-2",
+   "completion": "PROGRAM: divide(multiply(C4, #0), multiply(C7, #0)), multiply(100, divide(expand_if(C4, C7), expand_if(C7, C7)))",
+   "program": [
+    "divide(multiply(C4, #0), multiply(C7, #0))",
+    "multiply(100, divide(expand_if(C4, C7), expand_if(C7, C7)))"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "MRO/2007/page_134.pdf-1",
+   "completion": "PROGRAM: subtract(C63, C65), multiply(#0, 100)",
+   "program": [
+    "subtract(C63, C65)",
+    "multiply(#0, 100)"
+   ],
+   "original": {
+    "status": "hardcoded_literal",
+    "correct": false
+   },
+   "mode_a": [],
+   "mode_b": []
+  },
+  {
+   "id": "DRE/2009/page_56.pdf-1",
+   "completion": "PROGRAM: divide(C9-C8, C8) * 100",
+   "program": [
+    "divide(C9-C8, C8) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "GIS/2019/page_37.pdf-1",
+   "completion": "PROGRAM: divide(C7, C33) * 100",
+   "program": [
+    "divide(C7, C33) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "RSG/2017/page_142.pdf-1",
+   "completion": "PROGRAM: divide(multiply(C21, C23), C24), multiply(100, #0)",
+   "program": [
+    "divide(multiply(C21, C23), C24)",
+    "multiply(100, #0)"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "AMT/2005/page_105.pdf-4",
+   "completion": "PROGRAM: divide(C24, C25) * 100",
+   "program": [
+    "divide(C24, C25) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [],
+   "mode_b": []
+  },
+  {
+   "id": "ABMD/2007/page_52.pdf-2",
+   "completion": "PROGRAM: divide(C20, C19)",
+   "program": [
+    "divide(C20, C19)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "0.5948190205819730305180979418",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "0.8922285308729595457771469127",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "0.5948190205819730305180979418",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "0.8922285308729595457771469127",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "0.5948190205819730305180979418",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "AWK/2013/page_132.pdf-3",
+   "completion": "PROGRAM: divide(multiply(C4, #0), multiply(C7, #0)), multiply(100, divide(expand_if(C4, C7), expand_if(C7, C7)))",
+   "program": [
+    "divide(multiply(C4, #0), multiply(C7, #0))",
+    "multiply(100, divide(expand_if(C4, C7), expand_if(C7, C7)))"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "UNP/2008/page_79.pdf-1",
+   "completion": "PROGRAM: divide(C22, C21) * 100",
+   "program": [
+    "divide(C22, C21) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ETR/2004/page_213.pdf-1",
+   "completion": "PROGRAM: divide(C35, C37) * 100",
+   "program": [
+    "divide(C35, C37) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "JPM/2007/page_33.pdf-1",
+   "completion": "PROGRAM: divide(C12-C11, C11) * 100",
+   "program": [
+    "divide(C12-C11, C11) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "MRO/2009/page_139.pdf-3",
+   "completion": "PROGRAM: subtract(C15, C17)",
+   "program": [
+    "subtract(C15, C17)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "-14",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "-4.5",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "-14",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "-4.5",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "-14",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "GPN/2017/page_77.pdf-2",
+   "completion": "PROGRAM: divide(C12, C10) * 100",
+   "program": [
+    "divide(C12, C10) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ETR/2011/page_376.pdf-2",
+   "completion": "PROGRAM: divide(multiply(#0, C22), C21) * 100",
+   "program": [
+    "divide(multiply(#0, C22), C21) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ETR/2013/page_118.pdf-1",
+   "completion": "PROGRAM: ((divide(C24, C22)), multiply(#0, 100))",
+   "program": [
+    "((divide(C24, C22)), multiply(#0, 100))"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [],
+   "mode_b": []
+  },
+  {
+   "id": "BDX/2018/page_82.pdf-2",
+   "completion": "PROGRAM: divide(C12, C15)",
+   "program": [
+    "divide(C12, C15)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "1.511111111111111111111111111",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "1.007407407407407407407407407",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "1.511111111111111111111111111",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "1.007407407407407407407407407",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "1.511111111111111111111111111",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "KHC/2016/page_23.pdf-4",
+   "completion": "PROGRAM: divide(multiply(owned, 100), sum(owned, leased)), multiply(100, #0)",
+   "program": [
+    "divide(multiply(owned, 100), sum(owned, leased))",
+    "multiply(100, #0)"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "AMT/2008/page_32.pdf-4",
+   "completion": "PROGRAM: ((C19 - C31) / C31) * 100",
+   "program": [
+    "((C19 - C31) / C31) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "FBHS/2017/page_43.pdf-1",
+   "completion": "PROGRAM: divide(C27, C28)",
+   "program": [
+    "divide(C27, C28)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "1.448275862068965517241379310",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "2.172413793103448275862068966",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "1.448275862068965517241379310",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "2.172413793103448275862068966",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "1.448275862068965517241379310",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "CNP/2010/page_31.pdf-1",
+   "completion": "PROGRAM: multiply(C13, 100) / sum(C13, C14, C15)",
+   "program": [
+    "multiply(C13, 100) / sum(C13, C14, C15)"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "AON/2010/page_115.pdf-2",
+   "completion": "PROGRAM: ((C28 - C13) / C13) * 100",
+   "program": [
+    "((C28 - C13) / C13) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "MRO/2015/page_18.pdf-4",
+   "completion": "PROGRAM: divide(C10, C23) * 100",
+   "program": [
+    "divide(C10, C23) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "CAG/2008/page_75.pdf-2",
+   "completion": "PROGRAM: divide(C18, C22) * 100",
+   "program": [
+    "divide(C18, C22) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "GPN/2017/page_77.pdf-1",
+   "completion": "PROGRAM: divide(C1, C10)",
+   "program": [
+    "divide(C1, C10)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "0.7372976799562377320848215722",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "1.105946519934356598127232358",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "0.7372976799562377320848215722",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "1.105946519934356598127232358",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "0.7372976799562377320848215722",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "MSI/2006/page_61.pdf-1",
+   "completion": "PROGRAM: divide(C47, C26) * 100",
+   "program": [
+    "divide(C47, C26) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ZBH/2017/page_71.pdf-3",
+   "completion": "PROGRAM: divide(C8, C6) * 100",
+   "program": [
+    "divide(C8, C6) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ETR/2017/page_26.pdf-2",
+   "completion": "PROGRAM: divide(C28, C32) * 100",
+   "program": [
+    "divide(C28, C32) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "DRE/2013/page_39.pdf-1",
+   "completion": "PROGRAM: multiply(C16, 100), divide(C26, C25)",
+   "program": [
+    "multiply(C16, 100)",
+    "divide(C26, C25)"
+   ],
+   "original": {
+    "status": "hardcoded_literal",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    },
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    },
+    {
+     "status": "hardcoded_literal",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "MRO/2009/page_139.pdf-1",
+   "completion": "PROGRAM: subtract(C18, C14)",
+   "program": [
+    "subtract(C18, C14)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "48",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "176.5",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "48",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "176.5",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "48",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "UNP/2014/page_75.pdf-1",
+   "completion": "PROGRAM: divide(C31, C32) * 100",
+   "program": [
+    "divide(C31, C32) * 100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "UA/2009/page_50.pdf-2",
+   "completion": "PROGRAM: ((divide(C27, C25) * 100) - (divide(C28, C25) * 100))",
+   "program": [
+    "((divide(C27, C25) * 100) - (divide(C28, C25) * 100))"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "ADI/2011/page_50.pdf-1",
+   "completion": "PROGRAM: ((C53-C52)/C52)*100",
+   "program": [
+    "((C53-C52)/C52)*100"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "MRO/2007/page_134.pdf-4",
+   "completion": "PROGRAM: subtract(C67, C66)",
+   "program": [
+    "subtract(C67, C66)"
+   ],
+   "original": {
+    "status": "ok",
+    "value": "-0.16",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "ok",
+     "value": "-0.64",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "-0.16",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "ok",
+     "value": "-0.64",
+     "correct": false
+    },
+    {
+     "status": "ok",
+     "value": "-0.16",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "JPM/2008/page_85.pdf-5",
+   "completion": "PROGRAM: multiply(divide(C35, C38), 100)",
+   "program": [
+    "multiply(divide(C35, C38), 100)"
+   ],
+   "original": {
+    "status": "malformed",
+    "correct": false
+   },
+   "mode_a": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ],
+   "mode_b": [
+    {
+     "status": "malformed",
+     "correct": false
+    },
+    {
+     "status": "malformed",
+     "correct": false
+    }
+   ]
+  }
+ ]
+}

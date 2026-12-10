@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family='-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif'>
+<rect width="700" height="400" fill="#ffffff"/>
+<text x="24" y="34" font-size="19" font-weight="700" fill="#1f2937">GPU minutes vs accuracy movement</text>
+<defs><marker id="ah" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0 0, 9 3.5, 0 7" fill="#6b7280"/></marker></defs>
+<line x1="70" y1="60" x2="70" y2="320" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="70" y1="320" x2="560" y2="320" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="70" y1="255.0" x2="560" y2="255.0" stroke="#e5e7eb"/>
+<text x="62" y="259.0" text-anchor="end" font-size="11" fill="#6b7280">25</text>
+<line x1="70" y1="190.0" x2="560" y2="190.0" stroke="#e5e7eb"/>
+<text x="62" y="194.0" text-anchor="end" font-size="11" fill="#6b7280">50</text>
+<line x1="70" y1="125.0" x2="560" y2="125.0" stroke="#e5e7eb"/>
+<text x="62" y="129.0" text-anchor="end" font-size="11" fill="#6b7280">75</text>
+<line x1="70" y1="60.0" x2="560" y2="60.0" stroke="#e5e7eb"/>
+<text x="62" y="64.0" text-anchor="end" font-size="11" fill="#6b7280">100</text>
+<text x="18" y="48" font-size="11" fill="#6b7280">value</text>
+<rect x="101.0" y="80.8" width="47.6" height="239.2" fill="#d97706" rx="2"/>
+<text x="124.8" y="76.8" text-anchor="middle" font-size="9.5" fill="#1f2937">92</text>
+<rect x="151.7" y="320.0" width="47.6" height="0.0" fill="#2563eb" rx="2"/>
+<text x="175.5" y="316.0" text-anchor="middle" font-size="9.5" fill="#1f2937">0</text>
+<text x="150.2" y="336" text-anchor="middle" font-size="11.5" fill="#1f2937">E1-E4 RL (92 min)</text>
+<rect x="264.4" y="301.8" width="47.6" height="18.2" fill="#d97706" rx="2"/>
+<text x="288.2" y="297.8" text-anchor="middle" font-size="9.5" fill="#1f2937">7</text>
+<rect x="315.0" y="317.1" width="47.6" height="2.9" fill="#2563eb" rx="2"/>
+<text x="338.8" y="313.1" text-anchor="middle" font-size="9.5" fill="#1f2937">1.1</text>
+<text x="313.5" y="336" text-anchor="middle" font-size="11.5" fill="#1f2937">P2+P3 GRPO (7 min)</text>
+<rect x="427.7" y="310.6" width="47.6" height="9.4" fill="#d97706" rx="2"/>
+<text x="451.5" y="306.6" text-anchor="middle" font-size="9.5" fill="#1f2937">3.6</text>
+<rect x="478.3" y="181.2" width="47.6" height="138.8" fill="#2563eb" rx="2"/>
+<text x="502.2" y="177.2" text-anchor="middle" font-size="9.5" fill="#1f2937">53.4</text>
+<text x="476.8" y="336" text-anchor="middle" font-size="11.5" fill="#1f2937">P1 SFT (3.6 min)</text>
+<rect x="78" y="354" width="11" height="11" fill="#d97706" rx="2"/>
+<text x="93" y="363" font-size="11" fill="#1f2937">GPU minutes</text>
+<rect x="183.6" y="354" width="11" height="11" fill="#2563eb" rx="2"/>
+<text x="198.6" y="363" font-size="11" fill="#1f2937">accuracy gain (pt)</text>
+<text x="70" y="386" font-size="10.5" fill="#6b7280">E1-E4: no strict-accuracy movement. P2+P3 vs P1: +1.1pt, CI contains zero. P1 SFT: 0% -> 53.4% on grounded dev. The cheapest lever won.</text>
+</svg>
